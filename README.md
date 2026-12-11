@@ -134,3 +134,21 @@ AI-Assisted-Grid-Connected-PV-Inverter/
 │       └── Fault_Waveforms_5Class_v4.png        # Publication-grade 5-class waveform figure
 ├── generate_clean_waveforms.py                  # Reproducible 5-class waveform generator
 └── README.md                                    # Project documentation
+
+## Quick Start
+1. **Generate Simulink Model & Dataset (MATLAB R2024b):**
+   ```matlab
+   cd 02_MATLAB_Simulink
+   run('build_model_a.m')
+   run('generate_dataset.m')
+   ```
+2. **Train & Evaluate ML Classifiers (Python 3.x):**
+   ```bash
+   cd 03_Python_AI_ML
+   pip install -r requirements.txt
+   python preprocess.py
+   python feature_extraction.py
+   python train_models.py
+   python evaluate_models.py
+   python predict_fault.py
+   ```
