@@ -3,14 +3,14 @@
 End-to-end power electronics simulation and machine-learning fault diagnosis pipeline built in **MATLAB/Simulink (R2024b)** and **Python 3.13**.
 
 ## System Overview
-- **PV Array & Boost Stage:** 12 kWp PV array ($V_{\text{mpp}} = 500\text{ V}$) stepped up to a regulated $700\text{ V}$ DC-link ($C_{\text{dc}} = 2000\text{ }\mu\text{F}$).
-- **Grid-Connected Inverter & LCL Filter:** Three-phase VSI feeding a $400\text{ V}_{\text{LL,rms}}$, $50\text{ Hz}$ utility grid through a passively damped LCL filter ($L_1 = 1.5\text{ mH}, L_2 = 0.75\text{ mH}, C_f = 10\text{ }\mu\text{F}, f_{\text{res}} = 2250.8\text{ Hz}$).
-- **Closed-Loop Digital Control:** Outer DC-link voltage PI controller generating active current reference $I_d^*$ with inner current regulation at $10\text{ kHz}$ sampling ($T_s = 100\text{ }\mu\text{s}$).
+- **PV Array & Boost Stage:** 12 kWp PV array ($V_{\text{mpp}} = 500\text{ V}$) stepped up to a regulated $700\text{ V}$ DC-link ($C_{\text{dc}} = 2000\ \mu\text{F}$).
+- **Grid-Connected Inverter & LCL Filter:** Three-phase VSI feeding a 400 V L-L RMS, 50 Hz utility grid through a passively damped LCL filter ($L_1 = 1.5\text{ mH}$, $L_2 = 0.75\text{ mH}$, $C_f = 10\ \mu\text{F}$, $f_{\text{res}} = 2250.8\text{ Hz}$).
+- **Closed-Loop Digital Control:** Outer DC-link voltage PI controller generating active current reference ($I_d^*$) with inner current regulation at 10 kHz sampling ($T_s = 100\ \mu\text{s}$).
 - **Event & Fault Taxonomy (Classes 0–4):**
   - `Class 0`: Normal Grid-Connected Operation
   - `Class 1`: Grid Voltage Sag (55%–85% nominal voltage)
-  - `Class 2`: AC Current Sensor Bias ($\pm$ DC offset on phase-A current measurement)
-  - `Class 3`: DC-Link Voltage Sensor Bias ($\pm$ offset on $V_{\text{dc}}$ measurement)
+  - `Class 2`: AC Current Sensor Bias (± DC offset on phase-A current measurement)
+  - `Class 3`: DC-Link Voltage Sensor Bias (± offset on $V_{\text{dc}}$ measurement)
   - `Class 4`: Environmental Solar Irradiance Change (distinguished from electrical faults)
 
 ## Repository Structure
