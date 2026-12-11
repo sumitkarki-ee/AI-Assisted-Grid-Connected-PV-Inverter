@@ -54,16 +54,16 @@ Evaluated strictly on 10 unseen simulation runs (1,320 windows) using `GroupShuf
 * **File:** `02_MATLAB_Simulink/PV_Inverter_Circuit.slx`
 * **Components:** 12 kWp Solar PV Array, DC-DC Boost Converter ($L_{\text{boost}} = 3\text{ mH}$, $10\text{ kHz}$ MOSFET), $2000\ \mu\text{F}$ DC-Link ($700\text{ V}$), 3-Phase IGBT VSI, LCL Filter, and $400\text{ V} / 50\text{ Hz}$ Utility Grid.
 
-![Physical Power Circuit](05_Results/waveforms/Simulink_Real_Circuit.png?v=3)
+![Physical Power Circuit](05_Results/waveforms/Simulink_Real_Circuit_v2.png)
 
 ### 2. Average-Value Dynamic & Fault-Injection Model (Dataset Generation)
 * **File:** `02_MATLAB_Simulink/PV_Inverter_ModelA.slx`
 * **Purpose:** High-speed closed-loop $dq$-control model used to generate 37 multi-scenario fault runs (Classes 0â€“4) for machine learning training.
 
-![Average-Value Simulink Architecture](05_Results/waveforms/Simulink_ModelA_Architecture.png?v=3)
+![Average-Value Simulink Architecture](05_Results/waveforms/Simulink_ModelA_Architecture_v2.png)
 
 ### 2. Time-Domain Electrical Fault & Disturbance Signatures
-![Waveform Comparison](05_Results/waveforms/Fault_Waveforms_5Class.png?v=3)
+![Waveform Comparison](05_Results/waveforms/Fault_Waveforms_5Class_v2.png)
 
 ### 3. Machine Learning Classifier Benchmark & Confusion Matrices
 | Overall Model Benchmark | Decision Tree Confusion Matrix (94.24% Acc.) |
