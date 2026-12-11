@@ -91,15 +91,22 @@ $$P_{\text{ac}} = \frac{3}{2}(v_d i_d + v_q i_q), \qquad Q_{\text{ac}} = \frac{3
 
 $$I_{\text{peak}} = \frac{P_{\text{ac}}\sqrt{2}}{\sqrt{3}\,V_{\text{L-L,rms}}}$$
 
-### Fault & Sensor Bias Injection Models (t in [0.50 s, 1.10 s])
+### Fault & Sensor Bias Injection Models ($t \in [0.50\text{ s},\, 1.10\text{ s}]$)
 
-| Parameter / Fault Type | Formulation / Definition | Physical Effect (t in [0.50 s, 1.10 s]) |
-| :--- | :--- | :--- |
-| Grid Voltage Sag (Class 1) | v_grid,sag(t) = (1 - k_sag) * v_grid(t) | Reduces grid voltage amplitude; raises grid current for power transfer with brief Vdc swell |
-| AC Current Sensor Bias (Class 2) | i_meas,a(t) = i_grid,a(t) + delta_I_bias | Injects DC offset on Phase-A current and induces 100 Hz active/reactive power ripple |
-| DC-Link Voltage Sensor Bias (Class 3) | Vdc,meas(t) = Vdc(t) + delta_V_bias | Shifts measured DC-link voltage step, triggering transient inner/outer control response |
-| Solar Irradiance Drop (Class 4) | G_eff(t) = G0 - delta_G(t), P_pv proportional to G_eff | Lowers available PV array power (Pac) and proportional AC current amplitude |
-| Classifier Evaluation Metrics | Acc = (TP + TN) / N, FAR = FP_normal / N_normal | Computed over 1,320 held-out windows across 10 unseen runs (GroupShuffleSplit by run_id) |
+* **Grid Voltage Sag (Class 1):** Reduces grid voltage amplitude; raises grid current to support active power transfer with a brief $V_{\text{dc}}$ swell.
+  $$v_{\text{grid,sag}}(t) = (1 - k_{\text{sag}})\,v_{\text{grid}}(t)$$
+
+* **AC Current Sensor Bias (Class 2):** Injects a DC offset on Phase-A current and induces $2\omega_g$ ($100\text{ Hz}$) active/reactive power ripple.
+  $$i_{\text{meas},a}(t) = i_{\text{grid},a}(t) + \Delta I_{\text{bias}}$$
+
+* **DC-Link Voltage Sensor Bias (Class 3):** Shifts the measured DC-link voltage step, triggering transient inner/outer controller recovery.
+  $$V_{\text{dc,meas}}(t) = V_{\text{dc}}(t) + \Delta V_{\text{bias}}$$
+
+* **Solar Irradiance Drop (Class 4):** Lowers available PV array power ($P_{\text{ac}}$) and proportional AC current amplitude.
+  $$G_{\text{eff}}(t) = G_0 - \Delta G(t), \qquad P_{\text{pv}} \propto G_{\text{eff}}$$
+
+* **Classifier Evaluation Metrics:** Computed across $1,320$ held-out windows over $10$ unseen simulation runs (`GroupShuffleSplit` by `run_id`).
+  $$\text{Acc} = \frac{TP + TN}{N}, \qquad \text{FAR} = \frac{FP_{\text{normal}}}{N_{\text{normal}}}$$
 
 ## Repository Structure
 
