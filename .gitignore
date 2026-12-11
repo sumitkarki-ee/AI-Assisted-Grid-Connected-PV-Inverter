@@ -1,0 +1,6 @@
+# Ignore large generated CSV datasets & MATLAB temp files
+04_Dataset/raw/*.csv
+04_Dataset/processed/*.csv
+*.slxc
+*.autosave
+__pycache__/
