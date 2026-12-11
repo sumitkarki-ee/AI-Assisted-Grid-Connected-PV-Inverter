@@ -9,7 +9,7 @@
 
 A reproducible MATLAB/Simulink and Python machine-learning benchmark for **5-class fault and disturbance classification** (Classes 0–4) on a **12 kWp three-phase grid-connected PV inverter** ($V_{\text{dc}} = 700\text{ V}$, $400\text{ V}_{\text{L-L}} / 50\text{ Hz}$ grid, $f_s = 10\text{ kHz}$). The workflow combines detailed Simulink circuit and control models (`PV_Inverter_Circuit.slx` and `PV_Inverter_ModelA.slx`), macro and fault-inception zoomed time-domain signatures ($t = 0.50\text{–}1.10\text{ s}$), and supervised classifiers evaluated across held-out simulation runs.
 
-> **Reproduce & Inspect:** Run `generate_clean_waveforms.py` in Python or the combined Simulink export script in MATLAB to regenerate and inspect the 300-DPI circuit diagrams and 5-class waveform figures directly from the repository.
+> **Reproduce & Inspect:** Run `generate_clean_waveforms.py` in Python or export your Simulink diagrams in MATLAB to regenerate and inspect the 300-DPI circuit diagrams and 5-class waveform figures directly from the repository.
 
 ## Key Highlights
 
@@ -22,20 +22,20 @@ A reproducible MATLAB/Simulink and Python machine-learning benchmark for **5-cla
 
 | Model / Module | Domain / Stack | Rating & Sampling | Primary Role |
 | :--- | :--- | :--- | :--- |
-| PV Inverter Real Circuit (`PV_Inverter_Circuit.slx`) | MATLAB / Simulink | $12\text{ kWp}$, $700\text{ V}_{\text{dc}}$, $400\text{ V}_{\text{L-L}} / 50\text{ Hz}$ | Detailed three-phase inverter power stage, filter, and grid interface |
-| Model A Control & Fault Model (`PV_Inverter_ModelA.slx`) | MATLAB / Simulink | $f_s = 10\text{ kHz}$, fault window $0.50\text{–}1.10\text{ s}$ | Closed-loop control dynamics and 5-class fault/disturbance injection |
-| Waveform & Visual Pipeline (`generate_clean_waveforms.py` / MATLAB) | Python / MATLAB | 300 DPI, macro ($0.30\text{–}1.30\text{ s}$) & zoom ($0.44\text{–}0.58\text{ s}$) | Generates clean circuit exports and 5-class time-domain figures |
+| PV Inverter Real Circuit (`PV_Inverter_Circuit.slx`) | MATLAB / Simulink | 12 kWp, 700 Vdc, 400 V L-L / 50 Hz | Detailed three-phase inverter power stage, filter, and grid interface |
+| Model A Control & Fault Model (`PV_Inverter_ModelA.slx`) | MATLAB / Simulink | fs = 10 kHz, fault window 0.50–1.10 s | Closed-loop control dynamics and 5-class fault/disturbance injection |
+| Waveform & Visual Pipeline (`generate_clean_waveforms.py` / MATLAB) | Python / MATLAB | 300 DPI, macro (0.30–1.30 s) & zoom (0.44–0.58 s) | Generates clean circuit exports and 5-class time-domain figures |
 | ML Classification Suite (`03_Python_AI_ML/`) | Python | 1,320 held-out windows, 5 classes | Trains and evaluates Decision Tree, Random Forest, XGBoost, and SVM-RBF |
 
 ## Operating & Fault Classes (Classes 0–4)
 
 | Class | Operating / Fault Condition | Disturbance Window | Key Time-Domain Signature |
 | :--- | :--- | :--- | :--- |
-| Class 0 | Normal Grid-Connected Operation | Baseline ($0.00\text{–}1.50\text{ s}$) | Steady $V_{\text{dc}} \approx 700\text{ V}$, $P_{\text{ac}} \approx 11.8\text{ kW}$, clean $50\text{ Hz}$ $I_{\text{grid,a}} \approx \pm 24.1\text{ A}$ |
-| Class 1 | Grid Voltage Sag | $t = 0.50\text{–}1.10\text{ s}$ | Active power drops ($\approx 8.5\text{ kW}$), grid current rises to support power, brief DC-link swell |
-| Class 2 | AC Current Sensor Bias | $t = 0.50\text{–}1.10\text{ s}$ | DC offset shift on Phase-A current ($I_{\text{grid,a}}$) accompanied by $100\text{ Hz}$ power ripple |
-| Class 3 | DC-Link Voltage Sensor Bias | $t = 0.50\text{–}1.10\text{ s}$ | Step bias jump on measured $V_{\text{dc}}$ with transient controller recovery |
-| Class 4 | Solar Irradiance Drop | $t = 0.50\text{–}1.10\text{ s}$ | Smooth reduction in $P_{\text{ac}}$ ($\approx 5.9\text{ kW}$) and grid current amplitude ($\approx \pm 12\text{ A}$) |
+| Class 0 | Normal Grid-Connected Operation | Baseline (0.00–1.50 s) | Steady Vdc ≈ 700 V, Pac ≈ 11.8 kW, clean 50 Hz Igrid,a ≈ ±24.1 A |
+| Class 1 | Grid Voltage Sag | t = 0.50–1.10 s | Active power drops (≈ 8.5 kW), grid current rises to support power, brief DC-link swell |
+| Class 2 | AC Current Sensor Bias | t = 0.50–1.10 s | DC offset shift on Phase-A current (Igrid,a) accompanied by 100 Hz power ripple |
+| Class 3 | DC-Link Voltage Sensor Bias | t = 0.50–1.10 s | Step bias jump on measured Vdc with transient controller recovery |
+| Class 4 | Solar Irradiance Drop | t = 0.50–1.10 s | Smooth reduction in Pac (≈ 5.9 kW) and grid current amplitude (≈ ±12 A) |
 
 ## Visual Results
 
@@ -83,23 +83,23 @@ Decision Tree Confusion Matrix Breakdown across the 1,320 held-out windows (730 
 
 ## System Equations & Fault Injection Formulation
 
-### DC-Link Power Balance & Synchronous $dq$-Frame Control
+### DC-Link Power Balance & Synchronous dq-Frame Control
 
 $$C_{\text{dc}} V_{\text{dc}} \frac{dV_{\text{dc}}}{dt} = P_{\text{pv}} - P_{\text{ac}} - P_{\text{loss}}$$
 
-$$P_{\text{ac}} = \frac{3}{2}\left(v_d i_d + v_q i_q\right), \qquad Q_{\text{ac}} = \frac{3}{2}\left(v_q i_d - v_d i_q\right)$$
+$$P_{\text{ac}} = \frac{3}{2}(v_d i_d + v_q i_q), \qquad Q_{\text{ac}} = \frac{3}{2}(v_q i_d - v_d i_q)$$
 
-$$V_{\text{grid,peak}} = V_{\text{L-L,rms}} \sqrt{\frac{2}{3}} \quad \text{or} \quad I_{\text{peak}} = \frac{P_{\text{ac}}\sqrt{2}}{\sqrt{3}\,V_{\text{L-L,rms}}}$$
+$$I_{\text{peak}} = \frac{P_{\text{ac}}\sqrt{2}}{\sqrt{3}\,V_{\text{L-L,rms}}}$$
 
-### Fault & Sensor Bias Injection Models ($t \in [0.50\text{ s},\, 1.10\text{ s}]$)
+### Fault & Sensor Bias Injection Models (t in [0.50 s, 1.10 s])
 
-| Parameter / Fault Type | Formulation / Definition | Physical Effect ($t \in [0.50\text{ s},\, 1.10\text{ s}]$) |
+| Parameter / Fault Type | Formulation / Definition | Physical Effect (t in [0.50 s, 1.10 s]) |
 | :--- | :--- | :--- |
-| Grid Voltage Sag (Class 1) | $v_{\text{grid,sag}}(t) = (1 - k_{\text{sag}})\,v_{\text{grid}}(t)$ | Reduces grid voltage amplitude; raises grid current for power transfer with brief $V_{\text{dc}}$ swell |
-| AC Current Sensor Bias (Class 2) | $i_{\text{meas},a}(t) = i_{\text{grid},a}(t) + \Delta I_{\text{bias}}$ | Injects DC offset on Phase-A current and induces $2\omega_g$ ($100\text{ Hz}$) active/reactive power ripple |
-| DC-Link Voltage Sensor Bias (Class 3) | $V_{\text{dc,meas}}(t) = V_{\text{dc}}(t) + \Delta V_{\text{bias}}$ | Shifts measured DC-link voltage step, triggering transient inner/outer control response |
-| Solar Irradiance Drop (Class 4) | $G_{\text{eff}}(t) = G_0 - \Delta G(t), \quad P_{\text{pv}} \propto G_{\text{eff}}$ | Lowers available PV array power ($P_{\text{ac}}$) and proportional AC current amplitude |
-| Classifier Evaluation Metrics | $\text{Acc} = \frac{TP + TN}{N}, \quad \text{FAR} = \frac{FP_{\text{normal}}}{N_{\text{normal}}}$ | Computed over 1,320 held-out windows across 10 unseen runs (`GroupShuffleSplit` by `run_id`) |
+| Grid Voltage Sag (Class 1) | v_grid,sag(t) = (1 - k_sag) * v_grid(t) | Reduces grid voltage amplitude; raises grid current for power transfer with brief Vdc swell |
+| AC Current Sensor Bias (Class 2) | i_meas,a(t) = i_grid,a(t) + delta_I_bias | Injects DC offset on Phase-A current and induces 100 Hz active/reactive power ripple |
+| DC-Link Voltage Sensor Bias (Class 3) | Vdc,meas(t) = Vdc(t) + delta_V_bias | Shifts measured DC-link voltage step, triggering transient inner/outer control response |
+| Solar Irradiance Drop (Class 4) | G_eff(t) = G0 - delta_G(t), P_pv proportional to G_eff | Lowers available PV array power (Pac) and proportional AC current amplitude |
+| Classifier Evaluation Metrics | Acc = (TP + TN) / N, FAR = FP_normal / N_normal | Computed over 1,320 held-out windows across 10 unseen runs (GroupShuffleSplit by run_id) |
 
 ## Repository Structure
 
@@ -108,7 +108,14 @@ AI-Assisted-Grid-Connected-PV-Inverter/
 ├── 02_MATLAB_Simulink/
 │   ├── PV_Inverter_Circuit.slx                   # Detailed 12 kWp three-phase inverter circuit
 │   └── PV_Inverter_ModelA.slx                   # Closed-loop control & 5-class fault model
-├── 03_Python_AI_ML/                             # Feature extraction, training & benchmark scripts
+├── 03_Python_AI_ML/
+│   ├── preprocess.py                            # Data cleaning and preprocessing pipeline
+│   ├── feature_extraction.py                    # Time-domain and fault feature extraction
+│   ├── train_models.py                          # Group-split model training script
+│   ├── evaluate_models.py                       # Benchmark metrics and confusion matrix evaluation
+│   ├── predict_fault.py                         # Inference script for fault prediction
+│   ├── requirements.txt                         # Python dependencies
+│   └── saved_models/                            # Trained classifier artifacts
 ├── 04_Dataset/
 │   └── raw/                                     # Raw simulation CSV runs
 ├── 05_Results/
