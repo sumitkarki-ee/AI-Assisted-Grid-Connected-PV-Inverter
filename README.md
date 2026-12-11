@@ -48,6 +48,19 @@ Evaluated strictly on 10 unseen simulation runs (1,320 windows) using `GroupShuf
 | **XGBoost** | 89.77% | 91.79% | 86.47% | 88.58% | **0.14%** | 47.9 ms | **6.61 µs** |
 | **SVM (RBF)** | 81.06% | 80.90% | 76.72% | 74.24% | 0.27% | 39.9 ms | 133.10 µs |
 
+## System Architecture & Visual Results
+
+### 1. MATLAB/Simulink Closed-Loop Model (`PV_Inverter_ModelA.slx`)
+![Simulink Architecture](05_Results/waveforms/Simulink_ModelA_Architecture.png)
+
+### 2. Time-Domain Electrical Fault & Disturbance Signatures
+![Waveform Comparison](05_Results/waveforms/Fault_Waveforms_Comparison.png)
+
+### 3. Machine Learning Classifier Benchmark & Confusion Matrices
+| Overall Model Benchmark | Decision Tree Confusion Matrix (94.24% Acc.) |
+| :---: | :---: |
+| ![Model Comparison](05_Results/performance_comparison/Model_Comparison_Chart.png) | ![Decision Tree CM](05_Results/confusion_matrices/CM_Decision_Tree.png) |
+
 ## Quick Start
 1. **Generate Simulink Model & Dataset (MATLAB R2024b):**
    ```matlab
