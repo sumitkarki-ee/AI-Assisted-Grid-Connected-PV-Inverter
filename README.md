@@ -68,6 +68,10 @@ Evaluated strictly on **10 unseen simulation runs** (**1,320 windows**) using `G
 
 
 
+| Overall Model Benchmark | Decision Tree Confusion Matrix (94.24% Acc.) |
+| :---: | :---: |
+| ![Model Comparison](05_Results/ml_model_comparison.png) | ![Decision Tree Confusion Matrix](05_Results/decision_tree_confusion_matrix.png) |
+
 Decision Tree Confusion Matrix Breakdown across the 1,320 held-out windows (730 Class 0, 118 Class 1, 177 Class 2, 236 Class 3, and 59 Class 4 windows):
 
 | True Class \ Predicted | 0: Normal | 1: Grid Sag | 2: Ia Bias | 3: Vdc Bias | 4: Irradiance | Total True |
@@ -96,3 +100,4 @@ AI-Assisted-Grid-Connected-PV-Inverter/
        └── Fault_Waveforms_5Class_v4.png        # Publication-grade 5-class waveform figure
 ├── generate_clean_waveforms.py                  # Reproducible 5-class waveform generator
 └── README.md                                    # Project documentation
+
