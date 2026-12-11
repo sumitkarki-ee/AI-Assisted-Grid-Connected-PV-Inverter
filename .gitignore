@@ -4,3 +4,5 @@
 *.slxc
 *.autosave
 __pycache__/
+slprj/
+02_MATLAB_Simulink/exports/
