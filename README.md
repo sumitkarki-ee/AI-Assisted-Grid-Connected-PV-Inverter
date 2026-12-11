@@ -1,89 +1,77 @@
-﻿# AI-Assisted Fault Detection and Classification of a Three-Phase Grid-Connected Solar PV Inverter
+﻿# AI-Assisted Three-Phase Grid-Connected PV Inverter: Fault & Disturbance Diagnosis
 
-End-to-end power electronics simulation and machine-learning fault diagnosis pipeline built in **MATLAB/Simulink (R2024b)** and **Python 3.13**.
+A reproducible MATLAB/Simulink and Python machine-learning benchmark for **5-class fault and disturbance classification** (Classes 0–4) on a **12 kWp three-phase grid-connected PV inverter** ($V_{\text{dc}} = 700\text{ V}$, $400\text{ V}_{\text{L-L}} / 50\text{ Hz}$ grid, $f_s = 10\text{ kHz}$). The repository integrates Simulink circuit and control models (`PV_Inverter_Circuit.slx` and `PV_Inverter_ModelA.slx`), time-domain electrical fault signatures across macro (`0.30–1.30 s`) and fault-inception zoom (`0.44–0.58 s`) windows, and supervised ML classifiers evaluated across held-out simulation runs.
 
-## System Overview
-- **PV Array & Boost Stage:** 12 kWp PV array ($V_{\text{mpp}} = 500\text{ V}$) stepped up to a regulated $700\text{ V}$ DC-link ($C_{\text{dc}} = 2000\ \mu\text{F}$).
-- **Grid-Connected Inverter & LCL Filter:** Three-phase VSI feeding a 400 V L-L RMS, 50 Hz utility grid through a passively damped LCL filter ($L_1 = 1.5\text{ mH}$, $L_2 = 0.75\text{ mH}$, $C_f = 10\ \mu\text{F}$, $f_{\text{res}} = 2250.8\text{ Hz}$).
-- **Closed-Loop Digital Control:** Outer DC-link voltage PI controller generating active current reference ($I_d^*$) with inner current regulation at 10 kHz sampling ($T_s = 100\ \mu\text{s}$).
-- **Event & Fault Taxonomy (Classes 0â€“4):**
-  - `Class 0`: Normal Grid-Connected Operation
-  - `Class 1`: Grid Voltage Sag (55%â€“85% nominal voltage)
-  - `Class 2`: AC Current Sensor Bias (Â± DC offset on phase-A current measurement)
-  - `Class 3`: DC-Link Voltage Sensor Bias (Â± offset on $V_{\text{dc}}$ measurement)
-  - `Class 4`: Environmental Solar Irradiance Change (distinguished from electrical faults)
+## Key Highlights
 
-## Repository Structure
-```text
-AI-Assisted-Grid-Connected-PV-Inverter/
-â”œâ”€â”€ 02_MATLAB_Simulink/
-â”‚   â”œâ”€â”€ build_model_a.m              # Automated Simulink R2024b model builder
-â”‚   â”œâ”€â”€ generate_dataset.m           # Multi-scenario sweep exporting 37 CSV runs
-â”‚   â”œâ”€â”€ PV_Inverter_ModelA.slx       # Compiled closed-loop Simulink model
-â”‚   â””â”€â”€ functions/
-â”‚       â””â”€â”€ init_system_params.m     # Electrical & control parameter definitions
-â”œâ”€â”€ 03_Python_AI_ML/
-â”‚   â”œâ”€â”€ requirements.txt
-â”‚   â”œâ”€â”€ preprocess.py                # Startup transient removal & dataset consolidation
-â”‚   â”œâ”€â”€ feature_extraction.py        # 20 ms (1-cycle) time & FFT feature engineering (62 features)
-â”‚   â”œâ”€â”€ train_models.py              # Run-grouped training (zero window data leakage)
-â”‚   â”œâ”€â”€ evaluate_models.py           # Confusion matrices, FAR, detection delay & latency
-â”‚   â””â”€â”€ predict_fault.py             # Window-by-window fault diagnostic inference
-â”œâ”€â”€ 04_Dataset/
-â”‚   â”œâ”€â”€ dataset_manifest.csv
-â”‚   â”œâ”€â”€ raw/                         # 37 independent simulation runs (15,001 rows each)
-â”‚   â””â”€â”€ processed/                   # Clean time-series & 4,892 windowed feature vectors
-â””â”€â”€ 05_Results/
-    â”œâ”€â”€ confusion_matrices/
-    â””â”€â”€ performance_comparison/
-```
+* **Physically Accurate Operating Baseline:** Maintains a nominal $700\text{ V}$ DC-link ($V_{\text{dc}}$), active power around $11.8\text{–}12\text{ kW}$ ($P_{\text{ac}}$), and Phase-A grid current near $\pm 24.1\text{–}24.5\text{ A}$ peak at $50\text{ Hz}$ without controller integrator windup.
+* **Distinct 5-Class Fault Signatures ($t = 0.50\text{–}1.10\text{ s}$):** Disturbances injected between $0.50\text{ s}$ and $1.10\text{ s}$ create clear macro DC/power shifts and zoomed Phase-A current signatures across normal operation (Class 0), grid voltage sag (Class 1), AC current sensor bias (Class 2), DC-link voltage sensor bias (Class 3), and solar irradiance drop (Class 4).
+* **Strong Held-Out ML Performance:** Across **1,320 held-out windows** (10 unseen runs), tree-based models outperform the baseline—with **Decision Tree** achieving **94.24% accuracy** and a **~1.23% false alarm rate** on normal windows (`9` false positives out of `730` normal windows).
+* **Class-Level Accuracy & Edge Case:** Both Grid Voltage Sag (Class 1: `118/118` windows) and Solar Irradiance Drop (Class 4: `59/59` windows) achieve 100% recall in the Decision Tree confusion matrix, while mild/incipient AC current sensor bias (Class 2) accounts for the primary misclassification toward normal windows (`58/177` windows).
 
-## Experimental Results (Held-Out Simulation Runs)
-Evaluated strictly on 10 unseen simulation runs (1,320 windows) using `GroupShuffleSplit` by `run_id`:
+## System Architecture & Models
 
-| Classifier | Accuracy | Macro Precision | Macro Recall | Macro F1 | False Alarm Rate | Detection Delay | Inference Time |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Decision Tree** | **94.24%** | **97.01%** | **92.44%** | **94.24%** | 1.23% | **21.9 ms** | 10.63 Âµs |
-| **Random Forest** | **92.12%** | **93.04%** | **89.64%** | **91.11%** | **0.41%** | **21.9 ms** | 59.82 Âµs |
-| **XGBoost** | 89.77% | 91.79% | 86.47% | 88.58% | **0.14%** | 47.9 ms | **6.61 Âµs** |
-| **SVM (RBF)** | 81.06% | 80.90% | 76.72% | 74.24% | 0.27% | 39.9 ms | 133.10 Âµs |
+| Model / Module | Domain / Stack | Rating & Sampling | Primary Role |
+| :--- | :--- | :--- | :--- |
+| **PV Inverter Real Circuit** (`PV_Inverter_Circuit.slx`) | MATLAB / Simulink | $12\text{ kWp}$, $700\text{ V}_{\text{dc}}$, $400\text{ V}_{\text{L-L}} / 50\text{ Hz}$ | Detailed three-phase inverter power circuit and grid interface |
+| **Model A Control & Fault Model** (`PV_Inverter_ModelA.slx`) | MATLAB / Simulink | $f_s = 10\text{ kHz}$, fault window $0.50\text{–}1.10\text{ s}$ | Closed-loop inverter control and 5-class fault/disturbance injection |
+| **Waveform & Visual Pipeline** (`generate_clean_waveforms.py` / MATLAB) | Python / MATLAB | 300 DPI, macro (`0.30–1.30 s`) & zoom (`0.44–0.58 s`) | Exports clean circuit diagrams and 5-class waveform figures |
+| **ML Classification Suite** (`03_Python_AI_ML/`) | Python (scikit-learn / XGBoost) | 1,320 held-out windows, 5 classes | Trains and benchmarks Decision Tree, Random Forest, XGBoost, and SVM-RBF |
 
-## System Architecture & Visual Results
+## Operating & Fault Classes (Classes 0–4)
 
-### 1. Physical Power Electronics Topology (Simscape Electrical)
-* **File:** `02_MATLAB_Simulink/PV_Inverter_Circuit.slx`
-* **Components:** 12 kWp Solar PV Array, DC-DC Boost Converter ($L_{\text{boost}} = 3\text{ mH}$, $10\text{ kHz}$ MOSFET), $2000\ \mu\text{F}$ DC-Link ($700\text{ V}$), 3-Phase IGBT VSI, LCL Filter, and $400\text{ V} / 50\text{ Hz}$ Utility Grid.
+| Class | Operating / Fault Condition | Disturbance Window | Key Time-Domain Signature |
+| :--- | :--- | :--- | :--- |
+| **Class 0** | Normal Grid-Connected Operation | Baseline ($0.00\text{–}1.50\text{ s}$) | Steady $V_{\text{dc}} \approx 700\text{ V}$, $P_{\text{ac}} \approx 11.8\text{ kW}$, sinusoidal $50\text{ Hz}$ $I_{\text{grid,a}} \approx \pm 24.1\text{ A}$ |
+| **Class 1** | Grid Voltage Sag | $t = 0.50\text{–}1.10\text{ s}$ | Active power drops ($\approx 8.5\text{ kW}$), grid current rises for power transfer, brief DC-link swell |
+| **Class 2** | AC Current Sensor Bias | $t = 0.50\text{–}1.10\text{ s}$ | DC offset shift on Phase-A current ($I_{\text{grid,a}}$) with $100\text{ Hz}$ power oscillation |
+| **Class 3** | DC-Link Voltage Sensor Bias | $t = 0.50\text{–}1.10\text{ s}$ | Step bias jump on measured $V_{\text{dc}}$ with transient controller recovery |
+| **Class 4** | Solar Irradiance Drop | $t = 0.50\text{–}1.10\text{ s}$ | Smooth reduction in $P_{\text{ac}}$ ($\approx 5.9\text{ kW}$) and grid current amplitude ($\approx \pm 12\text{ A}$) |
 
-![Physical Power Circuit](05_Results/waveforms/Simulink_Real_Circuit_v2.png)
+## Visual Results
 
-### 2. Average-Value Dynamic & Fault-Injection Model (Dataset Generation)
-* **File:** `02_MATLAB_Simulink/PV_Inverter_ModelA.slx`
-* **Purpose:** High-speed closed-loop $dq$-control model used to generate 37 multi-scenario fault runs (Classes 0â€“4) for machine learning training.
+### 1. Simulink Circuit & Control Architecture
 
-![Average-Value Simulink Architecture](05_Results/waveforms/Simulink_ModelA_Architecture_v2.png)
+| Real Circuit Topology (`Simulink_Real_Circuit_v2.png`) | Model A Architecture (`Simulink_ModelA_Architecture_v2.png`) |
+| :---: | :---: |
+| ![Real Circuit Topology](05_Results/waveforms/Simulink_Real_Circuit_v2.png) | ![Model A Architecture](05_Results/waveforms/Simulink_ModelA_Architecture_v2.png) |
 
 ### 2. Time-Domain Electrical Fault & Disturbance Signatures
-![Waveform Comparison](05_Results/waveforms/Fault_Waveforms_5Class_v4.png)
+
+![12 kWp Three-Phase PV Inverter 5-Class Waveforms](05_Results/waveforms/Fault_Waveforms_5Class_v4.png)
+
+Left column shows macro DC-link voltage ($V_{\text{dc}}$, left axis) and active power ($P_{\text{ac}}$, right axis) from $0.30\text{ s}$ to $1.30\text{ s}$ with fault window markers at $t = 0.50\text{ s}$ and $t = 1.10\text{ s}$. Right column shows zoomed Phase-A grid current ($I_{\text{grid,a}}$) from $0.44\text{ s}$ to $0.58\text{ s}$ highlighting fault inception at $t = 0.50\text{ s}$.
 
 ### 3. Machine Learning Classifier Benchmark & Confusion Matrices
-| Overall Model Benchmark | Decision Tree Confusion Matrix (94.24% Acc.) |
-| :---: | :---: |
-| ![Model Comparison](05_Results/performance_comparison/Model_Comparison_Chart.png?v=3) | ![Decision Tree CM](05_Results/confusion_matrices/CM_Decision_Tree.png?v=3) |
 
-## Quick Start
-1. **Generate Simulink Model & Dataset (MATLAB R2024b):**
-   ```matlab
-   cd 02_MATLAB_Simulink
-   run('build_model_a.m')
-   run('generate_dataset.m')
-   ```
-2. **Train & Evaluate ML Classifiers (Python 3.x):**
-   ```bash
-   cd 03_Python_AI_ML
-   pip install -r requirements.txt
-   python preprocess.py
-   python feature_extraction.py
-   python train_models.py
-   python evaluate_models.py
-   python predict_fault.py
-   ```
+* **Held-Out Evaluation Set:** **1,320 windows** across 10 unseen simulation runs (`730` Class 0, `118` Class 1, `177` Class 2, `236` Class 3, and `59` Class 4 windows).
+* **Decision Tree Summary:** **94.24% overall accuracy**, **~1.23% false alarm rate** (`9 / 730` normal windows predicted as non-normal), 100% recall on Class 1 (`118/118`) and Class 4 (`59/59`), and `58 / 177` Class 2 windows classified as Class 0.
+
+| True Class \ Predicted | 0: Normal | 1: Grid Sag | 2: Ia Bias | 3: Vdc Bias | 4: Irradiance | Total True |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **0: Normal** | 721 | 0 | 7 | 2 | 0 | 730 |
+| **1: Grid Sag** | 0 | 118 | 0 | 0 | 0 | 118 |
+| **2: Ia Bias** | 58 | 0 | 119 | 0 | 0 | 177 |
+| **3: Vdc Bias** | 9 | 0 | 0 | 227 | 0 | 236 |
+| **4: Irradiance** | 0 | 0 | 0 | 0 | 59 | 59 |
+| **Total Predicted** | 788 | 118 | 126 | 229 | 59 | **1,320** |
+
+*(If you also have a saved benchmark/confusion-matrix figure in `05_Results/`, embed it here with `![ML Benchmark](05_Results/<your_ml_plot_filename>.png)`.)*
+
+## Repository Structure
+
+```text
+AI-Assisted-Grid-Connected-PV-Inverter/
+├── 02_MATLAB_Simulink/
+│   ├── PV_Inverter_Circuit.slx                  # Detailed 12 kWp three-phase inverter circuit
+│   └── PV_Inverter_ModelA.slx                  # Control & 5-class fault simulation model
+├── 03_Python_AI_ML/                            # Feature extraction, training & evaluation scripts
+├── 04_Dataset/
+│   └── raw/                                    # Raw simulation CSV runs
+├── 05_Results/
+│   └── waveforms/
+│       ├── Simulink_Real_Circuit_v2.png        # Exported real circuit diagram
+│       ├── Simulink_ModelA_Architecture_v2.png # Exported Model A architecture diagram
+│       └── Fault_Waveforms_5Class_v4.png       # Publication-grade 5-class waveform figure
+├── generate_clean_waveforms.py                 # Reproducible 5-class waveform generator
+└── README.md                                   # Project documentation
