@@ -54,7 +54,7 @@ Evaluated strictly on 10 unseen simulation runs (1,320 windows) using `GroupShuf
 ![Simulink Architecture](05_Results/waveforms/Simulink_ModelA_Architecture.png)
 
 ### 2. Time-Domain Electrical Fault & Disturbance Signatures
-![Waveform Comparison](05_Results/waveforms/Fault_Waveforms_Comparison.png)
+![Waveform Comparison](05_Results/waveforms/Fault_Waveforms_5Class.png)
 
 ### 3. Machine Learning Classifier Benchmark & Confusion Matrices
 | Overall Model Benchmark | Decision Tree Confusion Matrix (94.24% Acc.) |
