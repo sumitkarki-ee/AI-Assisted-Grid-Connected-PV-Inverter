@@ -1,11 +1,13 @@
 # AI-Assisted Fault Detection and Classification of a Three-Phase Grid-Connected Solar PV Inverter
 
-End-to-end power electronics simulation and machine-learning fault diagnosis pipeline built in **MATLAB/Simulink (R2024b)** and **Python 3.13**.
+End-to-end power electronics simulation and machine-learning fault diagnosis pipeline built in **MATLAB/Simulink (R2024b)**, **Simscape Electrical**, and **Python 3.13**.
 
 ## System Overview
-- **PV Array & Boost Stage:** 12 kWp PV array ($V_{\text{mpp}} = 500\text{ V}$) stepped up to a regulated $700\text{ V}$ DC-link ($C_{\text{dc}} = 2000\ \mu\text{F}$).
-- **Grid-Connected Inverter & LCL Filter:** Three-phase VSI feeding a 400 V L-L RMS, 50 Hz utility grid through a passively damped LCL filter ($L_1 = 1.5\text{ mH}$, $L_2 = 0.75\text{ mH}$, $C_f = 10\ \mu\text{F}$, $f_{\text{res}} = 2250.8\text{ Hz}$).
-- **Closed-Loop Digital Control:** Outer DC-link voltage PI controller generating active current reference ($I_d^*$) with inner current regulation at 10 kHz sampling ($T_s = 100\ \mu\text{s}$).
+- **PV Array & Boost Stage:** 12 kWp PV array ($V_{\text{mpp}} = 500\text{ V}$) stepped up to a regulated $700\text{ V}$ DC-link ($C_{\text{dc}} = 2000\ \mu\text{F}$, $L_{\text{boost}} = 3\text{ mH}$, $f_{\text{sw}} = 10\text{ kHz}$).
+- **Grid-Connected Inverter & LCL Filter:** Three-phase IGBT VSI feeding a 400 V L-L RMS, 50 Hz utility grid through a passively damped LCL filter ($L_1 = 1.5\text{ mH}$, $L_2 = 0.75\text{ mH}$, $C_f = 10\ \mu\text{F}$, $f_{\text{res}} = 2250.8\text{ Hz}$).
+- **Dual Simulation Models:**
+  - **Physical Switching Topology (`PV_Inverter_Circuit.slx`):** Simscape Electrical hardware-level model featuring the 12 kWp PV Array, MOSFET/Diode Boost Converter, DC-Link Capacitor, 3-Phase IGBT Universal Bridge, LCL Filter, and 3-Phase Programmable Grid Source (`powergui` Discrete solver at $T_s = 10\ \mu\text{s}$).
+  - **Average-Value Dynamic Model (`PV_Inverter_ModelA.slx`):** High-speed closed-loop $dq$-control model with outer DC-link voltage PI regulation and inner current control ($f_s = 10\text{ kHz}$) used to generate multi-scenario fault datasets.
 - **Event & Fault Taxonomy (Classes 0–4):**
   - `Class 0`: Normal Grid-Connected Operation
   - `Class 1`: Grid Voltage Sag (55%–85% nominal voltage)
@@ -17,9 +19,11 @@ End-to-end power electronics simulation and machine-learning fault diagnosis pip
 ```text
 AI-Assisted-Grid-Connected-PV-Inverter/
 ├── 02_MATLAB_Simulink/
-│   ├── build_model_a.m              # Automated Simulink R2024b model builder
+│   ├── build_real_circuit.m         # Simscape Electrical physical circuit builder
+│   ├── build_model_a.m              # Automated average-value Simulink model builder
 │   ├── generate_dataset.m           # Multi-scenario sweep exporting 37 CSV runs
-│   ├── PV_Inverter_ModelA.slx       # Compiled closed-loop Simulink model
+│   ├── PV_Inverter_Circuit.slx      # Switching-level Simscape Electrical circuit model
+│   ├── PV_Inverter_ModelA.slx       # Closed-loop dynamic fault-injection model
 │   └── functions/
 │       └── init_system_params.m     # Electrical & control parameter definitions
 ├── 03_Python_AI_ML/
@@ -35,46 +39,5 @@ AI-Assisted-Grid-Connected-PV-Inverter/
 │   └── processed/                   # Clean time-series & 4,892 windowed feature vectors
 └── 05_Results/
     ├── confusion_matrices/
-    └── performance_comparison/
-```
-
-## Experimental Results (Held-Out Simulation Runs)
-Evaluated strictly on 10 unseen simulation runs (1,320 windows) using `GroupShuffleSplit` by `run_id`:
-
-| Classifier | Accuracy | Macro Precision | Macro Recall | Macro F1 | False Alarm Rate | Detection Delay | Inference Time |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Decision Tree** | **94.24%** | **97.01%** | **92.44%** | **94.24%** | 1.23% | **21.9 ms** | 10.63 µs |
-| **Random Forest** | **92.12%** | **93.04%** | **89.64%** | **91.11%** | **0.41%** | **21.9 ms** | 59.82 µs |
-| **XGBoost** | 89.77% | 91.79% | 86.47% | 88.58% | **0.14%** | 47.9 ms | **6.61 µs** |
-| **SVM (RBF)** | 81.06% | 80.90% | 76.72% | 74.24% | 0.27% | 39.9 ms | 133.10 µs |
-
-## System Architecture & Visual Results
-
-### 1. MATLAB/Simulink Closed-Loop Model (`PV_Inverter_ModelA.slx`)
-![Simulink Architecture](05_Results/waveforms/Simulink_ModelA_Architecture.png)
-
-### 2. Time-Domain Electrical Fault & Disturbance Signatures
-![Waveform Comparison](05_Results/waveforms/Fault_Waveforms_5Class.png)
-
-### 3. Machine Learning Classifier Benchmark & Confusion Matrices
-| Overall Model Benchmark | Decision Tree Confusion Matrix (94.24% Acc.) |
-| :---: | :---: |
-| ![Model Comparison](05_Results/performance_comparison/Model_Comparison_Chart.png) | ![Decision Tree CM](05_Results/confusion_matrices/CM_Decision_Tree.png) |
-
-## Quick Start
-1. **Generate Simulink Model & Dataset (MATLAB R2024b):**
-   ```matlab
-   cd 02_MATLAB_Simulink
-   run('build_model_a.m')
-   run('generate_dataset.m')
-   ```
-2. **Train & Evaluate ML Classifiers (Python 3.x):**
-   ```bash
-   cd 03_Python_AI_ML
-   pip install -r requirements.txt
-   python preprocess.py
-   python feature_extraction.py
-   python train_models.py
-   python evaluate_models.py
-   python predict_fault.py
-   ```
+    ├── performance_comparison/
+    └── waveforms/
