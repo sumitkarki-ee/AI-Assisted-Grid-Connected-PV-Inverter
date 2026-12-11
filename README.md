@@ -7,35 +7,35 @@
 ![Classification](https://img.shields.io/badge/Classes-0_to_4_(5--Class)-D97706?style=flat-square)
 ![Benchmark](https://img.shields.io/badge/Decision_Tree-94.24%25_Acc-0F766E?style=flat-square)
 
-A reproducible MATLAB/Simulink and Python machine-learning benchmark for **5-class fault and disturbance classification** (Classes 0–4) on a **12 kWp three-phase grid-connected PV inverter** (Vdc = 700 V, 400 V L-L / 50 Hz grid, fs = 10 kHz). The workflow combines detailed Simulink circuit and control models (`PV_Inverter_Circuit.slx` and `PV_Inverter_ModelA.slx`), macro and fault-inception zoomed time-domain signatures (t = 0.50–1.10 s), and supervised classifiers evaluated across held-out simulation runs.
+A reproducible MATLAB/Simulink and Python machine-learning benchmark for **5-class fault and disturbance classification** (Classes 0–4) on a **12 kWp three-phase grid-connected PV inverter** ($V_{\text{dc}} = 700\text{ V}$, $400\text{ V}_{\text{L-L}} / 50\text{ Hz}$ grid, $f_s = 10\text{ kHz}$). The workflow combines detailed Simulink circuit and control models (`PV_Inverter_Circuit.slx` and `PV_Inverter_ModelA.slx`), macro and fault-inception zoomed time-domain signatures ($t = 0.50\text{–}1.10\text{ s}$), and supervised classifiers evaluated across held-out simulation runs.
 
 > **Reproduce & Inspect:** Run `generate_clean_waveforms.py` in Python or the combined Simulink export script in MATLAB to regenerate and inspect the 300-DPI circuit diagrams and 5-class waveform figures directly from the repository.
 
 ## Key Highlights
 
-- **Physically Accurate Operating Baseline:** Nominal steady-state operation maintains a 700 V DC-link (Vdc), active power around 11.8–12 kW (Pac), and Phase-A grid current near ±24.1–24.5 A peak at 50 Hz without controller integrator windup.
-- **Distinct 5-Class Fault Signatures (t = 0.50–1.10 s):** Disturbances injected between 0.50 s and 1.10 s produce separable macro DC/power shifts and zoomed Phase-A current transients across normal operation (Class 0), grid voltage sag (Class 1), AC current sensor bias (Class 2), DC-link voltage sensor bias (Class 3), and solar irradiance drop (Class 4).
-- **Group-Split Held-Out Benchmarking:** Evaluated strictly on 10 unseen simulation runs (1,320 windows) using `GroupShuffleSplit` by `run_id`, where **Decision Tree** leads with **94.24% accuracy** and **94.24% macro F1**, **Random Forest** achieves **92.12% accuracy** and **0.41% false alarm rate**, **XGBoost** achieves **6.61 µs** inference time and **0.14% false alarm rate**, and **SVM (RBF)** reaches **81.06% accuracy**.
-- **High-Recall Fault Classes & Known Edge Case:** Grid Voltage Sag (Class 1: 118/118 windows) and Solar Irradiance Drop (Class 4: 59/59 windows) achieve 100% recall in the Decision Tree confusion matrix, while mild or incipient AC current sensor bias (Class 2) accounts for the primary overlap with normal operation (58/177 windows).
+* **Physically Accurate Operating Baseline:** Nominal steady-state operation maintains a $700\text{ V}$ DC-link ($V_{\text{dc}}$), active power around $11.8\text{–}12\text{ kW}$ ($P_{\text{ac}}$), and Phase-A grid current near $\pm 24.1\text{–}24.5\text{ A}$ peak at $50\text{ Hz}$ without controller integrator windup.
+* **Distinct 5-Class Fault Signatures ($t = 0.50\text{–}1.10\text{ s}$):** Disturbances injected between $0.50\text{ s}$ and $1.10\text{ s}$ produce separable macro DC/power shifts and zoomed Phase-A current transients across normal operation (Class 0), grid voltage sag (Class 1), AC current sensor bias (Class 2), DC-link voltage sensor bias (Class 3), and solar irradiance drop (Class 4).
+* **Group-Split Held-Out Benchmarking:** Evaluated strictly on 10 unseen simulation runs (1,320 windows) using `GroupShuffleSplit` by `run_id`, where **Decision Tree** leads with **94.24% accuracy** and **94.24% macro F1**, **Random Forest** achieves **92.12% accuracy** and **0.41% false alarm rate**, **XGBoost** achieves **6.61 µs** inference time and **0.14% false alarm rate**, and **SVM (RBF)** reaches **81.06% accuracy**.
+* **High-Recall Fault Classes & Known Edge Case:** Grid Voltage Sag (Class 1: 118/118 windows) and Solar Irradiance Drop (Class 4: 59/59 windows) achieve 100% recall in the Decision Tree confusion matrix, while mild or incipient AC current sensor bias (Class 2) accounts for the primary overlap with normal operation (58/177 windows).
 
 ## System Architecture & Models
 
 | Model / Module | Domain / Stack | Rating & Sampling | Primary Role |
 | :--- | :--- | :--- | :--- |
-| PV Inverter Real Circuit (`PV_Inverter_Circuit.slx`) | MATLAB / Simulink | 12 kWp, 700 Vdc, 400 V L-L / 50 Hz | Detailed three-phase inverter power stage, filter, and grid interface |
-| Model A Control & Fault Model (`PV_Inverter_ModelA.slx`) | MATLAB / Simulink | fs = 10 kHz, fault window 0.50–1.10 s | Closed-loop control dynamics and 5-class fault/disturbance injection |
-| Waveform & Visual Pipeline (`generate_clean_waveforms.py` / MATLAB) | Python / MATLAB | 300 DPI, macro (0.30–1.30 s) & zoom (0.44–0.58 s) | Generates clean circuit exports and 5-class time-domain figures |
+| PV Inverter Real Circuit (`PV_Inverter_Circuit.slx`) | MATLAB / Simulink | $12\text{ kWp}$, $700\text{ V}_{\text{dc}}$, $400\text{ V}_{\text{L-L}} / 50\text{ Hz}$ | Detailed three-phase inverter power stage, filter, and grid interface |
+| Model A Control & Fault Model (`PV_Inverter_ModelA.slx`) | MATLAB / Simulink | $f_s = 10\text{ kHz}$, fault window $0.50\text{–}1.10\text{ s}$ | Closed-loop control dynamics and 5-class fault/disturbance injection |
+| Waveform & Visual Pipeline (`generate_clean_waveforms.py` / MATLAB) | Python / MATLAB | 300 DPI, macro ($0.30\text{–}1.30\text{ s}$) & zoom ($0.44\text{–}0.58\text{ s}$) | Generates clean circuit exports and 5-class time-domain figures |
 | ML Classification Suite (`03_Python_AI_ML/`) | Python | 1,320 held-out windows, 5 classes | Trains and evaluates Decision Tree, Random Forest, XGBoost, and SVM-RBF |
 
 ## Operating & Fault Classes (Classes 0–4)
 
 | Class | Operating / Fault Condition | Disturbance Window | Key Time-Domain Signature |
 | :--- | :--- | :--- | :--- |
-| Class 0 | Normal Grid-Connected Operation | Baseline (0.00–1.50 s) | Steady Vdc ≈ 700 V, Pac ≈ 11.8 kW, clean 50 Hz Igrid,a ≈ ±24.1 A |
-| Class 1 | Grid Voltage Sag | t = 0.50–1.10 s | Active power drops (≈ 8.5 kW), grid current rises to support power, brief DC-link swell |
-| Class 2 | AC Current Sensor Bias | t = 0.50–1.10 s | DC offset shift on Phase-A current (Igrid,a) accompanied by 100 Hz power ripple |
-| Class 3 | DC-Link Voltage Sensor Bias | t = 0.50–1.10 s | Step bias jump on measured Vdc with transient controller recovery |
-| Class 4 | Solar Irradiance Drop | t = 0.50–1.10 s | Smooth reduction in Pac (≈ 5.9 kW) and grid current amplitude (≈ ±12 A) |
+| Class 0 | Normal Grid-Connected Operation | Baseline ($0.00\text{–}1.50\text{ s}$) | Steady $V_{\text{dc}} \approx 700\text{ V}$, $P_{\text{ac}} \approx 11.8\text{ kW}$, clean $50\text{ Hz}$ $I_{\text{grid,a}} \approx \pm 24.1\text{ A}$ |
+| Class 1 | Grid Voltage Sag | $t = 0.50\text{–}1.10\text{ s}$ | Active power drops ($\approx 8.5\text{ kW}$), grid current rises to support power, brief DC-link swell |
+| Class 2 | AC Current Sensor Bias | $t = 0.50\text{–}1.10\text{ s}$ | DC offset shift on Phase-A current ($I_{\text{grid,a}}$) accompanied by $100\text{ Hz}$ power ripple |
+| Class 3 | DC-Link Voltage Sensor Bias | $t = 0.50\text{–}1.10\text{ s}$ | Step bias jump on measured $V_{\text{dc}}$ with transient controller recovery |
+| Class 4 | Solar Irradiance Drop | $t = 0.50\text{–}1.10\text{ s}$ | Smooth reduction in $P_{\text{ac}}$ ($\approx 5.9\text{ kW}$) and grid current amplitude ($\approx \pm 12\text{ A}$) |
 
 ## Visual Results
 
@@ -53,7 +53,7 @@ A reproducible MATLAB/Simulink and Python machine-learning benchmark for **5-cla
 
 ![12 kWp Three-Phase PV Inverter 5-Class Waveforms](05_Results/waveforms/Fault_Waveforms_5Class_v4.png)
 
-The left column displays macro DC-link voltage (Vdc, left axis) and active power (Pac, right axis) from 0.30 s to 1.30 s with dashed markers at fault inception (t = 0.50 s) and fault clearance (t = 1.10 s). The right column displays zoomed Phase-A grid current (Igrid,a) from 0.44 s to 0.58 s highlighting fault inception at t = 0.50 s across Classes 0–4.
+The left column displays macro DC-link voltage ($V_{\text{dc}}$, left axis) and active power ($P_{\text{ac}}$, right axis) from $0.30\text{ s}$ to $1.30\text{ s}$ with dashed markers at fault inception ($t = 0.50\text{ s}$) and fault clearance ($t = 1.10\text{ s}$). The right column displays zoomed Phase-A grid current ($I_{\text{grid,a}}$) from $0.44\text{ s}$ to $0.58\text{ s}$ highlighting fault inception at $t = 0.50\text{ s}$ across Classes 0–4.
 
 ### 3. Experimental Results & Machine Learning Classifier Benchmark
 
@@ -65,8 +65,6 @@ Evaluated strictly on **10 unseen simulation runs** (**1,320 windows**) using `G
 | **Random Forest** | **92.12%** | **93.04%** | **89.64%** | **91.11%** | **0.41%** | **21.9 ms** | 59.82 µs |
 | **XGBoost** | 89.77% | 91.79% | 86.47% | 88.58% | **0.14%** | 47.9 ms | **6.61 µs** |
 | **SVM (RBF)** | 81.06% | 80.90% | 76.72% | 74.24% | 0.27% | 39.9 ms | 133.10 µs |
-
-
 
 | Overall Model Benchmark | Decision Tree Confusion Matrix (94.24% Acc.) |
 | :---: | :---: |
@@ -83,6 +81,26 @@ Decision Tree Confusion Matrix Breakdown across the 1,320 held-out windows (730 
 | 4: Irradiance | 0 | 0 | 0 | 0 | 59 | 59 |
 | Total Predicted | 788 | 118 | 126 | 229 | 59 | 1,320 |
 
+## System Equations & Fault Injection Formulation
+
+### DC-Link Power Balance & Synchronous $dq$-Frame Control
+
+$$C_{\text{dc}} V_{\text{dc}} \frac{dV_{\text{dc}}}{dt} = P_{\text{pv}} - P_{\text{ac}} - P_{\text{loss}}$$
+
+$$P_{\text{ac}} = \frac{3}{2}\left(v_d i_d + v_q i_q\right), \qquad Q_{\text{ac}} = \frac{3}{2}\left(v_q i_d - v_d i_q\right)$$
+
+$$V_{\text{grid,peak}} = V_{\text{L-L,rms}} \sqrt{\frac{2}{3}} \quad \text{or} \quad I_{\text{peak}} = \frac{P_{\text{ac}}\sqrt{2}}{\sqrt{3}\,V_{\text{L-L,rms}}}$$
+
+### Fault & Sensor Bias Injection Models ($t \in [0.50\text{ s},\, 1.10\text{ s}]$)
+
+| Parameter / Fault Type | Formulation / Definition | Physical Effect ($t \in [0.50\text{ s},\, 1.10\text{ s}]$) |
+| :--- | :--- | :--- |
+| Grid Voltage Sag (Class 1) | $v_{\text{grid,sag}}(t) = (1 - k_{\text{sag}})\,v_{\text{grid}}(t)$ | Reduces grid voltage amplitude; raises grid current for power transfer with brief $V_{\text{dc}}$ swell |
+| AC Current Sensor Bias (Class 2) | $i_{\text{meas},a}(t) = i_{\text{grid},a}(t) + \Delta I_{\text{bias}}$ | Injects DC offset on Phase-A current and induces $2\omega_g$ ($100\text{ Hz}$) active/reactive power ripple |
+| DC-Link Voltage Sensor Bias (Class 3) | $V_{\text{dc,meas}}(t) = V_{\text{dc}}(t) + \Delta V_{\text{bias}}$ | Shifts measured DC-link voltage step, triggering transient inner/outer control response |
+| Solar Irradiance Drop (Class 4) | $G_{\text{eff}}(t) = G_0 - \Delta G(t), \quad P_{\text{pv}} \propto G_{\text{eff}}$ | Lowers available PV array power ($P_{\text{ac}}$) and proportional AC current amplitude |
+| Classifier Evaluation Metrics | $\text{Acc} = \frac{TP + TN}{N}, \quad \text{FAR} = \frac{FP_{\text{normal}}}{N_{\text{normal}}}$ | Computed over 1,320 held-out windows across 10 unseen runs (`GroupShuffleSplit` by `run_id`) |
+
 ## Repository Structure
 
 ```text
@@ -94,10 +112,11 @@ AI-Assisted-Grid-Connected-PV-Inverter/
 ├── 04_Dataset/
 │   └── raw/                                     # Raw simulation CSV runs
 ├── 05_Results/
+│   ├── ml_model_comparison.png                  # Classifier accuracy & macro F1 comparison chart
+│   ├── decision_tree_confusion_matrix.png       # Decision Tree confusion matrix plot
 │   └── waveforms/
 │       ├── Simulink_Real_Circuit_v2.png         # Full-width exported real circuit diagram
-       ├── Simulink_ModelA_Architecture_v2.png  # Full-width exported Model A architecture
-       └── Fault_Waveforms_5Class_v4.png        # Publication-grade 5-class waveform figure
+│       ├── Simulink_ModelA_Architecture_v2.png  # Full-width exported Model A architecture
+│       └── Fault_Waveforms_5Class_v4.png        # Publication-grade 5-class waveform figure
 ├── generate_clean_waveforms.py                  # Reproducible 5-class waveform generator
 └── README.md                                    # Project documentation
-
