@@ -1,5 +1,5 @@
 Model,Accuracy_%,Macro_Precision_%,Macro_Recall_%,Macro_F1_%,False_Alarm_Rate_%,Detection_Delay_ms,Inference_us_per_win
-Decision_Tree,94.24,97.01,92.44,94.24,1.23,21.9,10.63
-Random_Forest,92.12,93.04,89.64,91.11,0.41,21.9,59.82
-XGBoost,89.77,91.79,86.47,88.58,0.14,47.9,6.61
-SVM_RBF,81.06,80.9,76.72,74.24,0.27,39.9,133.1
+Decision_Tree,94.24,97.01,92.44,94.24,1.23,21.9,16.04
+Random_Forest,92.12,93.04,89.64,91.11,0.41,21.9,59.97
+XGBoost,89.77,91.79,86.47,88.58,0.14,47.9,17.35
+SVM_RBF,81.06,80.9,76.72,74.24,0.27,39.9,244.26
