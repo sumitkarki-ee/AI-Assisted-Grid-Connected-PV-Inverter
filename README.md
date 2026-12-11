@@ -66,9 +66,7 @@ Evaluated strictly on **10 unseen simulation runs** (**1,320 windows**) using `G
 | **XGBoost** | 89.77% | 91.79% | 86.47% | 88.58% | **0.14%** | 47.9 ms | **6.61 µs** |
 | **SVM (RBF)** | 81.06% | 80.90% | 76.72% | 74.24% | 0.27% | 39.9 ms | 133.10 µs |
 
-| Overall Model Benchmark | Decision Tree Confusion Matrix (94.24% Acc.) |
-| :---: | :---: |
-| ![Model Comparison](05_Results/ml_model_comparison.png) | ![Decision Tree Confusion Matrix](05_Results/decision_tree_confusion_matrix.png) |
+
 
 Decision Tree Confusion Matrix Breakdown across the 1,320 held-out windows (730 Class 0, 118 Class 1, 177 Class 2, 236 Class 3, and 59 Class 4 windows):
 
