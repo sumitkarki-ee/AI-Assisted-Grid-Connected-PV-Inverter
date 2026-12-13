@@ -53,6 +53,7 @@ A reproducible MATLAB/Simulink and Python machine-learning benchmark for **5-cla
 
 ![12 kWp Three-Phase PV Inverter 5-Class Waveforms](02_MATLAB_Simulink/clean_figures/fault_signatures_combined.png)
 
+caption = (
     r"The left column displays macro DC-link voltage ($V_{\text{dc}}$, left axis) "
     r"and active power ($P_{\text{ac}}$, right axis) from $0.00\text{ s}$ to $2.10\text{ s}$ "
     r"with dashed markers at fault inception ($t = 0.50\text{ s}$) and fault clearance "
@@ -60,6 +61,7 @@ A reproducible MATLAB/Simulink and Python machine-learning benchmark for **5-cla
     r"($I_{\text{g,a}}$) from $0.38\text{ s}$ to $0.68\text{ s}$ highlighting fault inception "
     r"at $t = 0.50\text{ s}$, and the right column displays mid-fault Phase-A grid "
     r"current ($I_{\text{g,a}}$) from $0.62\text{ s}$ to $0.86\text{ s}$ across Classes 0-4."
+)
 
 ### 3. Experimental Results & Machine Learning Classifier Benchmark
 
