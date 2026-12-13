@@ -624,10 +624,10 @@ end
 function wire_top_level(m)
     connections = {
         % Forward Power Conversion Path
-        '03_Boost_Converter/1', '01_PV_Array/1';          % V_pv
-        '01_PV_Array/1',        '03_Boost_Converter/1';   % I_pv
+        '03_Boost_Converter/1', '01_PV_Array/1';          % V_pv -> PV Array
+        '01_PV_Array/1',        '03_Boost_Converter/1';   % I_pv -> Boost
         '03_Boost_Converter/1', '02_IncCond_MPPT/1';      % V_pv -> MPPT
-        '01_PV_Array/1',        '02_IncCond_MPPT/2';      % I_pv -> MPPT
+        '01_PV_Array/2',        '02_IncCond_MPPT/2';      % I_pv -> MPPT
         '02_IncCond_MPPT/1',    '03_Boost_Converter/2';   % Duty -> Boost
         '04_DC_Link/1',         '03_Boost_Converter/3';   % V_dc -> Boost
         '03_Boost_Converter/3', '04_DC_Link/1';           % I_boost_out -> DC-Link
@@ -640,17 +640,17 @@ function wire_top_level(m)
         % Fault & Environmental Disturbance Routing
         '06_LCL_Filter/2',      '09_Fault_Injection/1';   % I_g_true -> Faults
         '04_DC_Link/1',         '09_Fault_Injection/2';   % V_dc_true -> Faults
-        '09_Fault_Injection/1', '01_PV_Array/2';          % G -> PV
-        '09_Fault_Injection/2', '01_PV_Array/3';          % T -> PV
+        '09_Fault_Injection/1', '01_PV_Array/2';          % G_out -> PV G
+        '09_Fault_Injection/2', '01_PV_Array/3';          % T_out -> PV T
         '09_Fault_Injection/3', '07_ThreePhase_Grid/1';   % sag_gain -> Grid
 
-        % Closed-Loop Feedback Connections
-        '06_LCL_Filter/3',      '08_ClosedLoop_Control/1';% V_pcc_abc -> PLL/Ctrl
-        '09_Fault_Injection/4', '08_ClosedLoop_Control/2';% I_g_meas -> Ctrl
-        '09_Fault_Injection/5', '08_ClosedLoop_Control/3';% V_dc_meas -> Ctrl
-        '08_ClosedLoop_Control/1', '05_ThreePhase_VSI/2'; % m_abc -> VSI
+        % Closed-Loop Control Feedback & Reference
+        '06_LCL_Filter/3',      '08_ClosedLoop_Control/1';% V_pcc_abc -> Control
+        '09_Fault_Injection/4', '08_ClosedLoop_Control/2';% I_g_meas -> Control
+        '09_Fault_Injection/5', '08_ClosedLoop_Control/3';% V_dc_meas -> Control
+        '08_ClosedLoop_Control/1','05_ThreePhase_VSI/2';  % m_abc -> VSI
 
-        % Measurement & Data Logging Connections
+        % Measurements & Logging (13 inputs to 10_Measurements_Log)
         '03_Boost_Converter/1', '10_Measurements_Log/1';  % V_pv
         '01_PV_Array/1',        '10_Measurements_Log/2';  % I_pv
         '01_PV_Array/2',        '10_Measurements_Log/3';  % P_pv
@@ -658,9 +658,9 @@ function wire_top_level(m)
         '04_DC_Link/1',         '10_Measurements_Log/5';  % V_dc
         '07_ThreePhase_Grid/1', '10_Measurements_Log/6';  % V_grid_abc
         '06_LCL_Filter/2',      '10_Measurements_Log/7';  % I_g_abc
-        '08_ClosedLoop_Control/4', '10_Measurements_Log/8'; % Id
-        '08_ClosedLoop_Control/5', '10_Measurements_Log/9'; % Iq
-        '08_ClosedLoop_Control/2', '10_Measurements_Log/10';% pll_freq
+        '08_ClosedLoop_Control/4','10_Measurements_Log/8';  % Id
+        '08_ClosedLoop_Control/5','10_Measurements_Log/9';  % Iq
+        '08_ClosedLoop_Control/2','10_Measurements_Log/10'; % pll_freq
         '09_Fault_Injection/1', '10_Measurements_Log/11'; % G
         '09_Fault_Injection/2', '10_Measurements_Log/12'; % T
         '09_Fault_Injection/6', '10_Measurements_Log/13'; % fault_label
