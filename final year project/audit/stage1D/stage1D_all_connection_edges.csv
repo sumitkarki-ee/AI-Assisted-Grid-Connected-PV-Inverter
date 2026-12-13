@@ -1,0 +1,1589 @@
+Model,XmlFile,SrcSID,SrcBlockName,SrcBlockType,SrcPortClass,SrcPortNumber,DstSID,DstBlockName,DstBlockType,DstPortClass,DstPortNumber,SignalName,EdgeKind,IsElectricalConnection
+WSCC01,simulink/systems/system_17.xml,16,"Three-Phase V-I Measurement3",Reference,rconn,2,22,"Conn5",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_17.xml,16,"Three-Phase V-I Measurement3",Reference,rconn,1,21,"Conn4",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_17.xml,8,"Three-Phase V-I Measurement1",Reference,rconn,2,19,"Conn2",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_17.xml,8,"Three-Phase V-I Measurement1",Reference,rconn,1,18,"Conn1",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_17.xml,8,"Three-Phase V-I Measurement1",Reference,rconn,3,20,"Conn3",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_17.xml,16,"Three-Phase V-I Measurement3",Reference,rconn,3,23,"Conn6",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_17.xml,24,"Conn7",PMIOPort,rconn,1,8,"Three-Phase V-I Measurement1",Reference,lconn,1,,Branch,YES
+WSCC01,simulink/systems/system_17.xml,25,"Conn8",PMIOPort,rconn,1,8,"Three-Phase V-I Measurement1",Reference,lconn,2,,Branch,YES
+WSCC01,simulink/systems/system_17.xml,26,"Conn9",PMIOPort,rconn,1,8,"Three-Phase V-I Measurement1",Reference,lconn,3,,Branch,YES
+WSCC01,simulink/systems/system_34.xml,48,"Conn12",PMIOPort,rconn,1,35,"Three-Phase V-I Measurement1",Reference,lconn,3,,Branch,YES
+WSCC01,simulink/systems/system_34.xml,47,"Conn11",PMIOPort,rconn,1,35,"Three-Phase V-I Measurement1",Reference,lconn,2,,Branch,YES
+WSCC01,simulink/systems/system_34.xml,46,"Conn10",PMIOPort,rconn,1,35,"Three-Phase V-I Measurement1",Reference,lconn,1,,Branch,YES
+WSCC01,simulink/systems/system_34.xml,36,"Three-Phase V-I Measurement3",Reference,rconn,3,45,"Conn6",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_34.xml,35,"Three-Phase V-I Measurement1",Reference,rconn,3,42,"Conn3",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_34.xml,35,"Three-Phase V-I Measurement1",Reference,rconn,1,40,"Conn1",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_34.xml,35,"Three-Phase V-I Measurement1",Reference,rconn,2,41,"Conn2",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_34.xml,36,"Three-Phase V-I Measurement3",Reference,rconn,1,43,"Conn4",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_34.xml,36,"Three-Phase V-I Measurement3",Reference,rconn,2,44,"Conn5",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_343.xml,383,"Mux8",Mux,out,1,607,"s",Scope,in,1,w,Branch,NO
+WSCC01,simulink/systems/system_343.xml,383,"Mux8",Mux,out,1,612,"W9",ToWorkspace,in,1,w,Branch,NO
+WSCC01,simulink/systems/system_343.xml,383,"Mux8",Mux,out,1,399,"w",Outport,in,1,w,Branch,NO
+WSCC01,simulink/systems/system_343.xml,348,"From",From,out,1,383,"Mux8",Mux,in,1,,Line,NO
+WSCC01,simulink/systems/system_343.xml,349,"From1",From,out,1,383,"Mux8",Mux,in,2,,Line,NO
+WSCC01,simulink/systems/system_343.xml,360,"From2",From,out,1,383,"Mux8",Mux,in,3,,Line,NO
+WSCC01,simulink/systems/system_343.xml,436,"Mux1",Mux,out,1,455,"d_theta",Outport,in,1,d_theta_vs_M3,Branch,NO
+WSCC01,simulink/systems/system_343.xml,436,"Mux1",Mux,out,1,407,"Abs",Abs,in,1,d_theta_vs_M3,Branch,NO
+WSCC01,simulink/systems/system_343.xml,436,"Mux1",Mux,out,1,450,"W3",ToWorkspace,in,1,d_theta_vs_M3,Branch,NO
+WSCC01,simulink/systems/system_343.xml,407,"Abs",Abs,out,1,435,"MinMax",MinMax,in,1,,Line,NO
+WSCC01,simulink/systems/system_343.xml,442,"Pref2",Constant,out,1,443,"Relational Operator",RelationalOperator,in,2,,Line,NO
+WSCC01,simulink/systems/system_343.xml,435,"MinMax",MinMax,out,1,443,"Relational Operator",RelationalOperator,in,1,,Line,NO
+WSCC01,simulink/systems/system_343.xml,428,"From3",From,out,1,437,"Mux2",Mux,in,1,,Line,NO
+WSCC01,simulink/systems/system_343.xml,439,"Mux4",Mux,out,1,444,"Stability Signals  Yellow=G1 mag=G2 cyan=G3  red=G4",Scope,in,1,pss,Branch,NO
+WSCC01,simulink/systems/system_343.xml,439,"Mux4",Mux,out,1,452,"W5",ToWorkspace,in,1,pss,Branch,NO
+WSCC01,simulink/systems/system_343.xml,411,"From10",From,out,1,439,"Mux4",Mux,in,1,,Line,NO
+WSCC01,simulink/systems/system_343.xml,412,"From11",From,out,1,439,"Mux4",Mux,in,2,,Line,NO
+WSCC01,simulink/systems/system_343.xml,413,"From12",From,out,1,439,"Mux4",Mux,in,3,,Line,NO
+WSCC01,simulink/systems/system_343.xml,420,"From20",From,out,1,441,"Mux6",Mux,in,1,,Line,NO
+WSCC01,simulink/systems/system_343.xml,421,"From21",From,out,1,441,"Mux6",Mux,in,2,,Line,NO
+WSCC01,simulink/systems/system_343.xml,422,"From22",From,out,1,441,"Mux6",Mux,in,3,,Line,NO
+WSCC01,simulink/systems/system_343.xml,441,"Mux6",Mux,out,1,410,"Field Voltage  Yellow=G1 mag=G2 cyan=G3  red=G4 green=CS1",Scope,in,1,,Branch,NO
+WSCC01,simulink/systems/system_343.xml,441,"Mux6",Mux,out,1,453,"W6",ToWorkspace,in,1,,Branch,NO
+WSCC01,simulink/systems/system_343.xml,443,"Relational Operator",RelationalOperator,out,1,458,"Stop",Outport,in,1,,Line,NO
+WSCC01,simulink/systems/system_343.xml,437,"Mux2",Mux,out,1,456,"Pa",Outport,in,1,Pa,Branch,NO
+WSCC01,simulink/systems/system_343.xml,437,"Mux2",Mux,out,1,448,"W1",ToWorkspace,in,1,Pa,Branch,NO
+WSCC01,simulink/systems/system_343.xml,430,"From5",From,out,1,445,"Sum1",Sum,in,1,,Line,NO
+WSCC01,simulink/systems/system_343.xml,445,"Sum1",Sum,out,1,436,"Mux1",Mux,in,1,,Line,NO
+WSCC01,simulink/systems/system_343.xml,431,"From6",From,out,1,446,"Sum2",Sum,in,1,,Line,NO
+WSCC01,simulink/systems/system_343.xml,419,"From19",From,out,1,445,"Sum1",Sum,in,2,,Branch,NO
+WSCC01,simulink/systems/system_343.xml,419,"From19",From,out,1,446,"Sum2",Sum,in,2,,Branch,NO
+WSCC01,simulink/systems/system_343.xml,446,"Sum2",Sum,out,1,436,"Mux1",Mux,in,2,,Line,NO
+WSCC01,simulink/systems/system_343.xml,429,"From4",From,out,1,437,"Mux2",Mux,in,2,,Line,NO
+WSCC01,simulink/systems/system_343.xml,433,"From8",From,out,1,437,"Mux2",Mux,in,3,,Line,NO
+WSCC01,simulink/systems/system_343.xml,424,"From24",From,out,1,438,"Mux3",Mux,in,1,,Line,NO
+WSCC01,simulink/systems/system_343.xml,425,"From25",From,out,1,438,"Mux3",Mux,in,2,,Line,NO
+WSCC01,simulink/systems/system_343.xml,426,"From26",From,out,1,438,"Mux3",Mux,in,3,,Line,NO
+WSCC01,simulink/systems/system_343.xml,438,"Mux3",Mux,out,1,457,"Vt",Outport,in,1,Vt,Branch,NO
+WSCC01,simulink/systems/system_343.xml,438,"Mux3",Mux,out,1,451,"W4",ToWorkspace,in,1,Vt,Branch,NO
+WSCC01,simulink/systems/system_343.xml,415,"From14",From,out,1,440,"Mux5",Mux,in,1,,Line,NO
+WSCC01,simulink/systems/system_343.xml,416,"From15",From,out,1,440,"Mux5",Mux,in,2,,Line,NO
+WSCC01,simulink/systems/system_343.xml,417,"From16",From,out,1,440,"Mux5",Mux,in,3,,Line,NO
+WSCC01,simulink/systems/system_343.xml,440,"Mux5",Mux,out,1,409,"Electrical Power  Yellow=M1 mag=M2 cyan=M3  red=M4",Scope,in,1,Pe,Branch,NO
+WSCC01,simulink/systems/system_343.xml,440,"Mux5",Mux,out,1,449,"W2",ToWorkspace,in,1,Pe,Branch,NO
+WSCC01,simulink/systems/system_343.xml,408,"Clock",Clock,out,1,454,"W7",ToWorkspace,in,1,,Line,NO
+WSCC01,simulink/systems/system_468.xml,509,"A",PMIOPort,rconn,1,470,"G1",Reference,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_468.xml,510,"B",PMIOPort,rconn,1,470,"G1",Reference,rconn,2,,Line,YES
+WSCC01,simulink/systems/system_468.xml,511,"C",PMIOPort,rconn,1,470,"G1",Reference,rconn,3,,Line,YES
+WSCC01,simulink/systems/system_468.xml,507,"Pref1",Constant,out,1,471,"M1: Turbine & Regulators",SubSystem,in,2,,Line,NO
+WSCC01,simulink/systems/system_468.xml,469,"From1",From,out,1,471,"M1: Turbine & Regulators",SubSystem,in,4,,Line,NO
+WSCC01,simulink/systems/system_468.xml,471,"M1: Turbine & Regulators",SubSystem,out,1,470,"G1",Reference,in,1,,Line,NO
+WSCC01,simulink/systems/system_468.xml,471,"M1: Turbine & Regulators",SubSystem,out,2,470,"G1",Reference,in,2,,Line,NO
+WSCC01,simulink/systems/system_468.xml,470,"G1",Reference,out,1,713,"Bus Selector",BusSelector,in,1,,Branch,NO
+WSCC01,simulink/systems/system_468.xml,470,"G1",Reference,out,1,471,"M1: Turbine & Regulators",SubSystem,in,1,,Branch,NO
+WSCC01,simulink/systems/system_468.xml,508,"Vref1",Constant,out,1,471,"M1: Turbine & Regulators",SubSystem,in,3,,Line,NO
+WSCC01,simulink/systems/system_468.xml,713,"Bus Selector",BusSelector,out,1,708,"To Workspace",ToWorkspace,in,1,<Output active power   Peo (pu)>,Line,NO
+WSCC01,simulink/systems/system_468.xml,713,"Bus Selector",BusSelector,out,2,716,"Gain",Gain,in,1,<Rotor speed  wm  (pu)>,Line,NO
+WSCC01,simulink/systems/system_468.xml,716,"Gain",Gain,out,1,717,"To Workspace1",ToWorkspace,in,1,,Line,NO
+WSCC01,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,7,479,"EXCITATION1",Reference,in,3,<Stator voltage  vq (pu)>,Branch,NO
+WSCC01,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,7,493,"Real-Imag to Complex",RealImagToComplex,in,2,<Stator voltage  vq (pu)>,Branch,NO
+WSCC01,simulink/systems/system_471.xml,502,"wref",Constant,out,1,494,"STG1",Reference,in,1,,Line,NO
+WSCC01,simulink/systems/system_471.xml,473,"Pref1",Inport,out,1,494,"STG1",Reference,in,2,,Line,NO
+WSCC01,simulink/systems/system_471.xml,472,"m",Inport,out,1,476,"Bus Selector",BusSelector,in,1,,Line,NO
+WSCC01,simulink/systems/system_471.xml,474,"Vref1",Inport,out,1,479,"EXCITATION1",Reference,in,1,,Line,NO
+WSCC01,simulink/systems/system_471.xml,479,"EXCITATION1",Reference,out,1,504,"Vf1",Outport,in,1,,Branch,NO
+WSCC01,simulink/systems/system_471.xml,479,"EXCITATION1",Reference,out,1,485,"Goto5",Goto,in,1,,Branch,NO
+WSCC01,simulink/systems/system_471.xml,493,"Real-Imag to Complex",RealImagToComplex,out,1,481,"Goto1",Goto,in,1,,Line,NO
+WSCC01,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,5,480,"Goto",Goto,in,1,<Rotor mechanical angle  theta (deg)>,Line,NO
+WSCC01,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,6,493,"Real-Imag to Complex",RealImagToComplex,in,1,<Stator voltage  vd (pu)>,Branch,NO
+WSCC01,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,6,479,"EXCITATION1",Reference,in,2,<Stator voltage  vd (pu)>,Branch,NO
+WSCC01,simulink/systems/system_471.xml,494,"STG1",Reference,out,3,499,"Terminator",Terminator,in,1,,Line,NO
+WSCC01,simulink/systems/system_471.xml,494,"STG1",Reference,out,4,503,"Pm1",Outport,in,1,,Line,NO
+WSCC01,simulink/systems/system_471.xml,494,"STG1",Reference,out,2,500,"Terminator1",Terminator,in,1,,Line,NO
+WSCC01,simulink/systems/system_471.xml,494,"STG1",Reference,out,1,501,"Terminator2",Terminator,in,1,,Line,NO
+WSCC01,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,1,482,"Goto2",Goto,in,1,<Rotor speed  wm  (pu)>,Branch,NO
+WSCC01,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,1,494,"STG1",Reference,in,3,<Rotor speed  wm  (pu)>,Branch,NO
+WSCC01,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,2,487,"Goto7",Goto,in,1,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+WSCC01,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,2,494,"STG1",Reference,in,4,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+WSCC01,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,3,486,"Goto6",Goto,in,1,<Electrical power  Pe (pu)>,Line,NO
+WSCC01,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,8,483,"Goto3",Goto,in,1,<Output reactive power  Qeo (pu)>,Line,NO
+WSCC01,simulink/systems/system_471.xml,475,"PSS1",Inport,out,1,497,"Sum2",Sum,in,1,,Line,NO
+WSCC01,simulink/systems/system_471.xml,497,"Sum2",Sum,out,1,490,"Multiport Switch1",MultiPortSwitch,in,1,,Line,NO
+WSCC01,simulink/systems/system_471.xml,492,"PSS model4",Constant,out,1,497,"Sum2",Sum,in,2,,Line,NO
+WSCC01,simulink/systems/system_471.xml,697,"Multi-Band Power System Stabilizer",Reference,out,1,490,"Multiport Switch1",MultiPortSwitch,in,3,,Line,NO
+WSCC01,simulink/systems/system_471.xml,491,"PSS model3",Constant,out,1,490,"Multiport Switch1",MultiPortSwitch,in,2,,Line,NO
+WSCC01,simulink/systems/system_471.xml,490,"Multiport Switch1",MultiPortSwitch,out,1,484,"Goto4",Goto,in,1,,Branch,NO
+WSCC01,simulink/systems/system_471.xml,490,"Multiport Switch1",MultiPortSwitch,out,1,479,"EXCITATION1",Reference,in,4,,Branch,NO
+WSCC01,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,4,697,"Multi-Band Power System Stabilizer",Reference,in,1,<Rotor speed deviation  dw (pu)>,Line,NO
+WSCC01,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,lconn,3,52,"Three-Phase V-I Measurement1",Reference,lconn,3,,Branch,YES
+WSCC01,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,lconn,2,52,"Three-Phase V-I Measurement1",Reference,lconn,2,,Branch,YES
+WSCC01,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,lconn,1,52,"Three-Phase V-I Measurement1",Reference,lconn,1,,Branch,YES
+WSCC01,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,rconn,3,62,"Conn6",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_51.xml,52,"Three-Phase V-I Measurement1",Reference,rconn,3,59,"Conn3",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_51.xml,52,"Three-Phase V-I Measurement1",Reference,rconn,1,57,"Conn1",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_51.xml,52,"Three-Phase V-I Measurement1",Reference,rconn,2,58,"Conn2",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,rconn,1,60,"Conn4",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,rconn,2,61,"Conn5",PMIOPort,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_512.xml,551,"A",PMIOPort,rconn,1,514,"G2",Reference,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_512.xml,552,"B",PMIOPort,rconn,1,514,"G2",Reference,rconn,2,,Line,YES
+WSCC01,simulink/systems/system_512.xml,553,"C",PMIOPort,rconn,1,514,"G2",Reference,rconn,3,,Line,YES
+WSCC01,simulink/systems/system_512.xml,549,"Pref2",Constant,out,1,515,"M1: Turbine & Regulators",SubSystem,in,2,,Line,NO
+WSCC01,simulink/systems/system_512.xml,513,"From1",From,out,1,515,"M1: Turbine & Regulators",SubSystem,in,4,,Line,NO
+WSCC01,simulink/systems/system_512.xml,515,"M1: Turbine & Regulators",SubSystem,out,1,514,"G2",Reference,in,1,,Line,NO
+WSCC01,simulink/systems/system_512.xml,515,"M1: Turbine & Regulators",SubSystem,out,2,514,"G2",Reference,in,2,,Line,NO
+WSCC01,simulink/systems/system_512.xml,514,"G2",Reference,out,1,515,"M1: Turbine & Regulators",SubSystem,in,1,,Line,NO
+WSCC01,simulink/systems/system_512.xml,550,"Vref2",Constant,out,1,515,"M1: Turbine & Regulators",SubSystem,in,3,,Line,NO
+WSCC01,simulink/systems/system_515.xml,520,"Bus Selector",BusSelector,out,7,523,"EXCITATION1",Reference,in,3,<Stator voltage  vq (pu)>,Branch,NO
+WSCC01,simulink/systems/system_515.xml,520,"Bus Selector",BusSelector,out,7,537,"Real-Imag to Complex",RealImagToComplex,in,2,<Stator voltage  vq (pu)>,Branch,NO
+WSCC01,simulink/systems/system_515.xml,544,"wref",Constant,out,1,538,"STG1",Reference,in,1,,Line,NO
+WSCC01,simulink/systems/system_515.xml,517,"Pref1",Inport,out,1,538,"STG1",Reference,in,2,,Line,NO
+WSCC01,simulink/systems/system_515.xml,516,"m",Inport,out,1,520,"Bus Selector",BusSelector,in,1,,Line,NO
+WSCC01,simulink/systems/system_515.xml,518,"Vref1",Inport,out,1,523,"EXCITATION1",Reference,in,1,,Line,NO
+WSCC01,simulink/systems/system_515.xml,523,"EXCITATION1",Reference,out,1,546,"Vf1",Outport,in,1,,Branch,NO
+WSCC01,simulink/systems/system_515.xml,523,"EXCITATION1",Reference,out,1,529,"Goto5",Goto,in,1,,Branch,NO
+WSCC01,simulink/systems/system_515.xml,537,"Real-Imag to Complex",RealImagToComplex,out,1,525,"Goto1",Goto,in,1,,Line,NO
+WSCC01,simulink/systems/system_515.xml,520,"Bus Selector",BusSelector,out,5,524,"Goto",Goto,in,1,<Rotor mechanical angle  theta (deg)>,Line,NO
+WSCC01,simulink/systems/system_515.xml,520,"Bus Selector",BusSelector,out,6,537,"Real-Imag to Complex",RealImagToComplex,in,1,<Stator voltage  vd (pu)>,Branch,NO
+WSCC01,simulink/systems/system_515.xml,520,"Bus Selector",BusSelector,out,6,523,"EXCITATION1",Reference,in,2,<Stator voltage  vd (pu)>,Branch,NO
+WSCC01,simulink/systems/system_515.xml,538,"STG1",Reference,out,3,541,"Terminator",Terminator,in,1,,Line,NO
+WSCC01,simulink/systems/system_515.xml,538,"STG1",Reference,out,4,545,"Pm1",Outport,in,1,,Line,NO
+WSCC01,simulink/systems/system_515.xml,538,"STG1",Reference,out,2,542,"Terminator1",Terminator,in,1,,Line,NO
+WSCC01,simulink/systems/system_515.xml,538,"STG1",Reference,out,1,543,"Terminator2",Terminator,in,1,,Line,NO
+WSCC01,simulink/systems/system_515.xml,520,"Bus Selector",BusSelector,out,1,526,"Goto2",Goto,in,1,<Rotor speed  wm  (pu)>,Branch,NO
+WSCC01,simulink/systems/system_515.xml,520,"Bus Selector",BusSelector,out,1,538,"STG1",Reference,in,3,<Rotor speed  wm  (pu)>,Branch,NO
+WSCC01,simulink/systems/system_515.xml,520,"Bus Selector",BusSelector,out,2,531,"Goto7",Goto,in,1,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+WSCC01,simulink/systems/system_515.xml,520,"Bus Selector",BusSelector,out,2,538,"STG1",Reference,in,4,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+WSCC01,simulink/systems/system_515.xml,520,"Bus Selector",BusSelector,out,3,530,"Goto6",Goto,in,1,<Electrical power  Pe (pu)>,Line,NO
+WSCC01,simulink/systems/system_515.xml,520,"Bus Selector",BusSelector,out,8,527,"Goto3",Goto,in,1,<Output reactive power  Qeo (pu)>,Line,NO
+WSCC01,simulink/systems/system_515.xml,519,"PSS1",Inport,out,1,539,"Sum2",Sum,in,1,,Line,NO
+WSCC01,simulink/systems/system_515.xml,539,"Sum2",Sum,out,1,534,"Multiport Switch1",MultiPortSwitch,in,1,,Line,NO
+WSCC01,simulink/systems/system_515.xml,536,"PSS model4",Constant,out,1,539,"Sum2",Sum,in,2,,Line,NO
+WSCC01,simulink/systems/system_515.xml,699,"Multi-Band Power System Stabilizer",Reference,out,1,534,"Multiport Switch1",MultiPortSwitch,in,3,,Line,NO
+WSCC01,simulink/systems/system_515.xml,535,"PSS model3",Constant,out,1,534,"Multiport Switch1",MultiPortSwitch,in,2,,Line,NO
+WSCC01,simulink/systems/system_515.xml,534,"Multiport Switch1",MultiPortSwitch,out,1,528,"Goto4",Goto,in,1,,Branch,NO
+WSCC01,simulink/systems/system_515.xml,534,"Multiport Switch1",MultiPortSwitch,out,1,523,"EXCITATION1",Reference,in,4,,Branch,NO
+WSCC01,simulink/systems/system_515.xml,520,"Bus Selector",BusSelector,out,4,699,"Multi-Band Power System Stabilizer",Reference,in,1,<Rotor speed deviation  dw (pu)>,Line,NO
+WSCC01,simulink/systems/system_555.xml,593,"Vref3",Constant,out,1,558,"M1: Turbine & Regulators",SubSystem,in,3,,Line,NO
+WSCC01,simulink/systems/system_555.xml,557,"G3",Reference,out,1,558,"M1: Turbine & Regulators",SubSystem,in,1,,Line,NO
+WSCC01,simulink/systems/system_555.xml,558,"M1: Turbine & Regulators",SubSystem,out,2,557,"G3",Reference,in,2,,Line,NO
+WSCC01,simulink/systems/system_555.xml,558,"M1: Turbine & Regulators",SubSystem,out,1,557,"G3",Reference,in,1,,Line,NO
+WSCC01,simulink/systems/system_555.xml,556,"From1",From,out,1,558,"M1: Turbine & Regulators",SubSystem,in,4,,Line,NO
+WSCC01,simulink/systems/system_555.xml,592,"Pref3",Constant,out,1,558,"M1: Turbine & Regulators",SubSystem,in,2,,Line,NO
+WSCC01,simulink/systems/system_555.xml,596,"C",PMIOPort,rconn,1,557,"G3",Reference,rconn,3,,Line,YES
+WSCC01,simulink/systems/system_555.xml,595,"B",PMIOPort,rconn,1,557,"G3",Reference,rconn,2,,Line,YES
+WSCC01,simulink/systems/system_555.xml,594,"A",PMIOPort,rconn,1,557,"G3",Reference,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,4,698,"Multi-Band Power System Stabilizer",Reference,in,1,<Rotor speed deviation  dw (pu)>,Line,NO
+WSCC01,simulink/systems/system_558.xml,577,"Multiport Switch1",MultiPortSwitch,out,1,566,"EXCITATION1",Reference,in,4,,Branch,NO
+WSCC01,simulink/systems/system_558.xml,577,"Multiport Switch1",MultiPortSwitch,out,1,571,"Goto4",Goto,in,1,,Branch,NO
+WSCC01,simulink/systems/system_558.xml,578,"PSS model3",Constant,out,1,577,"Multiport Switch1",MultiPortSwitch,in,2,,Line,NO
+WSCC01,simulink/systems/system_558.xml,698,"Multi-Band Power System Stabilizer",Reference,out,1,577,"Multiport Switch1",MultiPortSwitch,in,3,,Line,NO
+WSCC01,simulink/systems/system_558.xml,579,"PSS model4",Constant,out,1,582,"Sum2",Sum,in,2,,Line,NO
+WSCC01,simulink/systems/system_558.xml,582,"Sum2",Sum,out,1,577,"Multiport Switch1",MultiPortSwitch,in,1,,Line,NO
+WSCC01,simulink/systems/system_558.xml,562,"PSS1",Inport,out,1,582,"Sum2",Sum,in,1,,Line,NO
+WSCC01,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,8,570,"Goto3",Goto,in,1,<Output reactive power  Qeo (pu)>,Line,NO
+WSCC01,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,3,573,"Goto6",Goto,in,1,<Electrical power  Pe (pu)>,Line,NO
+WSCC01,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,2,581,"STG1",Reference,in,4,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+WSCC01,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,2,574,"Goto7",Goto,in,1,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+WSCC01,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,1,581,"STG1",Reference,in,3,<Rotor speed  wm  (pu)>,Branch,NO
+WSCC01,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,1,569,"Goto2",Goto,in,1,<Rotor speed  wm  (pu)>,Branch,NO
+WSCC01,simulink/systems/system_558.xml,581,"STG1",Reference,out,1,586,"Terminator2",Terminator,in,1,,Line,NO
+WSCC01,simulink/systems/system_558.xml,581,"STG1",Reference,out,2,585,"Terminator1",Terminator,in,1,,Line,NO
+WSCC01,simulink/systems/system_558.xml,581,"STG1",Reference,out,4,588,"Pm1",Outport,in,1,,Line,NO
+WSCC01,simulink/systems/system_558.xml,581,"STG1",Reference,out,3,584,"Terminator",Terminator,in,1,,Line,NO
+WSCC01,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,6,566,"EXCITATION1",Reference,in,2,<Stator voltage  vd (pu)>,Branch,NO
+WSCC01,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,6,580,"Real-Imag to Complex",RealImagToComplex,in,1,<Stator voltage  vd (pu)>,Branch,NO
+WSCC01,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,5,567,"Goto",Goto,in,1,<Rotor mechanical angle  theta (deg)>,Line,NO
+WSCC01,simulink/systems/system_558.xml,580,"Real-Imag to Complex",RealImagToComplex,out,1,568,"Goto1",Goto,in,1,,Line,NO
+WSCC01,simulink/systems/system_558.xml,566,"EXCITATION1",Reference,out,1,572,"Goto5",Goto,in,1,,Branch,NO
+WSCC01,simulink/systems/system_558.xml,566,"EXCITATION1",Reference,out,1,589,"Vf1",Outport,in,1,,Branch,NO
+WSCC01,simulink/systems/system_558.xml,561,"Vref1",Inport,out,1,566,"EXCITATION1",Reference,in,1,,Line,NO
+WSCC01,simulink/systems/system_558.xml,559,"m",Inport,out,1,563,"Bus Selector",BusSelector,in,1,,Line,NO
+WSCC01,simulink/systems/system_558.xml,560,"Pref1",Inport,out,1,581,"STG1",Reference,in,2,,Line,NO
+WSCC01,simulink/systems/system_558.xml,587,"wref",Constant,out,1,581,"STG1",Reference,in,1,,Line,NO
+WSCC01,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,7,580,"Real-Imag to Complex",RealImagToComplex,in,2,<Stator voltage  vq (pu)>,Branch,NO
+WSCC01,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,7,566,"EXCITATION1",Reference,in,3,<Stator voltage  vq (pu)>,Branch,NO
+WSCC01,simulink/systems/system_root.xml,512,"G2",SubSystem,lconn,2,4,"Bus_2 18 KV",Reference,lconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,13,"18KV/230KV 6.25 %Z",Reference,lconn,2,4,"Bus_2 18 KV",Reference,rconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,13,"18KV/230KV 6.25 %Z",Reference,rconn,2,17,"Bus_7 230 KV",SubSystem,lconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,rconn,1,13,"18KV/230KV 6.25 %Z",Reference,lconn,1,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,rconn,3,13,"18KV/230KV 6.25 %Z",Reference,lconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,17,"Bus_7 230 KV",SubSystem,lconn,1,13,"18KV/230KV 6.25 %Z",Reference,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_root.xml,13,"18KV/230KV 6.25 %Z",Reference,rconn,3,17,"Bus_7 230 KV",SubSystem,lconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,101,"Load Flow Bus8",Reference,lconn,1,9,"Bus_3 13.8 KV",Reference,lconn,1,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,lconn,2,9,"Bus_3 13.8 KV",Reference,lconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,lconn,3,9,"Bus_3 13.8 KV",Reference,lconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,33,"Bus_1 16.5 KV",Reference,lconn,1,12,"16.5 KV/230 KV 5.76 %Z",Reference,lconn,1,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,33,"Bus_1 16.5 KV",Reference,lconn,3,12,"16.5 KV/230 KV 5.76 %Z",Reference,lconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,33,"Bus_1 16.5 KV",Reference,lconn,2,12,"16.5 KV/230 KV 5.76 %Z",Reference,lconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,rconn,1,34,"Bus_9 230 KV",SubSystem,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,rconn,2,34,"Bus_9 230 KV",SubSystem,rconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,rconn,3,34,"Bus_9 230 KV",SubSystem,rconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,51,"Bus_4 230 KV",SubSystem,lconn,1,12,"16.5 KV/230 KV 5.76 %Z",Reference,rconn,1,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,51,"Bus_4 230 KV",SubSystem,lconn,2,12,"16.5 KV/230 KV 5.76 %Z",Reference,rconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,lconn,1,50,"Bus_8 230 KV",Reference,lconn,1,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,50,"Bus_8 230 KV",Reference,lconn,2,88,"Line 8 - 9",Reference,lconn,2,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,lconn,3,50,"Bus_8 230 KV",Reference,lconn,3,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,12,"16.5 KV/230 KV 5.76 %Z",Reference,rconn,3,51,"Bus_4 230 KV",SubSystem,lconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,lconn,1,30,"Bus_5 230 KV",Reference,rconn,1,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,lconn,1,189,"load2",Reference,lconn,1,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,lconn,2,30,"Bus_5 230 KV",Reference,rconn,2,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,lconn,3,30,"Bus_5 230 KV",Reference,rconn,3,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,lconn,3,189,"load2",Reference,lconn,3,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,1,701,"load4",Reference,lconn,1,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,1,31,"Bus_6 230 KV",Reference,rconn,1,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,2,31,"Bus_6 230 KV",Reference,rconn,2,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,3,701,"load4",Reference,lconn,3,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,3,31,"Bus_6 230 KV",Reference,rconn,3,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,lconn,1,17,"Bus_7 230 KV",SubSystem,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,lconn,2,17,"Bus_7 230 KV",SubSystem,rconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,17,"Bus_7 230 KV",SubSystem,rconn,3,87,"Line 7- 8",Reference,lconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,50,"Bus_8 230 KV",Reference,rconn,1,87,"Line 7- 8",Reference,rconn,1,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,rconn,2,50,"Bus_8 230 KV",Reference,rconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,rconn,3,50,"Bus_8 230 KV",Reference,rconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,rconn,2,34,"Bus_9 230 KV",SubSystem,lconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,rconn,1,34,"Bus_9 230 KV",SubSystem,lconn,1,,Line,YES
+WSCC01,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,rconn,3,34,"Bus_9 230 KV",SubSystem,lconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,rconn,1,30,"Bus_5 230 KV",Reference,lconn,1,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,rconn,2,30,"Bus_5 230 KV",Reference,lconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,rconn,3,30,"Bus_5 230 KV",Reference,lconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,lconn,1,17,"Bus_7 230 KV",SubSystem,rconn,6,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,lconn,2,17,"Bus_7 230 KV",SubSystem,rconn,5,,Line,YES
+WSCC01,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,lconn,3,17,"Bus_7 230 KV",SubSystem,rconn,4,,Line,YES
+WSCC01,simulink/systems/system_root.xml,90,"Line 6 - 9",Reference,rconn,1,34,"Bus_9 230 KV",SubSystem,lconn,4,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,34,"Bus_9 230 KV",SubSystem,lconn,5,90,"Line 6 - 9",Reference,rconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,31,"Bus_6 230 KV",Reference,lconn,1,90,"Line 6 - 9",Reference,lconn,1,,Branch,YES
+WSCC01,simulink/systems/system_root.xml,31,"Bus_6 230 KV",Reference,lconn,2,90,"Line 6 - 9",Reference,lconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,31,"Bus_6 230 KV",Reference,lconn,3,90,"Line 6 - 9",Reference,lconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,90,"Line 6 - 9",Reference,rconn,3,34,"Bus_9 230 KV",SubSystem,lconn,6,,Line,YES
+WSCC01,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,rconn,2,51,"Bus_4 230 KV",SubSystem,rconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,rconn,1,51,"Bus_4 230 KV",SubSystem,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,rconn,3,51,"Bus_4 230 KV",SubSystem,rconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,rconn,2,51,"Bus_4 230 KV",SubSystem,rconn,5,,Line,YES
+WSCC01,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,rconn,1,51,"Bus_4 230 KV",SubSystem,rconn,4,,Line,YES
+WSCC01,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,rconn,3,51,"Bus_4 230 KV",SubSystem,rconn,6,,Line,YES
+WSCC01,simulink/systems/system_root.xml,555,"G3",SubSystem,lconn,1,9,"Bus_3 13.8 KV",Reference,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_root.xml,555,"G3",SubSystem,lconn,2,9,"Bus_3 13.8 KV",Reference,rconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,555,"G3",SubSystem,lconn,3,9,"Bus_3 13.8 KV",Reference,rconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,512,"G2",SubSystem,lconn,3,4,"Bus_2 18 KV",Reference,lconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,512,"G2",SubSystem,lconn,1,4,"Bus_2 18 KV",Reference,lconn,1,,Line,YES
+WSCC01,simulink/systems/system_root.xml,468,"G1",SubSystem,lconn,1,33,"Bus_1 16.5 KV",Reference,rconn,1,,Line,YES
+WSCC01,simulink/systems/system_root.xml,468,"G1",SubSystem,lconn,2,33,"Bus_1 16.5 KV",Reference,rconn,2,,Line,YES
+WSCC01,simulink/systems/system_root.xml,468,"G1",SubSystem,lconn,3,33,"Bus_1 16.5 KV",Reference,rconn,3,,Line,YES
+WSCC01,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,1,459,"Machines",Scope,in,1,w (pu),Line,NO
+WSCC01,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,2,459,"Machines",Scope,in,2,,Line,NO
+WSCC01,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,3,459,"Machines",Scope,in,3,,Line,NO
+WSCC01,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,4,459,"Machines",Scope,in,4,,Line,NO
+WSCC01,simulink/systems/system_root.xml,599,"PSS model",Constant,out,1,598,"Goto",Goto,in,1,,Line,NO
+WSCC01,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,5,602,"Stop simulation  if loss of synchronism",Stop,in,1,,Line,NO
+WSCC01,simulink/systems/system_root.xml,703,"Step",Step,out,1,704,"Mux",Mux,in,1,,Line,NO
+WSCC01,simulink/systems/system_root.xml,706,"Constant",Constant,out,1,704,"Mux",Mux,in,2,,Line,NO
+WSCC01,simulink/systems/system_root.xml,704,"Mux",Mux,out,1,702,"Three-Phase Dynamic Load",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_17.xml,16,"Three-Phase V-I Measurement3",Reference,rconn,2,22,"Conn5",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_17.xml,16,"Three-Phase V-I Measurement3",Reference,rconn,1,21,"Conn4",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_17.xml,8,"Three-Phase V-I Measurement1",Reference,rconn,2,19,"Conn2",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_17.xml,8,"Three-Phase V-I Measurement1",Reference,rconn,1,18,"Conn1",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_17.xml,8,"Three-Phase V-I Measurement1",Reference,rconn,3,20,"Conn3",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_17.xml,16,"Three-Phase V-I Measurement3",Reference,rconn,3,23,"Conn6",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_17.xml,24,"Conn7",PMIOPort,rconn,1,8,"Three-Phase V-I Measurement1",Reference,lconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_17.xml,25,"Conn8",PMIOPort,rconn,1,8,"Three-Phase V-I Measurement1",Reference,lconn,2,,Branch,YES
+finalmodel1,simulink/systems/system_17.xml,26,"Conn9",PMIOPort,rconn,1,8,"Three-Phase V-I Measurement1",Reference,lconn,3,,Branch,YES
+finalmodel1,simulink/systems/system_34.xml,48,"Conn12",PMIOPort,rconn,1,35,"Three-Phase V-I Measurement1",Reference,lconn,3,,Branch,YES
+finalmodel1,simulink/systems/system_34.xml,47,"Conn11",PMIOPort,rconn,1,35,"Three-Phase V-I Measurement1",Reference,lconn,2,,Branch,YES
+finalmodel1,simulink/systems/system_34.xml,46,"Conn10",PMIOPort,rconn,1,35,"Three-Phase V-I Measurement1",Reference,lconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_34.xml,36,"Three-Phase V-I Measurement3",Reference,rconn,3,45,"Conn6",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_34.xml,35,"Three-Phase V-I Measurement1",Reference,rconn,3,42,"Conn3",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_34.xml,35,"Three-Phase V-I Measurement1",Reference,rconn,1,40,"Conn1",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_34.xml,35,"Three-Phase V-I Measurement1",Reference,rconn,2,41,"Conn2",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_34.xml,36,"Three-Phase V-I Measurement3",Reference,rconn,1,43,"Conn4",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_34.xml,36,"Three-Phase V-I Measurement3",Reference,rconn,2,44,"Conn5",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_343.xml,383,"Mux8",Mux,out,1,607,"s",Scope,in,1,w,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,383,"Mux8",Mux,out,1,612,"W9",ToWorkspace,in,1,w,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,383,"Mux8",Mux,out,1,399,"w",Outport,in,1,w,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,348,"From",From,out,1,383,"Mux8",Mux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,349,"From1",From,out,1,383,"Mux8",Mux,in,2,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,360,"From2",From,out,1,383,"Mux8",Mux,in,3,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,436,"Mux1",Mux,out,1,455,"d_theta",Outport,in,1,d_theta_vs_M3,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,436,"Mux1",Mux,out,1,407,"Abs",Abs,in,1,d_theta_vs_M3,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,436,"Mux1",Mux,out,1,450,"W3",ToWorkspace,in,1,d_theta_vs_M3,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,407,"Abs",Abs,out,1,435,"MinMax",MinMax,in,1,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,442,"Pref2",Constant,out,1,443,"Relational Operator",RelationalOperator,in,2,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,435,"MinMax",MinMax,out,1,443,"Relational Operator",RelationalOperator,in,1,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,428,"From3",From,out,1,437,"Mux2",Mux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,439,"Mux4",Mux,out,1,444,"Stability Signals  Yellow=G1 mag=G2 cyan=G3  red=G4",Scope,in,1,pss,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,439,"Mux4",Mux,out,1,452,"W5",ToWorkspace,in,1,pss,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,411,"From10",From,out,1,439,"Mux4",Mux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,412,"From11",From,out,1,439,"Mux4",Mux,in,2,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,413,"From12",From,out,1,439,"Mux4",Mux,in,3,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,420,"From20",From,out,1,441,"Mux6",Mux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,421,"From21",From,out,1,441,"Mux6",Mux,in,2,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,422,"From22",From,out,1,441,"Mux6",Mux,in,3,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,441,"Mux6",Mux,out,1,410,"Field Voltage  Yellow=G1 mag=G2 cyan=G3  red=G4 green=CS1",Scope,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,441,"Mux6",Mux,out,1,453,"W6",ToWorkspace,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,443,"Relational Operator",RelationalOperator,out,1,458,"Stop",Outport,in,1,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,437,"Mux2",Mux,out,1,456,"Pa",Outport,in,1,Pa,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,437,"Mux2",Mux,out,1,448,"W1",ToWorkspace,in,1,Pa,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,430,"From5",From,out,1,445,"Sum1",Sum,in,1,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,445,"Sum1",Sum,out,1,436,"Mux1",Mux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,431,"From6",From,out,1,446,"Sum2",Sum,in,1,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,419,"From19",From,out,1,445,"Sum1",Sum,in,2,,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,419,"From19",From,out,1,446,"Sum2",Sum,in,2,,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,446,"Sum2",Sum,out,1,436,"Mux1",Mux,in,2,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,429,"From4",From,out,1,437,"Mux2",Mux,in,2,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,433,"From8",From,out,1,437,"Mux2",Mux,in,3,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,424,"From24",From,out,1,438,"Mux3",Mux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,425,"From25",From,out,1,438,"Mux3",Mux,in,2,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,426,"From26",From,out,1,438,"Mux3",Mux,in,3,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,438,"Mux3",Mux,out,1,457,"Vt",Outport,in,1,Vt,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,438,"Mux3",Mux,out,1,451,"W4",ToWorkspace,in,1,Vt,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,415,"From14",From,out,1,440,"Mux5",Mux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,416,"From15",From,out,1,440,"Mux5",Mux,in,2,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,417,"From16",From,out,1,440,"Mux5",Mux,in,3,,Line,NO
+finalmodel1,simulink/systems/system_343.xml,440,"Mux5",Mux,out,1,409,"Electrical Power  Yellow=M1 mag=M2 cyan=M3  red=M4",Scope,in,1,Pe,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,440,"Mux5",Mux,out,1,449,"W2",ToWorkspace,in,1,Pe,Branch,NO
+finalmodel1,simulink/systems/system_343.xml,408,"Clock",Clock,out,1,454,"W7",ToWorkspace,in,1,,Line,NO
+finalmodel1,simulink/systems/system_468.xml,509,"A",PMIOPort,rconn,1,470,"G1",Reference,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_468.xml,510,"B",PMIOPort,rconn,1,470,"G1",Reference,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_468.xml,511,"C",PMIOPort,rconn,1,470,"G1",Reference,rconn,3,,Line,YES
+finalmodel1,simulink/systems/system_468.xml,507,"Pref1",Constant,out,1,471,"M1: Turbine & Regulators",SubSystem,in,2,,Line,NO
+finalmodel1,simulink/systems/system_468.xml,469,"From1",From,out,1,471,"M1: Turbine & Regulators",SubSystem,in,4,,Line,NO
+finalmodel1,simulink/systems/system_468.xml,471,"M1: Turbine & Regulators",SubSystem,out,1,470,"G1",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_468.xml,471,"M1: Turbine & Regulators",SubSystem,out,2,470,"G1",Reference,in,2,,Line,NO
+finalmodel1,simulink/systems/system_468.xml,470,"G1",Reference,out,1,471,"M1: Turbine & Regulators",SubSystem,in,1,,Line,NO
+finalmodel1,simulink/systems/system_468.xml,508,"Vref1",Constant,out,1,471,"M1: Turbine & Regulators",SubSystem,in,3,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,7,479,"EXCITATION1",Reference,in,3,<Stator voltage  vq (pu)>,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,7,493,"Real-Imag to Complex",RealImagToComplex,in,2,<Stator voltage  vq (pu)>,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,502,"wref",Constant,out,1,494,"STG1",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,473,"Pref1",Inport,out,1,494,"STG1",Reference,in,2,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,472,"m",Inport,out,1,476,"Bus Selector",BusSelector,in,1,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,474,"Vref1",Inport,out,1,479,"EXCITATION1",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,479,"EXCITATION1",Reference,out,1,504,"Vf1",Outport,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,479,"EXCITATION1",Reference,out,1,485,"Goto5",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,493,"Real-Imag to Complex",RealImagToComplex,out,1,481,"Goto1",Goto,in,1,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,5,480,"Goto",Goto,in,1,<Rotor mechanical angle  theta (deg)>,Line,NO
+finalmodel1,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,6,493,"Real-Imag to Complex",RealImagToComplex,in,1,<Stator voltage  vd (pu)>,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,6,479,"EXCITATION1",Reference,in,2,<Stator voltage  vd (pu)>,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,494,"STG1",Reference,out,3,499,"Terminator",Terminator,in,1,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,494,"STG1",Reference,out,4,503,"Pm1",Outport,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,494,"STG1",Reference,out,4,894,"Pm1_G1_log",ToWorkspace,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,494,"STG1",Reference,out,2,500,"Terminator1",Terminator,in,1,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,494,"STG1",Reference,out,1,501,"Terminator2",Terminator,in,1,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,1,482,"Goto2",Goto,in,1,<Rotor speed  wm  (pu)>,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,1,494,"STG1",Reference,in,3,<Rotor speed  wm  (pu)>,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,2,487,"Goto7",Goto,in,1,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,2,494,"STG1",Reference,in,4,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,3,486,"Goto6",Goto,in,1,<Electrical power  Pe (pu)>,Line,NO
+finalmodel1,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,8,483,"Goto3",Goto,in,1,<Output reactive power  Qeo (pu)>,Line,NO
+finalmodel1,simulink/systems/system_471.xml,475,"PSS1",Inport,out,1,497,"Sum2",Sum,in,1,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,497,"Sum2",Sum,out,1,490,"Multiport Switch1",MultiPortSwitch,in,1,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,492,"PSS model4",Constant,out,1,497,"Sum2",Sum,in,2,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,697,"Multi-Band Power System Stabilizer",Reference,out,1,490,"Multiport Switch1",MultiPortSwitch,in,3,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,491,"PSS model3",Constant,out,1,490,"Multiport Switch1",MultiPortSwitch,in,2,,Line,NO
+finalmodel1,simulink/systems/system_471.xml,490,"Multiport Switch1",MultiPortSwitch,out,1,484,"Goto4",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,490,"Multiport Switch1",MultiPortSwitch,out,1,479,"EXCITATION1",Reference,in,4,,Branch,NO
+finalmodel1,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,4,697,"Multi-Band Power System Stabilizer",Reference,in,1,<Rotor speed deviation  dw (pu)>,Line,NO
+finalmodel1,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,lconn,3,52,"Three-Phase V-I Measurement1",Reference,lconn,3,,Branch,YES
+finalmodel1,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,lconn,2,52,"Three-Phase V-I Measurement1",Reference,lconn,2,,Branch,YES
+finalmodel1,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,lconn,1,52,"Three-Phase V-I Measurement1",Reference,lconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,rconn,3,62,"Conn6",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_51.xml,52,"Three-Phase V-I Measurement1",Reference,rconn,3,59,"Conn3",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_51.xml,52,"Three-Phase V-I Measurement1",Reference,rconn,1,57,"Conn1",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_51.xml,52,"Three-Phase V-I Measurement1",Reference,rconn,2,58,"Conn2",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,rconn,1,60,"Conn4",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,rconn,2,61,"Conn5",PMIOPort,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_555.xml,593,"Vref3",Constant,out,1,558,"M1: Turbine & Regulators",SubSystem,in,3,,Line,NO
+finalmodel1,simulink/systems/system_555.xml,557,"G3",Reference,out,1,713,"Bus Selector",BusSelector,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_555.xml,557,"G3",Reference,out,1,558,"M1: Turbine & Regulators",SubSystem,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_555.xml,558,"M1: Turbine & Regulators",SubSystem,out,2,557,"G3",Reference,in,2,,Line,NO
+finalmodel1,simulink/systems/system_555.xml,558,"M1: Turbine & Regulators",SubSystem,out,1,557,"G3",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_555.xml,556,"From1",From,out,1,558,"M1: Turbine & Regulators",SubSystem,in,4,,Line,NO
+finalmodel1,simulink/systems/system_555.xml,592,"Pref3",Constant,out,1,558,"M1: Turbine & Regulators",SubSystem,in,2,,Line,NO
+finalmodel1,simulink/systems/system_555.xml,596,"C",PMIOPort,rconn,1,557,"G3",Reference,rconn,3,,Line,YES
+finalmodel1,simulink/systems/system_555.xml,595,"B",PMIOPort,rconn,1,557,"G3",Reference,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_555.xml,594,"A",PMIOPort,rconn,1,557,"G3",Reference,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_555.xml,884,"Gain",Gain,out,1,885,"To Workspace1",ToWorkspace,in,1,,Line,NO
+finalmodel1,simulink/systems/system_555.xml,713,"Bus Selector",BusSelector,out,1,708,"To Workspace",ToWorkspace,in,1,<Electrical power  Pe (pu)>,Line,NO
+finalmodel1,simulink/systems/system_555.xml,713,"Bus Selector",BusSelector,out,2,884,"Gain",Gain,in,1,<Rotor speed  wm  (pu)>,Line,NO
+finalmodel1,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,4,698,"Multi-Band Power System Stabilizer",Reference,in,1,<Rotor speed deviation  dw (pu)>,Line,NO
+finalmodel1,simulink/systems/system_558.xml,577,"Multiport Switch1",MultiPortSwitch,out,1,566,"EXCITATION1",Reference,in,4,,Branch,NO
+finalmodel1,simulink/systems/system_558.xml,577,"Multiport Switch1",MultiPortSwitch,out,1,571,"Goto4",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_558.xml,578,"PSS model3",Constant,out,1,577,"Multiport Switch1",MultiPortSwitch,in,2,,Line,NO
+finalmodel1,simulink/systems/system_558.xml,698,"Multi-Band Power System Stabilizer",Reference,out,1,577,"Multiport Switch1",MultiPortSwitch,in,3,,Line,NO
+finalmodel1,simulink/systems/system_558.xml,579,"PSS model4",Constant,out,1,582,"Sum2",Sum,in,2,,Line,NO
+finalmodel1,simulink/systems/system_558.xml,582,"Sum2",Sum,out,1,577,"Multiport Switch1",MultiPortSwitch,in,1,,Line,NO
+finalmodel1,simulink/systems/system_558.xml,562,"PSS1",Inport,out,1,582,"Sum2",Sum,in,1,,Line,NO
+finalmodel1,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,8,570,"Goto3",Goto,in,1,<Output reactive power  Qeo (pu)>,Line,NO
+finalmodel1,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,3,573,"Goto6",Goto,in,1,<Electrical power  Pe (pu)>,Line,NO
+finalmodel1,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,2,581,"STG1",Reference,in,4,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+finalmodel1,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,2,574,"Goto7",Goto,in,1,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+finalmodel1,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,1,581,"STG1",Reference,in,3,<Rotor speed  wm  (pu)>,Branch,NO
+finalmodel1,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,1,569,"Goto2",Goto,in,1,<Rotor speed  wm  (pu)>,Branch,NO
+finalmodel1,simulink/systems/system_558.xml,581,"STG1",Reference,out,1,586,"Terminator2",Terminator,in,1,,Line,NO
+finalmodel1,simulink/systems/system_558.xml,581,"STG1",Reference,out,2,585,"Terminator1",Terminator,in,1,,Line,NO
+finalmodel1,simulink/systems/system_558.xml,581,"STG1",Reference,out,3,584,"Terminator",Terminator,in,1,,Line,NO
+finalmodel1,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,6,566,"EXCITATION1",Reference,in,2,<Stator voltage  vd (pu)>,Branch,NO
+finalmodel1,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,6,580,"Real-Imag to Complex",RealImagToComplex,in,1,<Stator voltage  vd (pu)>,Branch,NO
+finalmodel1,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,5,567,"Goto",Goto,in,1,<Rotor mechanical angle  theta (deg)>,Line,NO
+finalmodel1,simulink/systems/system_558.xml,580,"Real-Imag to Complex",RealImagToComplex,out,1,568,"Goto1",Goto,in,1,,Line,NO
+finalmodel1,simulink/systems/system_558.xml,566,"EXCITATION1",Reference,out,1,572,"Goto5",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_558.xml,566,"EXCITATION1",Reference,out,1,589,"Vf1",Outport,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_558.xml,561,"Vref1",Inport,out,1,566,"EXCITATION1",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_558.xml,559,"m",Inport,out,1,563,"Bus Selector",BusSelector,in,1,,Line,NO
+finalmodel1,simulink/systems/system_558.xml,560,"Pref1",Inport,out,1,581,"STG1",Reference,in,2,,Line,NO
+finalmodel1,simulink/systems/system_558.xml,587,"wref",Constant,out,1,581,"STG1",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,7,580,"Real-Imag to Complex",RealImagToComplex,in,2,<Stator voltage  vq (pu)>,Branch,NO
+finalmodel1,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,7,566,"EXCITATION1",Reference,in,3,<Stator voltage  vq (pu)>,Branch,NO
+finalmodel1,simulink/systems/system_558.xml,581,"STG1",Reference,out,4,588,"Pm1",Outport,in,1,Pm_G3_mechanical,Branch,NO
+finalmodel1,simulink/systems/system_558.xml,581,"STG1",Reference,out,4,892,"Pm3_log",ToWorkspace,in,1,Pm_G3_mechanical,Branch,NO
+finalmodel1,simulink/systems/system_814.xml,1,"INTERFACE_OR_UNLISTED_BLOCK_1",,out,1,37,"INTERFACE_OR_UNLISTED_BLOCK_37",,in,1,,Line,NO
+finalmodel1,simulink/systems/system_814.xml,31,"INTERFACE_OR_UNLISTED_BLOCK_31",,out,1,37,"INTERFACE_OR_UNLISTED_BLOCK_37",,in,2,,Line,NO
+finalmodel1,simulink/systems/system_814.xml,37,"INTERFACE_OR_UNLISTED_BLOCK_37",,out,2,6,"INTERFACE_OR_UNLISTED_BLOCK_6",,in,1,D,Line,NO
+finalmodel1,simulink/systems/system_814.xml,38,"INTERFACE_OR_UNLISTED_BLOCK_38",,out,1,39,"INTERFACE_OR_UNLISTED_BLOCK_39",,in,1,,Line,NO
+finalmodel1,simulink/systems/system_814.xml,37,"INTERFACE_OR_UNLISTED_BLOCK_37",,out,1,38,"INTERFACE_OR_UNLISTED_BLOCK_38",,in,1,,Line,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,Temperature (deg C),Branch,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,Temperature (deg C),Branch,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,Irradiance (W/m2),Branch,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,Irradiance (W/m2),Branch,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Branch,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Branch,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Branch,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Branch,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Branch,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Branch,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,I_PV,Line,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,V_PV,Line,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,I_diode,Line,NO
+finalmodel1,simulink/systems/system_824.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Branch,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Branch,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Branch,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,VT,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,E_g,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,Tcell_K/Tref_K,Branch,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,Tcell_K/Tref_K,Branch,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,Tcell_K,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,Idiode,Branch,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,Idiode,Branch,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,IRsh,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,exp(Vd/VT),Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,IRsh_5%,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1416.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1423.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,Vd,Line,NO
+finalmodel1,simulink/systems/system_824_1423.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1423.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1423.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1423.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1507.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1507.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1507.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1507.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1507.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_1507.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,S/Sref,Branch,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,S/Sref,Branch,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,Tcell_K,Branch,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,Tcell_K,Branch,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,IL,Line,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_824_667.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_835.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_835.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,lconn,2,879,"Three-Phase Transformer (Two Windings)",Reference,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,13,"18KV/230KV 6.25 %Z",Reference,lconn,2,4,"Bus_2 18 KV",Reference,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,13,"18KV/230KV 6.25 %Z",Reference,rconn,2,17,"Bus_7 230 KV",SubSystem,lconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,rconn,1,13,"18KV/230KV 6.25 %Z",Reference,lconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,rconn,3,13,"18KV/230KV 6.25 %Z",Reference,lconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,17,"Bus_7 230 KV",SubSystem,lconn,1,13,"18KV/230KV 6.25 %Z",Reference,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,13,"18KV/230KV 6.25 %Z",Reference,rconn,3,17,"Bus_7 230 KV",SubSystem,lconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,101,"Load Flow Bus8",Reference,lconn,1,9,"Bus_3 13.8 KV",Reference,lconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,lconn,2,9,"Bus_3 13.8 KV",Reference,lconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,lconn,3,9,"Bus_3 13.8 KV",Reference,lconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,33,"Bus_1 16.5 KV",Reference,lconn,1,12,"16.5 KV/230 KV 5.76 %Z",Reference,lconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,33,"Bus_1 16.5 KV",Reference,lconn,3,12,"16.5 KV/230 KV 5.76 %Z",Reference,lconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,33,"Bus_1 16.5 KV",Reference,lconn,2,12,"16.5 KV/230 KV 5.76 %Z",Reference,lconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,rconn,1,34,"Bus_9 230 KV",SubSystem,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,rconn,2,34,"Bus_9 230 KV",SubSystem,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,rconn,3,34,"Bus_9 230 KV",SubSystem,rconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,51,"Bus_4 230 KV",SubSystem,lconn,1,12,"16.5 KV/230 KV 5.76 %Z",Reference,rconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,51,"Bus_4 230 KV",SubSystem,lconn,2,12,"16.5 KV/230 KV 5.76 %Z",Reference,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,lconn,1,50,"Bus_8 230 KV",Reference,lconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,50,"Bus_8 230 KV",Reference,lconn,2,88,"Line 8 - 9",Reference,lconn,2,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,lconn,3,50,"Bus_8 230 KV",Reference,lconn,3,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,12,"16.5 KV/230 KV 5.76 %Z",Reference,rconn,3,51,"Bus_4 230 KV",SubSystem,lconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,lconn,3,882,"Three-Phase Breaker",Reference,lconn,3,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,lconn,3,189,"load2",Reference,lconn,3,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,1,701,"load4",Reference,lconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,1,31,"Bus_6 230 KV",Reference,rconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,2,31,"Bus_6 230 KV",Reference,rconn,2,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,3,701,"load4",Reference,lconn,3,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,3,31,"Bus_6 230 KV",Reference,rconn,3,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,lconn,1,17,"Bus_7 230 KV",SubSystem,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,lconn,2,17,"Bus_7 230 KV",SubSystem,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,17,"Bus_7 230 KV",SubSystem,rconn,3,87,"Line 7- 8",Reference,lconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,50,"Bus_8 230 KV",Reference,rconn,1,87,"Line 7- 8",Reference,rconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,rconn,2,50,"Bus_8 230 KV",Reference,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,rconn,3,50,"Bus_8 230 KV",Reference,rconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,rconn,2,34,"Bus_9 230 KV",SubSystem,lconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,rconn,1,34,"Bus_9 230 KV",SubSystem,lconn,1,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,rconn,3,34,"Bus_9 230 KV",SubSystem,lconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,rconn,1,30,"Bus_5 230 KV",Reference,lconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,rconn,2,30,"Bus_5 230 KV",Reference,lconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,rconn,3,30,"Bus_5 230 KV",Reference,lconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,lconn,1,17,"Bus_7 230 KV",SubSystem,rconn,6,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,lconn,2,17,"Bus_7 230 KV",SubSystem,rconn,5,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,lconn,3,17,"Bus_7 230 KV",SubSystem,rconn,4,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,90,"Line 6 - 9",Reference,rconn,1,34,"Bus_9 230 KV",SubSystem,lconn,4,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,34,"Bus_9 230 KV",SubSystem,lconn,5,90,"Line 6 - 9",Reference,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,31,"Bus_6 230 KV",Reference,lconn,1,90,"Line 6 - 9",Reference,lconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,31,"Bus_6 230 KV",Reference,lconn,2,90,"Line 6 - 9",Reference,lconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,31,"Bus_6 230 KV",Reference,lconn,3,90,"Line 6 - 9",Reference,lconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,90,"Line 6 - 9",Reference,rconn,3,34,"Bus_9 230 KV",SubSystem,lconn,6,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,rconn,2,51,"Bus_4 230 KV",SubSystem,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,rconn,1,51,"Bus_4 230 KV",SubSystem,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,rconn,3,51,"Bus_4 230 KV",SubSystem,rconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,rconn,2,51,"Bus_4 230 KV",SubSystem,rconn,5,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,rconn,1,51,"Bus_4 230 KV",SubSystem,rconn,4,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,rconn,3,51,"Bus_4 230 KV",SubSystem,rconn,6,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,555,"G3",SubSystem,lconn,1,9,"Bus_3 13.8 KV",Reference,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,555,"G3",SubSystem,lconn,2,9,"Bus_3 13.8 KV",Reference,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,555,"G3",SubSystem,lconn,3,9,"Bus_3 13.8 KV",Reference,rconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,879,"Three-Phase Transformer (Two Windings)",Reference,rconn,3,4,"Bus_2 18 KV",Reference,lconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,lconn,1,879,"Three-Phase Transformer (Two Windings)",Reference,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,468,"G1",SubSystem,lconn,1,33,"Bus_1 16.5 KV",Reference,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,468,"G1",SubSystem,lconn,2,33,"Bus_1 16.5 KV",Reference,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,468,"G1",SubSystem,lconn,3,33,"Bus_1 16.5 KV",Reference,rconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,1,459,"Machines",Scope,in,1,w (pu),Line,NO
+finalmodel1,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,2,459,"Machines",Scope,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,3,459,"Machines",Scope,in,3,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,4,459,"Machines",Scope,in,4,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,599,"PSS model",Constant,out,1,598,"Goto",Goto,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,5,602,"Stop simulation  if loss of synchronism",Stop,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,806,"L1",Reference,lconn,1,721,"C3",Reference,rconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,806,"L1",Reference,lconn,1,824,"PV Array1",SubSystem,rconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,806,"L1",Reference,rconn,1,729,"Diode1",Reference,lconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,806,"L1",Reference,rconn,1,799,"IGBT/Diode1",Reference,lconn,1,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,847,"Three-Phase Series RLC Branch3",Reference,rconn,1,847,"Three-Phase Series RLC Branch3",Reference,rconn,3,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,lconn,1,849,"Two-Level Converter",Reference,lconn,1,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,879,"Three-Phase Transformer (Two Windings)",Reference,lconn,3,803,"Inverter Side V-I Measurement2",Reference,rconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,845,"Three-Phase Series RLC Branch1",Reference,lconn,3,802,"Inverter Side V-I Measurement1",Reference,rconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,845,"Three-Phase Series RLC Branch1",Reference,lconn,2,802,"Inverter Side V-I Measurement1",Reference,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,lconn,2,846,"Three-Phase Series RLC Branch2",Reference,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,rconn,1,879,"Three-Phase Transformer (Two Windings)",Reference,lconn,1,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,lconn,3,846,"Three-Phase Series RLC Branch2",Reference,rconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,rconn,2,879,"Three-Phase Transformer (Two Windings)",Reference,lconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,845,"Three-Phase Series RLC Branch1",Reference,lconn,1,802,"Inverter Side V-I Measurement1",Reference,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,lconn,3,849,"Two-Level Converter",Reference,lconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,lconn,2,849,"Two-Level Converter",Reference,lconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,lconn,1,846,"Three-Phase Series RLC Branch2",Reference,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,738,"From11",From,out,1,840,"Sum5",Sum,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,739,"From12",From,out,1,732,"Divide",Product,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,719,"Alpha-Beta-Zero to dq1",Reference,out,1,725,"Demux",Demux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,720,"Bus Selector1",BusSelector,out,1,828,"Product",Product,in,1,<V_PV>,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,720,"Bus Selector1",BusSelector,out,1,779,"Goto1",Goto,in,1,<V_PV>,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,775,"Gain5",Gain,out,1,843,"Sum8",Sum,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,827,"Power (3ph, Instantaneous)",Reference,out,1,771,"Gain1",Gain,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,772,"Gain2",Gain,out,1,786,"Goto15",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,772,"Gain2",Gain,out,1,731,"Display2",Display,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,814,"P&O",SubSystem,out,1,826,"PWM Generator (DC - DC)",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,754,"From26",From,out,1,777,"Gain7",Gain,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,829,"Repeating Sequence1",Reference,out,1,808,"Mux2",Mux,in,2,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,829,"Repeating Sequence1",Reference,out,1,825,"PWM Generator (2-Level)",Reference,in,2,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,758,"From3",From,out,1,827,"Power (3ph, Instantaneous)",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,1,832,"Scope2",Scope,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,1,853,"Vabc",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,1,897,"Vpcc1_log",ToWorkspace,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,841,"Sum6",Sum,out,1,776,"Gain6",Gain,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,749,"From21",From,out,1,819,"PV ( V, I, P )",Scope,in,3,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,755,"From27",From,out,1,811,"Mux5",Mux,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,816,"PID Controller2",Reference,out,1,788,"Goto17",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,816,"PID Controller2",Reference,out,1,834,"Scope5",Scope,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,816,"PID Controller2",Reference,out,1,838,"Sum3",Sum,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,771,"Gain1",Gain,out,1,785,"Goto14",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,771,"Gain1",Gain,out,1,730,"Display1",Display,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,753,"From25",From,out,1,728,"Demux3",Demux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,763,"From34",From,out,1,823,"PV ( V, I, P )4",Scope,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,720,"Bus Selector1",BusSelector,out,2,828,"Product",Product,in,2,<I_PV>,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,720,"Bus Selector1",BusSelector,out,2,790,"Goto3",Goto,in,1,<I_PV>,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,799,"IGBT/Diode1",Reference,out,1,734,"E1",Terminator,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,718,"Alpha-Beta-Zero to dq0",Reference,out,1,726,"Demux1",Demux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,756,"From28",From,out,1,821,"PV ( V, I, P )2",Scope,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,838,"Sum3",Sum,out,1,817,"PID Controller3",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,809,"Mux3",Mux,out,1,820,"PV ( V, I, P )1",Scope,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,762,"From33",From,out,1,812,"Mux6",Mux,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,770,"Gain",Gain,out,1,810,"Mux4",Mux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,761,"From32",From,out,1,812,"Mux6",Mux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,726,"Demux1",Demux,out,1,796,"Goto9",Goto,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,727,"Demux2",Demux,out,1,782,"Goto11",Goto,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,805,"Irradiance (W/m2)",Reference,out,1,794,"Goto7",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,805,"Irradiance (W/m2)",Reference,out,1,824,"PV Array1",SubSystem,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,807,"Mux1",Mux,out,1,859,"dq0 to abc",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,825,"PWM Generator (2-Level)",Reference,out,1,781,"Goto10",Goto,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,723,"Constant1",Constant,out,1,824,"PV Array1",SubSystem,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,743,"From16",From,out,1,733,"Divide1",Product,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,out,2,792,"Goto5",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,out,2,831,"Scope1",Scope,in,2,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,811,"Mux5",Mux,out,1,821,"PV ( V, I, P )2",Scope,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,750,"From22",From,out,1,809,"Mux3",Mux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,818,"PID Controller5",Reference,out,1,843,"Sum8",Sum,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,748,"From20",From,out,1,819,"PV ( V, I, P )",Scope,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,855,"Voltage Measurement1",Reference,out,1,791,"Goto4",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,855,"Voltage Measurement1",Reference,out,1,851,"V_dc",Scope,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,804,"Iq*",Constant,out,1,789,"Goto18",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,804,"Iq*",Constant,out,1,842,"Sum7",Sum,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,839,"Sum4",Sum,out,1,840,"Sum5",Sum,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,out,1,831,"Scope1",Scope,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,844,"THD",Reference,out,1,773,"Gain3",Gain,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,827,"Power (3ph, Instantaneous)",Reference,out,2,772,"Gain2",Gain,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,773,"Gain3",Gain,out,1,787,"Goto16",Goto,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,861,"wL",Gain,out,1,839,"Sum4",Sum,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,728,"Demux3",Demux,out,1,844,"THD",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,732,"Divide",Product,out,1,807,"Mux1",Mux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,817,"PID Controller3",Reference,out,1,839,"Sum4",Sum,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,766,"From6",From,out,1,856,"abc to Alpha-Beta-Zero",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,774,"Gain4",Gain,out,1,732,"Divide",Product,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,777,"Gain7",Gain,out,1,811,"Mux5",Mux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,843,"Sum8",Sum,out,1,841,"Sum6",Sum,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,2,832,"Scope2",Scope,in,2,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,2,800,"Ilabc",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,2,898,"Ipcc1_log",ToWorkspace,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,836,"Sum1",Sum,out,1,815,"PID Controller1",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,765,"From5",From,out,1,814,"P&O",SubSystem,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,760,"From31",From,out,1,813,"Mux7",Mux,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,746,"From19",From,out,1,857,"abc to Alpha-Beta-Zero1",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,737,"From10",From,out,1,861,"wL",Gain,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,769,"From9",From,out,1,838,"Sum3",Sum,in,2,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,769,"From9",From,out,1,834,"Scope5",Scope,in,2,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,826,"PWM Generator (DC - DC)",Reference,out,1,780,"Goto2",Goto,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,776,"Gain6",Gain,out,1,733,"Divide1",Product,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,857,"abc to Alpha-Beta-Zero1",Reference,out,1,719,"Alpha-Beta-Zero to dq1",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,740,"From13",From,out,1,775,"Gain5",Gain,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,858,"abc to dq0",Reference,out,1,727,"Demux2",Demux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,854,"Vgq",Constant,out,1,836,"Sum1",Sum,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,724,"Constant4",Constant,out,1,795,"Goto8",Goto,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,815,"PID Controller1",Reference,out,1,881,"Integrator",DiscreteIntegrator,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,759,"From30",From,out,1,813,"Mux7",Mux,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,828,"Product",Product,out,1,778,"Gain8",Gain,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,828,"Product",Product,out,1,830,"Scope",Scope,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,850,"V_dc",From,out,1,837,"Sum2",Sum,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,856,"abc to Alpha-Beta-Zero",Reference,out,1,718,"Alpha-Beta-Zero to dq0",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,881,"Integrator",DiscreteIntegrator,out,1,784,"Goto13",Goto,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,881,"Integrator",DiscreteIntegrator,out,1,719,"Alpha-Beta-Zero to dq1",Reference,in,2,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,812,"Mux6",Mux,out,1,822,"PV ( V, I, P )3",Scope,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,840,"Sum5",Sum,out,1,774,"Gain4",Gain,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,859,"dq0 to abc",Reference,out,1,808,"Mux2",Mux,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,859,"dq0 to abc",Reference,out,1,825,"PWM Generator (2-Level)",Reference,in,1,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,768,"From8",From,out,1,810,"Mux4",Mux,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,733,"Divide1",Product,out,1,807,"Mux1",Mux,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,842,"Sum7",Sum,out,1,818,"PID Controller5",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,742,"From15",From,out,1,842,"Sum7",Sum,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,747,"From2",From,out,1,849,"Two-Level Converter",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,757,"From29",From,out,1,821,"PV ( V, I, P )2",Scope,in,3,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,736,"From1",From,out,1,827,"Power (3ph, Instantaneous)",Reference,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,767,"From7",From,out,1,858,"abc to dq0",Reference,in,2,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,767,"From7",From,out,1,718,"Alpha-Beta-Zero to dq0",Reference,in,2,,Branch,NO
+finalmodel1,simulink/systems/system_root.xml,727,"Demux2",Demux,out,2,783,"Goto12",Goto,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,741,"From14",From,out,1,841,"Sum6",Sum,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,810,"Mux4",Mux,out,1,819,"PV ( V, I, P )",Scope,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,813,"Mux7",Mux,out,1,822,"PV ( V, I, P )3",Scope,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,735,"From",From,out,1,799,"IGBT/Diode1",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,852,"V_dc*",From,out,1,837,"Sum2",Sum,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,808,"Mux2",Mux,out,1,833,"Scope4",Scope,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,824,"PV Array1",SubSystem,out,1,720,"Bus Selector1",BusSelector,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,726,"Demux1",Demux,out,2,797,"Goto19",Goto,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,837,"Sum2",Sum,out,1,816,"PID Controller2",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,764,"From4",From,out,1,814,"P&O",SubSystem,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,751,"From23",From,out,1,809,"Mux3",Mux,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,752,"From24",From,out,1,770,"Gain",Gain,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,725,"Demux",Demux,out,2,836,"Sum1",Sum,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,744,"From17",From,out,1,859,"dq0 to abc",Reference,in,2,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,778,"Gain8",Gain,out,1,793,"Goto6",Goto,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,745,"From18",From,out,1,858,"abc to dq0",Reference,in,1,,Line,NO
+finalmodel1,simulink/systems/system_root.xml,886,"Three-Phase Parallel RLC Load",Reference,lconn,1,882,"Three-Phase Breaker",Reference,rconn,1,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,886,"Three-Phase Parallel RLC Load",Reference,lconn,2,882,"Three-Phase Breaker",Reference,rconn,2,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,886,"Three-Phase Parallel RLC Load",Reference,lconn,3,882,"Three-Phase Breaker",Reference,rconn,3,,Line,YES
+finalmodel1,simulink/systems/system_root.xml,189,"load2",Reference,lconn,2,30,"Bus_5 230 KV",Reference,rconn,2,,Branch,YES
+finalmodel1,simulink/systems/system_root.xml,895,"Vabc5_From",From,out,1,896,"Vabc5_log",ToWorkspace,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1091.xml,1092,"Qref",Inport,out,1,1096,"Sum",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1091.xml,1093,"Qe",Inport,out,1,1096,"Sum",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_1091.xml,1097,"Sum1",Sum,out,1,1098,"Em",Outport,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1091.xml,1094,"Us",Inport,out,1,1097,"Sum1",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_1091.xml,1096,"Sum",Sum,out,1,1095,"Gain",Gain,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1091.xml,1095,"Gain",Gain,out,1,1097,"Sum1",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1169,"From20",From,out,1,1190,"dq0 to abc1",Reference,in,2,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1167,"Constant",Constant,out,1,1172,"Mux",Mux,in,3,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1161,"Vd",Inport,out,1,1187,"Sum8",Sum,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1161,"Vd",Inport,out,1,1177,"Product2",Product,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1161,"Vd",Inport,out,1,1183,"Sum4",Sum,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1177,"Product2",Product,out,1,1184,"Sum5",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1164,"ILq",Inport,out,1,1178,"Product3",Product,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1164,"ILq",Inport,out,1,1185,"Sum6",Sum,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1176,"Product1",Product,out,1,1180,"Sum1",Sum,in,3,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1180,"Sum1",Sum,out,1,1182,"Sum3",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1163,"ILd",Inport,out,1,1179,"Product4",Product,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1163,"ILd",Inport,out,1,1182,"Sum3",Sum,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1189,"WL",Gain,out,1,1178,"Product3",Product,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1189,"WL",Gain,out,1,1179,"Product4",Product,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1184,"Sum5",Sum,out,1,1185,"Sum6",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1185,"Sum6",Sum,out,1,1171,"Gain1",Gain,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1171,"Gain1",Gain,out,1,1186,"Sum7",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1179,"Product4",Product,out,1,1186,"Sum7",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1178,"Product3",Product,out,1,1183,"Sum4",Sum,in,3,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1182,"Sum3",Sum,out,1,1170,"Gain",Gain,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1170,"Gain",Gain,out,1,1183,"Sum4",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1162,"Vq",Inport,out,1,1176,"Product1",Product,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1162,"Vq",Inport,out,1,1181,"Sum2",Sum,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1162,"Vq",Inport,out,1,1186,"Sum7",Sum,in,3,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1173,"PID Controller1",Reference,out,1,1180,"Sum1",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1187,"Sum8",Sum,out,1,1173,"PID Controller1",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1181,"Sum2",Sum,out,1,1174,"PID Controller4",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1174,"PID Controller4",Reference,out,1,1184,"Sum5",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1168,"From2",From,out,1,1189,"WL",Gain,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1168,"From2",From,out,1,1188,"WC",Gain,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1183,"Sum4",Sum,out,1,1172,"Mux",Mux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1186,"Sum7",Sum,out,1,1172,"Mux",Mux,in,2,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1172,"Mux",Mux,out,1,1190,"dq0 to abc1",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1165,"Id",Inport,out,1,1180,"Sum1",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1166,"Iq",Inport,out,1,1184,"Sum5",Sum,in,3,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1188,"WC",Gain,out,1,1177,"Product2",Product,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1188,"WC",Gain,out,1,1176,"Product1",Product,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_1158.xml,1159,"Vdref",Inport,out,1,1187,"Sum8",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1160,"Vqref",Inport,out,1,1181,"Sum2",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_1158.xml,1190,"dq0 to abc1",Reference,out,1,1312,"Out1",Outport,in,1,,Line,NO
+finalmodel2,simulink/systems/system_17.xml,16,"Three-Phase V-I Measurement3",Reference,rconn,2,22,"Conn5",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_17.xml,16,"Three-Phase V-I Measurement3",Reference,rconn,1,21,"Conn4",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_17.xml,8,"Three-Phase V-I Measurement1",Reference,rconn,2,19,"Conn2",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_17.xml,8,"Three-Phase V-I Measurement1",Reference,rconn,1,18,"Conn1",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_17.xml,8,"Three-Phase V-I Measurement1",Reference,rconn,3,20,"Conn3",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_17.xml,16,"Three-Phase V-I Measurement3",Reference,rconn,3,23,"Conn6",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_17.xml,24,"Conn7",PMIOPort,rconn,1,8,"Three-Phase V-I Measurement1",Reference,lconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_17.xml,25,"Conn8",PMIOPort,rconn,1,8,"Three-Phase V-I Measurement1",Reference,lconn,2,,Branch,YES
+finalmodel2,simulink/systems/system_17.xml,26,"Conn9",PMIOPort,rconn,1,8,"Three-Phase V-I Measurement1",Reference,lconn,3,,Branch,YES
+finalmodel2,simulink/systems/system_34.xml,48,"Conn12",PMIOPort,rconn,1,35,"Three-Phase V-I Measurement1",Reference,lconn,3,,Branch,YES
+finalmodel2,simulink/systems/system_34.xml,47,"Conn11",PMIOPort,rconn,1,35,"Three-Phase V-I Measurement1",Reference,lconn,2,,Branch,YES
+finalmodel2,simulink/systems/system_34.xml,46,"Conn10",PMIOPort,rconn,1,35,"Three-Phase V-I Measurement1",Reference,lconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_34.xml,36,"Three-Phase V-I Measurement3",Reference,rconn,3,45,"Conn6",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_34.xml,35,"Three-Phase V-I Measurement1",Reference,rconn,3,42,"Conn3",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_34.xml,35,"Three-Phase V-I Measurement1",Reference,rconn,1,40,"Conn1",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_34.xml,35,"Three-Phase V-I Measurement1",Reference,rconn,2,41,"Conn2",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_34.xml,36,"Three-Phase V-I Measurement3",Reference,rconn,1,43,"Conn4",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_34.xml,36,"Three-Phase V-I Measurement3",Reference,rconn,2,44,"Conn5",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_343.xml,383,"Mux8",Mux,out,1,607,"s",Scope,in,1,w,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,383,"Mux8",Mux,out,1,612,"W9",ToWorkspace,in,1,w,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,383,"Mux8",Mux,out,1,399,"w",Outport,in,1,w,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,348,"From",From,out,1,383,"Mux8",Mux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,349,"From1",From,out,1,383,"Mux8",Mux,in,2,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,360,"From2",From,out,1,383,"Mux8",Mux,in,3,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,436,"Mux1",Mux,out,1,455,"d_theta",Outport,in,1,d_theta_vs_M3,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,436,"Mux1",Mux,out,1,407,"Abs",Abs,in,1,d_theta_vs_M3,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,436,"Mux1",Mux,out,1,450,"W3",ToWorkspace,in,1,d_theta_vs_M3,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,407,"Abs",Abs,out,1,435,"MinMax",MinMax,in,1,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,442,"Pref2",Constant,out,1,443,"Relational Operator",RelationalOperator,in,2,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,435,"MinMax",MinMax,out,1,443,"Relational Operator",RelationalOperator,in,1,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,428,"From3",From,out,1,437,"Mux2",Mux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,439,"Mux4",Mux,out,1,444,"Stability Signals  Yellow=G1 mag=G2 cyan=G3  red=G4",Scope,in,1,pss,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,439,"Mux4",Mux,out,1,452,"W5",ToWorkspace,in,1,pss,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,411,"From10",From,out,1,439,"Mux4",Mux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,412,"From11",From,out,1,439,"Mux4",Mux,in,2,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,413,"From12",From,out,1,439,"Mux4",Mux,in,3,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,420,"From20",From,out,1,441,"Mux6",Mux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,421,"From21",From,out,1,441,"Mux6",Mux,in,2,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,422,"From22",From,out,1,441,"Mux6",Mux,in,3,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,441,"Mux6",Mux,out,1,410,"Field Voltage  Yellow=G1 mag=G2 cyan=G3  red=G4 green=CS1",Scope,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,441,"Mux6",Mux,out,1,453,"W6",ToWorkspace,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,443,"Relational Operator",RelationalOperator,out,1,458,"Stop",Outport,in,1,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,437,"Mux2",Mux,out,1,456,"Pa",Outport,in,1,Pa,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,437,"Mux2",Mux,out,1,448,"W1",ToWorkspace,in,1,Pa,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,430,"From5",From,out,1,445,"Sum1",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,445,"Sum1",Sum,out,1,436,"Mux1",Mux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,431,"From6",From,out,1,446,"Sum2",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,419,"From19",From,out,1,445,"Sum1",Sum,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,419,"From19",From,out,1,446,"Sum2",Sum,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,446,"Sum2",Sum,out,1,436,"Mux1",Mux,in,2,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,429,"From4",From,out,1,437,"Mux2",Mux,in,2,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,433,"From8",From,out,1,437,"Mux2",Mux,in,3,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,424,"From24",From,out,1,438,"Mux3",Mux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,425,"From25",From,out,1,438,"Mux3",Mux,in,2,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,426,"From26",From,out,1,438,"Mux3",Mux,in,3,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,438,"Mux3",Mux,out,1,457,"Vt",Outport,in,1,Vt,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,438,"Mux3",Mux,out,1,451,"W4",ToWorkspace,in,1,Vt,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,415,"From14",From,out,1,440,"Mux5",Mux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,416,"From15",From,out,1,440,"Mux5",Mux,in,2,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,417,"From16",From,out,1,440,"Mux5",Mux,in,3,,Line,NO
+finalmodel2,simulink/systems/system_343.xml,440,"Mux5",Mux,out,1,409,"Electrical Power  Yellow=M1 mag=M2 cyan=M3  red=M4",Scope,in,1,Pe,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,440,"Mux5",Mux,out,1,449,"W2",ToWorkspace,in,1,Pe,Branch,NO
+finalmodel2,simulink/systems/system_343.xml,408,"Clock",Clock,out,1,454,"W7",ToWorkspace,in,1,,Line,NO
+finalmodel2,simulink/systems/system_468.xml,509,"A",PMIOPort,rconn,1,470,"G1",Reference,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_468.xml,510,"B",PMIOPort,rconn,1,470,"G1",Reference,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_468.xml,511,"C",PMIOPort,rconn,1,470,"G1",Reference,rconn,3,,Line,YES
+finalmodel2,simulink/systems/system_468.xml,507,"Pref1",Constant,out,1,471,"M1: Turbine & Regulators",SubSystem,in,2,,Line,NO
+finalmodel2,simulink/systems/system_468.xml,469,"From1",From,out,1,471,"M1: Turbine & Regulators",SubSystem,in,4,,Line,NO
+finalmodel2,simulink/systems/system_468.xml,471,"M1: Turbine & Regulators",SubSystem,out,1,470,"G1",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_468.xml,471,"M1: Turbine & Regulators",SubSystem,out,2,470,"G1",Reference,in,2,,Line,NO
+finalmodel2,simulink/systems/system_468.xml,470,"G1",Reference,out,1,471,"M1: Turbine & Regulators",SubSystem,in,1,,Line,NO
+finalmodel2,simulink/systems/system_468.xml,508,"Vref1",Constant,out,1,471,"M1: Turbine & Regulators",SubSystem,in,3,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,7,479,"EXCITATION1",Reference,in,3,<Stator voltage  vq (pu)>,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,7,493,"Real-Imag to Complex",RealImagToComplex,in,2,<Stator voltage  vq (pu)>,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,502,"wref",Constant,out,1,494,"STG1",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,473,"Pref1",Inport,out,1,494,"STG1",Reference,in,2,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,472,"m",Inport,out,1,476,"Bus Selector",BusSelector,in,1,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,474,"Vref1",Inport,out,1,479,"EXCITATION1",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,479,"EXCITATION1",Reference,out,1,504,"Vf1",Outport,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,479,"EXCITATION1",Reference,out,1,485,"Goto5",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,493,"Real-Imag to Complex",RealImagToComplex,out,1,481,"Goto1",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,5,480,"Goto",Goto,in,1,<Rotor mechanical angle  theta (deg)>,Line,NO
+finalmodel2,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,6,493,"Real-Imag to Complex",RealImagToComplex,in,1,<Stator voltage  vd (pu)>,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,6,479,"EXCITATION1",Reference,in,2,<Stator voltage  vd (pu)>,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,494,"STG1",Reference,out,3,499,"Terminator",Terminator,in,1,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,494,"STG1",Reference,out,4,503,"Pm1",Outport,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,494,"STG1",Reference,out,4,894,"Pm1_G1_log",ToWorkspace,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,494,"STG1",Reference,out,2,500,"Terminator1",Terminator,in,1,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,494,"STG1",Reference,out,1,501,"Terminator2",Terminator,in,1,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,1,482,"Goto2",Goto,in,1,<Rotor speed  wm  (pu)>,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,1,494,"STG1",Reference,in,3,<Rotor speed  wm  (pu)>,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,2,487,"Goto7",Goto,in,1,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,2,494,"STG1",Reference,in,4,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,3,486,"Goto6",Goto,in,1,<Electrical power  Pe (pu)>,Line,NO
+finalmodel2,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,8,483,"Goto3",Goto,in,1,<Output reactive power  Qeo (pu)>,Line,NO
+finalmodel2,simulink/systems/system_471.xml,475,"PSS1",Inport,out,1,497,"Sum2",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,497,"Sum2",Sum,out,1,490,"Multiport Switch1",MultiPortSwitch,in,1,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,492,"PSS model4",Constant,out,1,497,"Sum2",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,697,"Multi-Band Power System Stabilizer",Reference,out,1,490,"Multiport Switch1",MultiPortSwitch,in,3,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,491,"PSS model3",Constant,out,1,490,"Multiport Switch1",MultiPortSwitch,in,2,,Line,NO
+finalmodel2,simulink/systems/system_471.xml,490,"Multiport Switch1",MultiPortSwitch,out,1,484,"Goto4",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,490,"Multiport Switch1",MultiPortSwitch,out,1,479,"EXCITATION1",Reference,in,4,,Branch,NO
+finalmodel2,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,4,697,"Multi-Band Power System Stabilizer",Reference,in,1,<Rotor speed deviation  dw (pu)>,Line,NO
+finalmodel2,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,lconn,3,52,"Three-Phase V-I Measurement1",Reference,lconn,3,,Branch,YES
+finalmodel2,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,lconn,2,52,"Three-Phase V-I Measurement1",Reference,lconn,2,,Branch,YES
+finalmodel2,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,lconn,1,52,"Three-Phase V-I Measurement1",Reference,lconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,rconn,3,62,"Conn6",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_51.xml,52,"Three-Phase V-I Measurement1",Reference,rconn,3,59,"Conn3",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_51.xml,52,"Three-Phase V-I Measurement1",Reference,rconn,1,57,"Conn1",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_51.xml,52,"Three-Phase V-I Measurement1",Reference,rconn,2,58,"Conn2",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,rconn,1,60,"Conn4",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,rconn,2,61,"Conn5",PMIOPort,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_555.xml,593,"Vref3",Constant,out,1,558,"M1: Turbine & Regulators",SubSystem,in,3,,Line,NO
+finalmodel2,simulink/systems/system_555.xml,557,"G3",Reference,out,1,713,"Bus Selector",BusSelector,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_555.xml,557,"G3",Reference,out,1,558,"M1: Turbine & Regulators",SubSystem,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_555.xml,558,"M1: Turbine & Regulators",SubSystem,out,2,557,"G3",Reference,in,2,,Line,NO
+finalmodel2,simulink/systems/system_555.xml,558,"M1: Turbine & Regulators",SubSystem,out,1,557,"G3",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_555.xml,556,"From1",From,out,1,558,"M1: Turbine & Regulators",SubSystem,in,4,,Line,NO
+finalmodel2,simulink/systems/system_555.xml,592,"Pref3",Constant,out,1,558,"M1: Turbine & Regulators",SubSystem,in,2,,Line,NO
+finalmodel2,simulink/systems/system_555.xml,596,"C",PMIOPort,rconn,1,557,"G3",Reference,rconn,3,,Line,YES
+finalmodel2,simulink/systems/system_555.xml,595,"B",PMIOPort,rconn,1,557,"G3",Reference,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_555.xml,594,"A",PMIOPort,rconn,1,557,"G3",Reference,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_555.xml,884,"Gain",Gain,out,1,885,"To Workspace1",ToWorkspace,in,1,,Line,NO
+finalmodel2,simulink/systems/system_555.xml,713,"Bus Selector",BusSelector,out,1,708,"To Workspace",ToWorkspace,in,1,<Electrical power  Pe (pu)>,Line,NO
+finalmodel2,simulink/systems/system_555.xml,713,"Bus Selector",BusSelector,out,2,884,"Gain",Gain,in,1,<Rotor speed  wm  (pu)>,Line,NO
+finalmodel2,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,4,698,"Multi-Band Power System Stabilizer",Reference,in,1,<Rotor speed deviation  dw (pu)>,Line,NO
+finalmodel2,simulink/systems/system_558.xml,577,"Multiport Switch1",MultiPortSwitch,out,1,566,"EXCITATION1",Reference,in,4,,Branch,NO
+finalmodel2,simulink/systems/system_558.xml,577,"Multiport Switch1",MultiPortSwitch,out,1,571,"Goto4",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_558.xml,578,"PSS model3",Constant,out,1,577,"Multiport Switch1",MultiPortSwitch,in,2,,Line,NO
+finalmodel2,simulink/systems/system_558.xml,698,"Multi-Band Power System Stabilizer",Reference,out,1,577,"Multiport Switch1",MultiPortSwitch,in,3,,Line,NO
+finalmodel2,simulink/systems/system_558.xml,579,"PSS model4",Constant,out,1,582,"Sum2",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_558.xml,582,"Sum2",Sum,out,1,577,"Multiport Switch1",MultiPortSwitch,in,1,,Line,NO
+finalmodel2,simulink/systems/system_558.xml,562,"PSS1",Inport,out,1,582,"Sum2",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,8,570,"Goto3",Goto,in,1,<Output reactive power  Qeo (pu)>,Line,NO
+finalmodel2,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,3,573,"Goto6",Goto,in,1,<Electrical power  Pe (pu)>,Line,NO
+finalmodel2,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,2,581,"STG1",Reference,in,4,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+finalmodel2,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,2,574,"Goto7",Goto,in,1,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+finalmodel2,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,1,581,"STG1",Reference,in,3,<Rotor speed  wm  (pu)>,Branch,NO
+finalmodel2,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,1,569,"Goto2",Goto,in,1,<Rotor speed  wm  (pu)>,Branch,NO
+finalmodel2,simulink/systems/system_558.xml,581,"STG1",Reference,out,1,586,"Terminator2",Terminator,in,1,,Line,NO
+finalmodel2,simulink/systems/system_558.xml,581,"STG1",Reference,out,2,585,"Terminator1",Terminator,in,1,,Line,NO
+finalmodel2,simulink/systems/system_558.xml,581,"STG1",Reference,out,3,584,"Terminator",Terminator,in,1,,Line,NO
+finalmodel2,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,6,566,"EXCITATION1",Reference,in,2,<Stator voltage  vd (pu)>,Branch,NO
+finalmodel2,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,6,580,"Real-Imag to Complex",RealImagToComplex,in,1,<Stator voltage  vd (pu)>,Branch,NO
+finalmodel2,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,5,567,"Goto",Goto,in,1,<Rotor mechanical angle  theta (deg)>,Line,NO
+finalmodel2,simulink/systems/system_558.xml,580,"Real-Imag to Complex",RealImagToComplex,out,1,568,"Goto1",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_558.xml,566,"EXCITATION1",Reference,out,1,572,"Goto5",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_558.xml,566,"EXCITATION1",Reference,out,1,589,"Vf1",Outport,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_558.xml,561,"Vref1",Inport,out,1,566,"EXCITATION1",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_558.xml,559,"m",Inport,out,1,563,"Bus Selector",BusSelector,in,1,,Line,NO
+finalmodel2,simulink/systems/system_558.xml,560,"Pref1",Inport,out,1,581,"STG1",Reference,in,2,,Line,NO
+finalmodel2,simulink/systems/system_558.xml,587,"wref",Constant,out,1,581,"STG1",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,7,580,"Real-Imag to Complex",RealImagToComplex,in,2,<Stator voltage  vq (pu)>,Branch,NO
+finalmodel2,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,7,566,"EXCITATION1",Reference,in,3,<Stator voltage  vq (pu)>,Branch,NO
+finalmodel2,simulink/systems/system_558.xml,581,"STG1",Reference,out,4,588,"Pm1",Outport,in,1,Pm_G3_mechanical,Branch,NO
+finalmodel2,simulink/systems/system_558.xml,581,"STG1",Reference,out,4,892,"Pm3_log",ToWorkspace,in,1,Pm_G3_mechanical,Branch,NO
+finalmodel2,simulink/systems/system_835.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel2,simulink/systems/system_835.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,lconn,2,879,"Three-Phase Transformer (Two Windings)",Reference,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,13,"18KV/230KV 6.25 %Z",Reference,lconn,2,4,"Bus_2 18 KV",Reference,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,13,"18KV/230KV 6.25 %Z",Reference,rconn,2,17,"Bus_7 230 KV",SubSystem,lconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,rconn,1,13,"18KV/230KV 6.25 %Z",Reference,lconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,rconn,3,13,"18KV/230KV 6.25 %Z",Reference,lconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,17,"Bus_7 230 KV",SubSystem,lconn,1,13,"18KV/230KV 6.25 %Z",Reference,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,13,"18KV/230KV 6.25 %Z",Reference,rconn,3,17,"Bus_7 230 KV",SubSystem,lconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,101,"Load Flow Bus8",Reference,lconn,1,9,"Bus_3 13.8 KV",Reference,lconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,lconn,2,9,"Bus_3 13.8 KV",Reference,lconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,lconn,3,9,"Bus_3 13.8 KV",Reference,lconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,33,"Bus_1 16.5 KV",Reference,lconn,1,12,"16.5 KV/230 KV 5.76 %Z",Reference,lconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,33,"Bus_1 16.5 KV",Reference,lconn,3,12,"16.5 KV/230 KV 5.76 %Z",Reference,lconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,33,"Bus_1 16.5 KV",Reference,lconn,2,12,"16.5 KV/230 KV 5.76 %Z",Reference,lconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,rconn,1,34,"Bus_9 230 KV",SubSystem,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,rconn,2,34,"Bus_9 230 KV",SubSystem,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,rconn,3,34,"Bus_9 230 KV",SubSystem,rconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,51,"Bus_4 230 KV",SubSystem,lconn,1,12,"16.5 KV/230 KV 5.76 %Z",Reference,rconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,51,"Bus_4 230 KV",SubSystem,lconn,2,12,"16.5 KV/230 KV 5.76 %Z",Reference,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,lconn,1,50,"Bus_8 230 KV",Reference,lconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,50,"Bus_8 230 KV",Reference,lconn,2,88,"Line 8 - 9",Reference,lconn,2,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,lconn,3,50,"Bus_8 230 KV",Reference,lconn,3,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,12,"16.5 KV/230 KV 5.76 %Z",Reference,rconn,3,51,"Bus_4 230 KV",SubSystem,lconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,lconn,3,882,"Three-Phase Breaker",Reference,lconn,3,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,lconn,3,189,"load2",Reference,lconn,3,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,1,701,"load4",Reference,lconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,1,31,"Bus_6 230 KV",Reference,rconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,2,31,"Bus_6 230 KV",Reference,rconn,2,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,3,701,"load4",Reference,lconn,3,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,3,31,"Bus_6 230 KV",Reference,rconn,3,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,lconn,1,17,"Bus_7 230 KV",SubSystem,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,lconn,2,17,"Bus_7 230 KV",SubSystem,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,17,"Bus_7 230 KV",SubSystem,rconn,3,87,"Line 7- 8",Reference,lconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,50,"Bus_8 230 KV",Reference,rconn,1,87,"Line 7- 8",Reference,rconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,rconn,2,50,"Bus_8 230 KV",Reference,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,rconn,3,50,"Bus_8 230 KV",Reference,rconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,rconn,2,34,"Bus_9 230 KV",SubSystem,lconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,rconn,1,34,"Bus_9 230 KV",SubSystem,lconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,rconn,3,34,"Bus_9 230 KV",SubSystem,lconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,rconn,1,30,"Bus_5 230 KV",Reference,lconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,rconn,2,30,"Bus_5 230 KV",Reference,lconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,rconn,3,30,"Bus_5 230 KV",Reference,lconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,lconn,1,17,"Bus_7 230 KV",SubSystem,rconn,6,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,lconn,2,17,"Bus_7 230 KV",SubSystem,rconn,5,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,lconn,3,17,"Bus_7 230 KV",SubSystem,rconn,4,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,90,"Line 6 - 9",Reference,rconn,1,34,"Bus_9 230 KV",SubSystem,lconn,4,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,34,"Bus_9 230 KV",SubSystem,lconn,5,90,"Line 6 - 9",Reference,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,31,"Bus_6 230 KV",Reference,lconn,1,90,"Line 6 - 9",Reference,lconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,31,"Bus_6 230 KV",Reference,lconn,2,90,"Line 6 - 9",Reference,lconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,31,"Bus_6 230 KV",Reference,lconn,3,90,"Line 6 - 9",Reference,lconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,90,"Line 6 - 9",Reference,rconn,3,34,"Bus_9 230 KV",SubSystem,lconn,6,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,rconn,2,51,"Bus_4 230 KV",SubSystem,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,rconn,1,51,"Bus_4 230 KV",SubSystem,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,rconn,3,51,"Bus_4 230 KV",SubSystem,rconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,rconn,2,51,"Bus_4 230 KV",SubSystem,rconn,5,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,rconn,1,51,"Bus_4 230 KV",SubSystem,rconn,4,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,rconn,3,51,"Bus_4 230 KV",SubSystem,rconn,6,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,555,"G3",SubSystem,lconn,1,9,"Bus_3 13.8 KV",Reference,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,555,"G3",SubSystem,lconn,2,9,"Bus_3 13.8 KV",Reference,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,555,"G3",SubSystem,lconn,3,9,"Bus_3 13.8 KV",Reference,rconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,879,"Three-Phase Transformer (Two Windings)",Reference,rconn,3,4,"Bus_2 18 KV",Reference,lconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,lconn,1,879,"Three-Phase Transformer (Two Windings)",Reference,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,468,"G1",SubSystem,lconn,1,33,"Bus_1 16.5 KV",Reference,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,468,"G1",SubSystem,lconn,2,33,"Bus_1 16.5 KV",Reference,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,468,"G1",SubSystem,lconn,3,33,"Bus_1 16.5 KV",Reference,rconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,1,459,"Machines",Scope,in,1,w (pu),Line,NO
+finalmodel2,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,2,459,"Machines",Scope,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,3,459,"Machines",Scope,in,3,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,4,459,"Machines",Scope,in,4,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,599,"PSS model",Constant,out,1,598,"Goto",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,5,602,"Stop simulation  if loss of synchronism",Stop,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,847,"Three-Phase Series RLC Branch3",Reference,rconn,1,847,"Three-Phase Series RLC Branch3",Reference,rconn,3,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,879,"Three-Phase Transformer (Two Windings)",Reference,lconn,3,803,"Inverter Side V-I Measurement2",Reference,rconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,845,"Three-Phase Series RLC Branch1",Reference,lconn,3,802,"Inverter Side V-I Measurement1",Reference,rconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,845,"Three-Phase Series RLC Branch1",Reference,lconn,2,802,"Inverter Side V-I Measurement1",Reference,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,rconn,1,879,"Three-Phase Transformer (Two Windings)",Reference,lconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,rconn,2,879,"Three-Phase Transformer (Two Windings)",Reference,lconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,845,"Three-Phase Series RLC Branch1",Reference,lconn,1,802,"Inverter Side V-I Measurement1",Reference,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,827,"Power (3ph, Instantaneous)",Reference,out,1,1309,"Goto20",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,827,"Power (3ph, Instantaneous)",Reference,out,1,771,"Gain1",Gain,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,772,"Gain2",Gain,out,1,786,"Goto15",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,772,"Gain2",Gain,out,1,731,"Display2",Display,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,754,"From26",From,out,1,777,"Gain7",Gain,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,758,"From3",From,out,1,827,"Power (3ph, Instantaneous)",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,1,1085,"Goto1",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,1,832,"Scope2",Scope,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,1,853,"Vabc",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,749,"From21",From,out,1,819,"PV ( V, I, P )",Scope,in,3,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,755,"From27",From,out,1,811,"Mux5",Mux,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,771,"Gain1",Gain,out,1,785,"Goto14",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,771,"Gain1",Gain,out,1,730,"Display1",Display,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,753,"From25",From,out,1,728,"Demux3",Demux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,763,"From34",From,out,1,823,"PV ( V, I, P )4",Scope,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,756,"From28",From,out,1,821,"PV ( V, I, P )2",Scope,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,809,"Mux3",Mux,out,1,820,"PV ( V, I, P )1",Scope,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,762,"From33",From,out,1,812,"Mux6",Mux,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,770,"Gain",Gain,out,1,810,"Mux4",Mux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,761,"From32",From,out,1,812,"Mux6",Mux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,out,2,792,"Goto5",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,out,2,831,"Scope1",Scope,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,811,"Mux5",Mux,out,1,821,"PV ( V, I, P )2",Scope,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,750,"From22",From,out,1,809,"Mux3",Mux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,748,"From20",From,out,1,819,"PV ( V, I, P )",Scope,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,out,1,831,"Scope1",Scope,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,844,"THD",Reference,out,1,773,"Gain3",Gain,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,827,"Power (3ph, Instantaneous)",Reference,out,2,1310,"Goto21",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,827,"Power (3ph, Instantaneous)",Reference,out,2,772,"Gain2",Gain,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,773,"Gain3",Gain,out,1,787,"Goto16",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,728,"Demux3",Demux,out,1,844,"THD",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,777,"Gain7",Gain,out,1,811,"Mux5",Mux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,2,832,"Scope2",Scope,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,2,1086,"Goto2",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,2,800,"Ilabc",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,760,"From31",From,out,1,813,"Mux7",Mux,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,759,"From30",From,out,1,813,"Mux7",Mux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,812,"Mux6",Mux,out,1,822,"PV ( V, I, P )3",Scope,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,768,"From8",From,out,1,810,"Mux4",Mux,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,757,"From29",From,out,1,821,"PV ( V, I, P )2",Scope,in,3,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,736,"From1",From,out,1,827,"Power (3ph, Instantaneous)",Reference,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,810,"Mux4",Mux,out,1,819,"PV ( V, I, P )",Scope,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,813,"Mux7",Mux,out,1,822,"PV ( V, I, P )3",Scope,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,751,"From23",From,out,1,809,"Mux3",Mux,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,752,"From24",From,out,1,770,"Gain",Gain,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,886,"Three-Phase Parallel RLC Load",Reference,lconn,1,882,"Three-Phase Breaker",Reference,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,886,"Three-Phase Parallel RLC Load",Reference,lconn,2,882,"Three-Phase Breaker",Reference,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,886,"Three-Phase Parallel RLC Load",Reference,lconn,3,882,"Three-Phase Breaker",Reference,rconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,189,"load2",Reference,lconn,2,30,"Bus_5 230 KV",Reference,rconn,2,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,895,"Vabc5_From",From,out,1,896,"Vabc5_log",ToWorkspace,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,846,"Three-Phase Series RLC Branch2",Reference,rconn,1,1088,"PCC_VI_Meas",Reference,lconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,1088,"PCC_VI_Meas",Reference,rconn,1,803,"Inverter Side V-I Measurement2",Reference,lconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,846,"Three-Phase Series RLC Branch2",Reference,rconn,2,1088,"PCC_VI_Meas",Reference,lconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,1088,"PCC_VI_Meas",Reference,rconn,2,803,"Inverter Side V-I Measurement2",Reference,lconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,846,"Three-Phase Series RLC Branch2",Reference,rconn,3,1088,"PCC_VI_Meas",Reference,lconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,1088,"PCC_VI_Meas",Reference,rconn,3,803,"Inverter Side V-I Measurement2",Reference,lconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,1088,"PCC_VI_Meas",Reference,out,1,1089,"Vpcc_ToWS",ToWorkspace,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1088,"PCC_VI_Meas",Reference,out,2,1090,"Ipcc_ToWS",ToWorkspace,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1122,"From16",From,out,1,1158,"Voltage and current double closed loop",SubSystem,in,7,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1150,"Sum1",Sum,out,1,1152,"Sum3",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1119,"From9",From,out,1,1158,"Voltage and current double closed loop",SubSystem,in,4,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1110,"From13",From,out,1,1158,"Voltage and current double closed loop",SubSystem,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1145,"Product5",Product,out,1,1150,"Sum1",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1192,"abc to dq",Reference,out,1,1102,"Demux",Demux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1147,"Product7",Product,out,1,1150,"Sum1",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1114,"From19",From,out,1,1144,"Product4",Product,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1114,"From19",From,out,1,1147,"Product7",Product,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1121,"From11",From,out,1,1158,"Voltage and current double closed loop",SubSystem,in,6,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1102,"Demux",Demux,out,1,1151,"Sum2",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1126,"Gain4",Gain,out,1,1144,"Product4",Product,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1126,"Gain4",Gain,out,1,1145,"Product5",Product,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1144,"Product4",Product,out,1,1149,"Sum",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1102,"Demux",Demux,out,2,1152,"Sum3",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1106,"Expand to three-phase 1",Constant,out,1,1153,"Sum6",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1091,"",SubSystem,out,1,1129,"Goto4",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1120,"From10",From,out,1,1158,"Voltage and current double closed loop",SubSystem,in,5,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1109,"From12",From,out,1,1158,"Voltage and current double closed loop",SubSystem,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1149,"Sum",Sum,out,1,1151,"Sum2",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1146,"Product6",Product,out,1,1149,"Sum",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1118,"From7",From,out,1,1158,"Voltage and current double closed loop",SubSystem,in,3,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1125,"From36",From,out,1,1192,"abc to dq",Reference,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1123,"From17",From,out,1,1158,"Voltage and current double closed loop",SubSystem,in,8,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1100,"Constant1",Constant,out,1,1091,"",SubSystem,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1158,"Voltage and current double closed loop",SubSystem,out,1,1137,"Goto9",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1112,"From15",From,out,1,1126,"Gain4",Gain,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1099,"Constant",Constant,out,1,1146,"Product6",Product,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1099,"Constant",Constant,out,1,1147,"Product7",Product,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1107,"From",From,out,1,1143,"Product3",Product,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1124,"From35",From,out,1,1091,"",SubSystem,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1108,"From2",From,out,1,1153,"Sum6",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1153,"Sum6",Sum,out,1,1197,"sin1",Trigonometry,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1197,"sin1",Trigonometry,out,1,1143,"Product3",Product,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1151,"Sum2",Sum,out,1,1132,"Goto12",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1101,"Constant2",Constant,out,1,1091,"",SubSystem,in,3,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1152,"Sum3",Sum,out,1,1133,"Goto13",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1102,"Demux",Demux,out,3,1154,"Terminator",Terminator,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1111,"From14",From,out,1,1192,"abc to dq",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1143,"Product3",Product,out,1,1128,"Goto3",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1113,"From18",From,out,1,1145,"Product5",Product,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1113,"From18",From,out,1,1146,"Product6",Product,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1297,"abc to dq2",Reference,out,1,1265,"Demux2",Demux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1266,"Demux1",Demux,out,1,1280,"Goto8",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1266,"Demux1",Demux,out,2,1281,"Goto17",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1267,"Demux4",Demux,out,2,1277,"Goto11",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1298,"abc to dq3",Reference,out,1,1267,"Demux4",Demux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1265,"Demux2",Demux,out,3,1293,"Terminator1",Terminator,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1271,"From39",From,out,1,1290,"Sum4",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1273,"Gain8",Gain,out,1,1291,"Sum5",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1292,"Sum7",Sum,out,1,1284,"Integrator1",Integrator,in,1,w,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1292,"Sum7",Sum,out,1,1274,"Gain9",Gain,in,1,w,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1266,"Demux1",Demux,out,3,1295,"Terminator4",Terminator,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1274,"Gain9",Gain,out,1,1288,"Scope3",Scope,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1274,"Gain9",Gain,out,1,1278,"Goto6",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1274,"Gain9",Gain,out,1,1314,"f_vsg_ToWS",ToWorkspace,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1284,"Integrator1",Integrator,out,1,1286,"Mod",Math,in,1,wt,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1270,"From6",From,out,1,1297,"abc to dq2",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1291,"Sum5",Sum,out,1,1272,"Gain5",Gain,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1299,"f_ref1",Constant,out,1,1286,"Mod",Math,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1285,"Integrator4",Integrator,out,1,1289,"Scope4",Scope,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1285,"Integrator4",Integrator,out,1,1292,"Sum7",Sum,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1285,"Integrator4",Integrator,out,1,1273,"Gain8",Gain,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1296,"abc to dq1",Reference,out,1,1266,"Demux1",Demux,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1267,"Demux4",Demux,out,3,1294,"Terminator2",Terminator,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1287,"Pref",Constant,out,1,1290,"Sum4",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1286,"Mod",Math,out,1,1279,"Goto7",Goto,in,1,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1286,"Mod",Math,out,1,1298,"abc to dq3",Reference,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1286,"Mod",Math,out,1,1297,"abc to dq2",Reference,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1286,"Mod",Math,out,1,1296,"abc to dq1",Reference,in,2,,Branch,NO
+finalmodel2,simulink/systems/system_root.xml,1265,"Demux2",Demux,out,1,1282,"Goto18",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1300,"f_ref5",Constant,out,1,1292,"Sum7",Sum,in,2,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1275,"Gain10",Gain,out,1,1291,"Sum5",Sum,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1268,"From4",From,out,1,1296,"abc to dq1",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1267,"Demux4",Demux,out,1,1276,"Goto10",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1269,"From5",From,out,1,1298,"abc to dq3",Reference,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1272,"Gain5",Gain,out,1,1285,"Integrator4",Integrator,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1265,"Demux2",Demux,out,2,1283,"Goto19",Goto,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1290,"Sum4",Sum,out,1,1275,"Gain10",Gain,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1304,"Ground3",Reference,lconn,1,1307,"Vdclink/2",Reference,lconn,1,,Branch,YES
+finalmodel2,simulink/systems/system_root.xml,1308,"Vdclink/2.",Reference,lconn,1,1306,"Universal Bridge",Reference,rconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,lconn,3,1306,"Universal Bridge",Reference,lconn,3,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,lconn,2,1306,"Universal Bridge",Reference,lconn,2,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,lconn,1,1306,"Universal Bridge",Reference,lconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,1306,"Universal Bridge",Reference,rconn,1,1307,"Vdclink/2",Reference,rconn,1,,Line,YES
+finalmodel2,simulink/systems/system_root.xml,1303,"From37",From,out,1,1305,"Normalizer",Gain,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1305,"Normalizer",Gain,out,1,1313,"LoopBreaker_Delay",UnitDelay,in,1,,Line,NO
+finalmodel2,simulink/systems/system_root.xml,1313,"LoopBreaker_Delay",UnitDelay,out,1,1306,"Universal Bridge",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_17.xml,16,"Three-Phase V-I Measurement3",Reference,rconn,2,22,"Conn5",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_17.xml,16,"Three-Phase V-I Measurement3",Reference,rconn,1,21,"Conn4",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_17.xml,8,"Three-Phase V-I Measurement1",Reference,rconn,2,19,"Conn2",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_17.xml,8,"Three-Phase V-I Measurement1",Reference,rconn,1,18,"Conn1",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_17.xml,8,"Three-Phase V-I Measurement1",Reference,rconn,3,20,"Conn3",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_17.xml,16,"Three-Phase V-I Measurement3",Reference,rconn,3,23,"Conn6",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_17.xml,24,"Conn7",PMIOPort,rconn,1,8,"Three-Phase V-I Measurement1",Reference,lconn,1,,Branch,YES
+finalmodel3,simulink/systems/system_17.xml,25,"Conn8",PMIOPort,rconn,1,8,"Three-Phase V-I Measurement1",Reference,lconn,2,,Branch,YES
+finalmodel3,simulink/systems/system_17.xml,26,"Conn9",PMIOPort,rconn,1,8,"Three-Phase V-I Measurement1",Reference,lconn,3,,Branch,YES
+finalmodel3,simulink/systems/system_34.xml,48,"Conn12",PMIOPort,rconn,1,35,"Three-Phase V-I Measurement1",Reference,lconn,3,,Branch,YES
+finalmodel3,simulink/systems/system_34.xml,47,"Conn11",PMIOPort,rconn,1,35,"Three-Phase V-I Measurement1",Reference,lconn,2,,Branch,YES
+finalmodel3,simulink/systems/system_34.xml,46,"Conn10",PMIOPort,rconn,1,35,"Three-Phase V-I Measurement1",Reference,lconn,1,,Branch,YES
+finalmodel3,simulink/systems/system_34.xml,36,"Three-Phase V-I Measurement3",Reference,rconn,3,45,"Conn6",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_34.xml,35,"Three-Phase V-I Measurement1",Reference,rconn,3,42,"Conn3",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_34.xml,35,"Three-Phase V-I Measurement1",Reference,rconn,1,40,"Conn1",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_34.xml,35,"Three-Phase V-I Measurement1",Reference,rconn,2,41,"Conn2",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_34.xml,36,"Three-Phase V-I Measurement3",Reference,rconn,1,43,"Conn4",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_34.xml,36,"Three-Phase V-I Measurement3",Reference,rconn,2,44,"Conn5",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_343.xml,383,"Mux8",Mux,out,1,607,"s",Scope,in,1,w,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,383,"Mux8",Mux,out,1,612,"W9",ToWorkspace,in,1,w,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,383,"Mux8",Mux,out,1,399,"w",Outport,in,1,w,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,348,"From",From,out,1,383,"Mux8",Mux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,349,"From1",From,out,1,383,"Mux8",Mux,in,2,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,360,"From2",From,out,1,383,"Mux8",Mux,in,3,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,436,"Mux1",Mux,out,1,455,"d_theta",Outport,in,1,d_theta_vs_M3,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,436,"Mux1",Mux,out,1,407,"Abs",Abs,in,1,d_theta_vs_M3,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,436,"Mux1",Mux,out,1,450,"W3",ToWorkspace,in,1,d_theta_vs_M3,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,407,"Abs",Abs,out,1,435,"MinMax",MinMax,in,1,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,442,"Pref2",Constant,out,1,443,"Relational Operator",RelationalOperator,in,2,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,435,"MinMax",MinMax,out,1,443,"Relational Operator",RelationalOperator,in,1,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,428,"From3",From,out,1,437,"Mux2",Mux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,439,"Mux4",Mux,out,1,444,"Stability Signals  Yellow=G1 mag=G2 cyan=G3  red=G4",Scope,in,1,pss,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,439,"Mux4",Mux,out,1,452,"W5",ToWorkspace,in,1,pss,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,411,"From10",From,out,1,439,"Mux4",Mux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,412,"From11",From,out,1,439,"Mux4",Mux,in,2,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,413,"From12",From,out,1,439,"Mux4",Mux,in,3,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,420,"From20",From,out,1,441,"Mux6",Mux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,421,"From21",From,out,1,441,"Mux6",Mux,in,2,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,422,"From22",From,out,1,441,"Mux6",Mux,in,3,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,441,"Mux6",Mux,out,1,410,"Field Voltage  Yellow=G1 mag=G2 cyan=G3  red=G4 green=CS1",Scope,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,441,"Mux6",Mux,out,1,453,"W6",ToWorkspace,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,443,"Relational Operator",RelationalOperator,out,1,458,"Stop",Outport,in,1,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,437,"Mux2",Mux,out,1,456,"Pa",Outport,in,1,Pa,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,437,"Mux2",Mux,out,1,448,"W1",ToWorkspace,in,1,Pa,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,430,"From5",From,out,1,445,"Sum1",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,445,"Sum1",Sum,out,1,436,"Mux1",Mux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,431,"From6",From,out,1,446,"Sum2",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,419,"From19",From,out,1,445,"Sum1",Sum,in,2,,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,419,"From19",From,out,1,446,"Sum2",Sum,in,2,,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,446,"Sum2",Sum,out,1,436,"Mux1",Mux,in,2,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,429,"From4",From,out,1,437,"Mux2",Mux,in,2,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,433,"From8",From,out,1,437,"Mux2",Mux,in,3,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,424,"From24",From,out,1,438,"Mux3",Mux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,425,"From25",From,out,1,438,"Mux3",Mux,in,2,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,426,"From26",From,out,1,438,"Mux3",Mux,in,3,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,438,"Mux3",Mux,out,1,457,"Vt",Outport,in,1,Vt,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,438,"Mux3",Mux,out,1,451,"W4",ToWorkspace,in,1,Vt,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,415,"From14",From,out,1,440,"Mux5",Mux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,416,"From15",From,out,1,440,"Mux5",Mux,in,2,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,417,"From16",From,out,1,440,"Mux5",Mux,in,3,,Line,NO
+finalmodel3,simulink/systems/system_343.xml,440,"Mux5",Mux,out,1,409,"Electrical Power  Yellow=M1 mag=M2 cyan=M3  red=M4",Scope,in,1,Pe,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,440,"Mux5",Mux,out,1,449,"W2",ToWorkspace,in,1,Pe,Branch,NO
+finalmodel3,simulink/systems/system_343.xml,408,"Clock",Clock,out,1,454,"W7",ToWorkspace,in,1,,Line,NO
+finalmodel3,simulink/systems/system_468.xml,509,"A",PMIOPort,rconn,1,470,"G1",Reference,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_468.xml,510,"B",PMIOPort,rconn,1,470,"G1",Reference,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_468.xml,511,"C",PMIOPort,rconn,1,470,"G1",Reference,rconn,3,,Line,YES
+finalmodel3,simulink/systems/system_468.xml,507,"Pref1",Constant,out,1,471,"M1: Turbine & Regulators",SubSystem,in,2,,Line,NO
+finalmodel3,simulink/systems/system_468.xml,469,"From1",From,out,1,471,"M1: Turbine & Regulators",SubSystem,in,4,,Line,NO
+finalmodel3,simulink/systems/system_468.xml,471,"M1: Turbine & Regulators",SubSystem,out,1,470,"G1",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_468.xml,471,"M1: Turbine & Regulators",SubSystem,out,2,470,"G1",Reference,in,2,,Line,NO
+finalmodel3,simulink/systems/system_468.xml,470,"G1",Reference,out,1,471,"M1: Turbine & Regulators",SubSystem,in,1,,Line,NO
+finalmodel3,simulink/systems/system_468.xml,508,"Vref1",Constant,out,1,471,"M1: Turbine & Regulators",SubSystem,in,3,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,7,479,"EXCITATION1",Reference,in,3,<Stator voltage  vq (pu)>,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,7,493,"Real-Imag to Complex",RealImagToComplex,in,2,<Stator voltage  vq (pu)>,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,502,"wref",Constant,out,1,494,"STG1",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,473,"Pref1",Inport,out,1,494,"STG1",Reference,in,2,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,472,"m",Inport,out,1,476,"Bus Selector",BusSelector,in,1,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,474,"Vref1",Inport,out,1,479,"EXCITATION1",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,479,"EXCITATION1",Reference,out,1,504,"Vf1",Outport,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,479,"EXCITATION1",Reference,out,1,485,"Goto5",Goto,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,493,"Real-Imag to Complex",RealImagToComplex,out,1,481,"Goto1",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,5,480,"Goto",Goto,in,1,<Rotor mechanical angle  theta (deg)>,Line,NO
+finalmodel3,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,6,493,"Real-Imag to Complex",RealImagToComplex,in,1,<Stator voltage  vd (pu)>,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,6,479,"EXCITATION1",Reference,in,2,<Stator voltage  vd (pu)>,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,494,"STG1",Reference,out,3,499,"Terminator",Terminator,in,1,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,494,"STG1",Reference,out,4,503,"Pm1",Outport,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,494,"STG1",Reference,out,4,894,"Pm1_G1_log",ToWorkspace,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,494,"STG1",Reference,out,2,500,"Terminator1",Terminator,in,1,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,494,"STG1",Reference,out,1,501,"Terminator2",Terminator,in,1,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,1,482,"Goto2",Goto,in,1,<Rotor speed  wm  (pu)>,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,1,494,"STG1",Reference,in,3,<Rotor speed  wm  (pu)>,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,2,487,"Goto7",Goto,in,1,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,2,494,"STG1",Reference,in,4,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,3,486,"Goto6",Goto,in,1,<Electrical power  Pe (pu)>,Line,NO
+finalmodel3,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,8,483,"Goto3",Goto,in,1,<Output reactive power  Qeo (pu)>,Line,NO
+finalmodel3,simulink/systems/system_471.xml,475,"PSS1",Inport,out,1,497,"Sum2",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,497,"Sum2",Sum,out,1,490,"Multiport Switch1",MultiPortSwitch,in,1,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,492,"PSS model4",Constant,out,1,497,"Sum2",Sum,in,2,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,697,"Multi-Band Power System Stabilizer",Reference,out,1,490,"Multiport Switch1",MultiPortSwitch,in,3,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,491,"PSS model3",Constant,out,1,490,"Multiport Switch1",MultiPortSwitch,in,2,,Line,NO
+finalmodel3,simulink/systems/system_471.xml,490,"Multiport Switch1",MultiPortSwitch,out,1,484,"Goto4",Goto,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,490,"Multiport Switch1",MultiPortSwitch,out,1,479,"EXCITATION1",Reference,in,4,,Branch,NO
+finalmodel3,simulink/systems/system_471.xml,476,"Bus Selector",BusSelector,out,4,697,"Multi-Band Power System Stabilizer",Reference,in,1,<Rotor speed deviation  dw (pu)>,Line,NO
+finalmodel3,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,lconn,3,52,"Three-Phase V-I Measurement1",Reference,lconn,3,,Branch,YES
+finalmodel3,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,lconn,2,52,"Three-Phase V-I Measurement1",Reference,lconn,2,,Branch,YES
+finalmodel3,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,lconn,1,52,"Three-Phase V-I Measurement1",Reference,lconn,1,,Branch,YES
+finalmodel3,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,rconn,3,62,"Conn6",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_51.xml,52,"Three-Phase V-I Measurement1",Reference,rconn,3,59,"Conn3",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_51.xml,52,"Three-Phase V-I Measurement1",Reference,rconn,1,57,"Conn1",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_51.xml,52,"Three-Phase V-I Measurement1",Reference,rconn,2,58,"Conn2",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,rconn,1,60,"Conn4",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_51.xml,53,"Three-Phase V-I Measurement3",Reference,rconn,2,61,"Conn5",PMIOPort,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_555.xml,593,"Vref3",Constant,out,1,558,"M1: Turbine & Regulators",SubSystem,in,3,,Line,NO
+finalmodel3,simulink/systems/system_555.xml,557,"G3",Reference,out,1,713,"Bus Selector",BusSelector,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_555.xml,557,"G3",Reference,out,1,558,"M1: Turbine & Regulators",SubSystem,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_555.xml,558,"M1: Turbine & Regulators",SubSystem,out,2,557,"G3",Reference,in,2,,Line,NO
+finalmodel3,simulink/systems/system_555.xml,558,"M1: Turbine & Regulators",SubSystem,out,1,557,"G3",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_555.xml,556,"From1",From,out,1,558,"M1: Turbine & Regulators",SubSystem,in,4,,Line,NO
+finalmodel3,simulink/systems/system_555.xml,592,"Pref3",Constant,out,1,558,"M1: Turbine & Regulators",SubSystem,in,2,,Line,NO
+finalmodel3,simulink/systems/system_555.xml,596,"C",PMIOPort,rconn,1,557,"G3",Reference,rconn,3,,Line,YES
+finalmodel3,simulink/systems/system_555.xml,595,"B",PMIOPort,rconn,1,557,"G3",Reference,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_555.xml,594,"A",PMIOPort,rconn,1,557,"G3",Reference,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_555.xml,884,"Gain",Gain,out,1,885,"To Workspace1",ToWorkspace,in,1,,Line,NO
+finalmodel3,simulink/systems/system_555.xml,713,"Bus Selector",BusSelector,out,1,708,"To Workspace",ToWorkspace,in,1,<Electrical power  Pe (pu)>,Line,NO
+finalmodel3,simulink/systems/system_555.xml,713,"Bus Selector",BusSelector,out,2,884,"Gain",Gain,in,1,<Rotor speed  wm  (pu)>,Line,NO
+finalmodel3,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,4,698,"Multi-Band Power System Stabilizer",Reference,in,1,<Rotor speed deviation  dw (pu)>,Line,NO
+finalmodel3,simulink/systems/system_558.xml,577,"Multiport Switch1",MultiPortSwitch,out,1,566,"EXCITATION1",Reference,in,4,,Branch,NO
+finalmodel3,simulink/systems/system_558.xml,577,"Multiport Switch1",MultiPortSwitch,out,1,571,"Goto4",Goto,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_558.xml,578,"PSS model3",Constant,out,1,577,"Multiport Switch1",MultiPortSwitch,in,2,,Line,NO
+finalmodel3,simulink/systems/system_558.xml,698,"Multi-Band Power System Stabilizer",Reference,out,1,577,"Multiport Switch1",MultiPortSwitch,in,3,,Line,NO
+finalmodel3,simulink/systems/system_558.xml,579,"PSS model4",Constant,out,1,582,"Sum2",Sum,in,2,,Line,NO
+finalmodel3,simulink/systems/system_558.xml,582,"Sum2",Sum,out,1,577,"Multiport Switch1",MultiPortSwitch,in,1,,Line,NO
+finalmodel3,simulink/systems/system_558.xml,562,"PSS1",Inport,out,1,582,"Sum2",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,8,570,"Goto3",Goto,in,1,<Output reactive power  Qeo (pu)>,Line,NO
+finalmodel3,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,3,573,"Goto6",Goto,in,1,<Electrical power  Pe (pu)>,Line,NO
+finalmodel3,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,2,581,"STG1",Reference,in,4,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+finalmodel3,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,2,574,"Goto7",Goto,in,1,<Rotor angle deviation  d_theta (rad)>,Branch,NO
+finalmodel3,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,1,581,"STG1",Reference,in,3,<Rotor speed  wm  (pu)>,Branch,NO
+finalmodel3,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,1,569,"Goto2",Goto,in,1,<Rotor speed  wm  (pu)>,Branch,NO
+finalmodel3,simulink/systems/system_558.xml,581,"STG1",Reference,out,1,586,"Terminator2",Terminator,in,1,,Line,NO
+finalmodel3,simulink/systems/system_558.xml,581,"STG1",Reference,out,2,585,"Terminator1",Terminator,in,1,,Line,NO
+finalmodel3,simulink/systems/system_558.xml,581,"STG1",Reference,out,3,584,"Terminator",Terminator,in,1,,Line,NO
+finalmodel3,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,6,566,"EXCITATION1",Reference,in,2,<Stator voltage  vd (pu)>,Branch,NO
+finalmodel3,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,6,580,"Real-Imag to Complex",RealImagToComplex,in,1,<Stator voltage  vd (pu)>,Branch,NO
+finalmodel3,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,5,567,"Goto",Goto,in,1,<Rotor mechanical angle  theta (deg)>,Line,NO
+finalmodel3,simulink/systems/system_558.xml,580,"Real-Imag to Complex",RealImagToComplex,out,1,568,"Goto1",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_558.xml,566,"EXCITATION1",Reference,out,1,572,"Goto5",Goto,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_558.xml,566,"EXCITATION1",Reference,out,1,589,"Vf1",Outport,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_558.xml,561,"Vref1",Inport,out,1,566,"EXCITATION1",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_558.xml,559,"m",Inport,out,1,563,"Bus Selector",BusSelector,in,1,,Line,NO
+finalmodel3,simulink/systems/system_558.xml,560,"Pref1",Inport,out,1,581,"STG1",Reference,in,2,,Line,NO
+finalmodel3,simulink/systems/system_558.xml,587,"wref",Constant,out,1,581,"STG1",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,7,580,"Real-Imag to Complex",RealImagToComplex,in,2,<Stator voltage  vq (pu)>,Branch,NO
+finalmodel3,simulink/systems/system_558.xml,563,"Bus Selector",BusSelector,out,7,566,"EXCITATION1",Reference,in,3,<Stator voltage  vq (pu)>,Branch,NO
+finalmodel3,simulink/systems/system_558.xml,581,"STG1",Reference,out,4,588,"Pm1",Outport,in,1,Pm_G3_mechanical,Branch,NO
+finalmodel3,simulink/systems/system_558.xml,581,"STG1",Reference,out,4,892,"Pm3_log",ToWorkspace,in,1,Pm_G3_mechanical,Branch,NO
+finalmodel3,simulink/systems/system_835.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel3,simulink/systems/system_835.xml,,"UNPARSED_ENDPOINT",,,,,"UNPARSED_ENDPOINT",,,,,Line,NO
+finalmodel3,simulink/systems/system_897.xml,902,"Demux",Demux,out,2,904,"Multiply2",Product,in,2,,Branch,NO
+finalmodel3,simulink/systems/system_897.xml,902,"Demux",Demux,out,2,905,"Multiply3",Product,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_897.xml,899,"Add2",Sum,out,1,903,"Divide1",Product,in,1,,Line,NO
+finalmodel3,simulink/systems/system_897.xml,907,"Sqrt",Sqrt,out,1,908,"Varying Lowpass Filter",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_897.xml,900,"Constant8",Constant,out,1,903,"Divide1",Product,in,2,,Line,NO
+finalmodel3,simulink/systems/system_897.xml,902,"Demux",Demux,out,1,906,"Multiply4",Product,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_897.xml,902,"Demux",Demux,out,1,904,"Multiply2",Product,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_897.xml,901,"Constant9",Constant,out,1,908,"Varying Lowpass Filter",Reference,in,2,,Line,NO
+finalmodel3,simulink/systems/system_897.xml,908,"Varying Lowpass Filter",Reference,out,1,909,"Out1",Outport,in,1,,Line,NO
+finalmodel3,simulink/systems/system_897.xml,898,"In1",Inport,out,1,902,"Demux",Demux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_897.xml,902,"Demux",Demux,out,3,906,"Multiply4",Product,in,2,,Branch,NO
+finalmodel3,simulink/systems/system_897.xml,902,"Demux",Demux,out,3,905,"Multiply3",Product,in,2,,Branch,NO
+finalmodel3,simulink/systems/system_897.xml,904,"Multiply2",Product,out,1,899,"Add2",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_897.xml,905,"Multiply3",Product,out,1,899,"Add2",Sum,in,2,,Line,NO
+finalmodel3,simulink/systems/system_897.xml,903,"Divide1",Product,out,1,907,"Sqrt",Sqrt,in,1,,Line,NO
+finalmodel3,simulink/systems/system_897.xml,906,"Multiply4",Product,out,1,899,"Add2",Sum,in,3,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,939,"Pset(W)",Inport,out,1,1011,"Gain2",Gain,in,1,Pset(W),Line,NO
+finalmodel3,simulink/systems/system_937.xml,1011,"Gain2",Gain,out,1,1022,"Sum",Sum,in,2,Tm(Nm),Line,NO
+finalmodel3,simulink/systems/system_937.xml,1009,"Gain",Gain,out,1,1017,"PI Controller",Reference,in,1,DT,Branch,NO
+finalmodel3,simulink/systems/system_937.xml,1009,"Gain",Gain,out,1,1022,"Sum",Sum,in,1,DT,Branch,NO
+finalmodel3,simulink/systems/system_937.xml,1023,"Sum1",Sum,out,1,1009,"Gain",Gain,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1017,"PI Controller",Reference,out,1,1028,"Switch",Switch,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,943,"Sp",Inport,out,1,1028,"Switch",Switch,in,2,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,949,"Constant",Constant,out,1,1028,"Switch",Switch,in,3,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1024,"Sum2",Sum,out,1,1023,"Sum1",Sum,in,1,Wr,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1022,"Sum",Sum,out,1,1033,"Transfer Fcn (with initial states)",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1033,"Transfer Fcn (with initial states)",Reference,out,1,1015,"Integrator",Integrator,in,1,W(rad/s),Branch,NO
+finalmodel3,simulink/systems/system_937.xml,1033,"Transfer Fcn (with initial states)",Reference,out,1,1012,"Gain3",Gain,in,1,W(rad/s),Branch,NO
+finalmodel3,simulink/systems/system_937.xml,1033,"Transfer Fcn (with initial states)",Reference,out,1,1023,"Sum1",Sum,in,2,W(rad/s),Branch,NO
+finalmodel3,simulink/systems/system_937.xml,1033,"Transfer Fcn (with initial states)",Reference,out,1,957,"Formulas",SubSystem,in,1,W(rad/s),Branch,NO
+finalmodel3,simulink/systems/system_937.xml,940,"Qset(VAr)",Inport,out,1,1025,"Sum3",Sum,in,2,Qset(VAr),Line,NO
+finalmodel3,simulink/systems/system_937.xml,957,"Formulas",SubSystem,out,2,955,"Discrete Filter",DiscreteFilter,in,1,Q(Var),Branch,NO
+finalmodel3,simulink/systems/system_937.xml,957,"Formulas",SubSystem,out,2,1019,"Scope1",Scope,in,1,Q(Var),Branch,NO
+finalmodel3,simulink/systems/system_937.xml,1025,"Sum3",Sum,out,1,1034,"Transfer Fcn (with initial states)1",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1034,"Transfer Fcn (with initial states)1",Reference,out,1,947,"Add",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,944,"Sq",Inport,out,1,1029,"Switch1",Switch,in,2,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,950,"Constant1",Constant,out,1,1029,"Switch1",Switch,in,3,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1029,"Switch1",Switch,out,1,1025,"Sum3",Sum,in,3,Dq*Ev,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1010,"Gain1",Gain,out,1,1021,"Scope3",Scope,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_937.xml,1010,"Gain1",Gain,out,1,1029,"Switch1",Switch,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_937.xml,1026,"Sum4",Sum,out,1,1010,"Gain1",Gain,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,941,"ampVg(V)",Inport,out,1,1026,"Sum4",Sum,in,2,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,938,"Vnpeak(V)",Inport,out,1,1026,"Sum4",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,945,"Sc",Inport,out,1,1030,"Switch2",Switch,in,2,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,942,"i{g}(A)",Inport,out,1,1030,"Switch2",Switch,in,3,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1030,"Switch2",Switch,out,1,957,"Formulas",SubSystem,in,3,i(A),Line,NO
+finalmodel3,simulink/systems/system_937.xml,1015,"Integrator",Integrator,out,1,957,"Formulas",SubSystem,in,2,theta(rad),Line,NO
+finalmodel3,simulink/systems/system_937.xml,952,"Constant3",Constant,out,1,1024,"Sum2",Sum,in,2,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,946,"Vg(V)",Inport,out,1,1027,"Sum5",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,957,"Formulas",SubSystem,out,3,1027,"Sum5",Sum,in,2,e(V),Branch,NO
+finalmodel3,simulink/systems/system_937.xml,957,"Formulas",SubSystem,out,3,1038,"e(V)",Outport,in,1,e(V),Branch,NO
+finalmodel3,simulink/systems/system_937.xml,1012,"Gain3",Gain,out,1,948,"Add1",Sum,in,2,VSMfreq,Branch,NO
+finalmodel3,simulink/systems/system_937.xml,1012,"Gain3",Gain,out,1,1020,"Scope2",Scope,in,1,VSMfreq,Branch,NO
+finalmodel3,simulink/systems/system_937.xml,1012,"Gain3",Gain,out,1,1031,"Terminator",Terminator,in,1,VSMfreq,Branch,NO
+finalmodel3,simulink/systems/system_937.xml,947,"Add",Sum,out,1,957,"Formulas",SubSystem,in,4,MfIf(V*s/rad),Line,NO
+finalmodel3,simulink/systems/system_937.xml,1027,"Sum5",Sum,out,1,954,"Demux",Demux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,954,"Demux",Demux,out,1,1016,"L , R",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,954,"Demux",Demux,out,2,1035,"Transfer Fcn (with initial states)3",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,954,"Demux",Demux,out,3,1036,"Transfer Fcn (with initial states)4",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1035,"Transfer Fcn (with initial states)3",Reference,out,1,1037,"Vector Concatenate",Concatenate,in,2,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1037,"Vector Concatenate",Concatenate,out,1,1030,"Switch2",Switch,in,1,i{s},Line,NO
+finalmodel3,simulink/systems/system_937.xml,1016,"L , R",Reference,out,1,1037,"Vector Concatenate",Concatenate,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1036,"Transfer Fcn (with initial states)4",Reference,out,1,1037,"Vector Concatenate",Concatenate,in,3,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1013,"Gain4",Gain,out,1,1020,"Scope2",Scope,in,2,fEror%,Branch,NO
+finalmodel3,simulink/systems/system_937.xml,1013,"Gain4",Gain,out,1,1032,"Terminator1",Terminator,in,1,fEror%,Branch,NO
+finalmodel3,simulink/systems/system_937.xml,948,"Add1",Sum,out,1,1013,"Gain4",Gain,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,953,"Constant4",Constant,out,1,948,"Add1",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,951,"Constant2",Constant,out,1,947,"Add",Sum,in,2,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1014,"Gain5",Gain,out,1,1018,"Scope",Scope,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,955,"Discrete Filter",DiscreteFilter,out,1,1025,"Sum3",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,957,"Formulas",SubSystem,out,1,956,"Discrete Filter1",DiscreteFilter,in,1,Te(Nm),Line,NO
+finalmodel3,simulink/systems/system_937.xml,956,"Discrete Filter1",DiscreteFilter,out,1,1014,"Gain5",Gain,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_937.xml,956,"Discrete Filter1",DiscreteFilter,out,1,1022,"Sum",Sum,in,3,,Branch,NO
+finalmodel3,simulink/systems/system_937.xml,1028,"Switch",Switch,out,1,1087,"LoopBreaker_Delay",UnitDelay,in,1,,Line,NO
+finalmodel3,simulink/systems/system_937.xml,1087,"LoopBreaker_Delay",UnitDelay,out,1,1024,"Sum2",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,1000,"Multiply3",Product,out,1,991,"Gain1",Gain,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,998,"Multiply1",Product,out,1,1006,"Te(Nm)",Outport,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,967,"Constant2",Constant,out,1,962,"Add",Sum,in,2,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,968,"Constant3",Constant,out,1,963,"Add1",Sum,in,2,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,991,"Gain1",Gain,out,1,1007,"Q(Var)",Outport,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,960,"i(A)",Inport,out,1,992,"Goto",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,961,"MfIf",Inport,out,1,993,"Goto1",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,959,"theta(rad)",Inport,out,1,994,"Goto2",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,958,"W(rad/s)",Inport,out,1,995,"Goto3",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,983,"From2",From,out,1,1001,"Sin",Trigonometry,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,976,"From1",From,out,1,998,"Multiply1",Product,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,984,"From3",From,out,1,999,"Multiply2",Product,in,2,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,985,"From4",From,out,1,999,"Multiply2",Product,in,3,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,999,"Multiply2",Product,out,1,1008,"e(V)",Outport,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,986,"From5",From,out,1,962,"Add",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,987,"From6",From,out,1,963,"Add1",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,962,"Add",Sum,out,1,1002,"Sin1",Trigonometry,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,963,"Add1",Sum,out,1,1003,"Sin2",Trigonometry,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,978,"From13",From,out,1,1000,"Multiply3",Product,in,2,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,1003,"Sin2",Trigonometry,out,1,1004,"Vector Concatenate",Concatenate,in,2,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,1001,"Sin",Trigonometry,out,1,1004,"Vector Concatenate",Concatenate,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,1002,"Sin1",Trigonometry,out,1,1004,"Vector Concatenate",Concatenate,in,3,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,1004,"Vector Concatenate",Concatenate,out,1,996,"Goto4",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,980,"From15",From,out,1,999,"Multiply2",Product,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,975,"From",From,out,1,973,"Dot Product",DotProduct,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,988,"From7",From,out,1,973,"Dot Product",DotProduct,in,2,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,973,"Dot Product",DotProduct,out,1,998,"Multiply1",Product,in,2,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,972,"Cos5",Trigonometry,out,1,1005,"Vector Concatenate1",Concatenate,in,2,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,1005,"Vector Concatenate1",Concatenate,out,1,997,"Goto5",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,964,"Add2",Sum,out,1,971,"Cos4",Trigonometry,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,969,"Constant4",Constant,out,1,965,"Add3",Sum,in,2,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,971,"Cos4",Trigonometry,out,1,1005,"Vector Concatenate1",Concatenate,in,3,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,966,"Constant1",Constant,out,1,964,"Add2",Sum,in,2,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,990,"From9",From,out,1,964,"Add2",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,965,"Add3",Sum,out,1,972,"Cos5",Trigonometry,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,977,"From10",From,out,1,965,"Add3",Sum,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,970,"Cos3",Trigonometry,out,1,1005,"Vector Concatenate1",Concatenate,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,989,"From8",From,out,1,970,"Cos3",Trigonometry,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,981,"From16",From,out,1,974,"Dot Product1",DotProduct,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,982,"From17",From,out,1,974,"Dot Product1",DotProduct,in,2,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,979,"From14",From,out,1,1000,"Multiply3",Product,in,1,,Line,NO
+finalmodel3,simulink/systems/system_957.xml,974,"Dot Product1",DotProduct,out,1,1000,"Multiply3",Product,in,3,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,lconn,2,879,"Three-Phase Transformer (Two Windings)",Reference,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,13,"18KV/230KV 6.25 %Z",Reference,lconn,2,4,"Bus_2 18 KV",Reference,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,13,"18KV/230KV 6.25 %Z",Reference,rconn,2,17,"Bus_7 230 KV",SubSystem,lconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,rconn,1,13,"18KV/230KV 6.25 %Z",Reference,lconn,1,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,rconn,3,13,"18KV/230KV 6.25 %Z",Reference,lconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,17,"Bus_7 230 KV",SubSystem,lconn,1,13,"18KV/230KV 6.25 %Z",Reference,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,13,"18KV/230KV 6.25 %Z",Reference,rconn,3,17,"Bus_7 230 KV",SubSystem,lconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,101,"Load Flow Bus8",Reference,lconn,1,9,"Bus_3 13.8 KV",Reference,lconn,1,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,lconn,2,9,"Bus_3 13.8 KV",Reference,lconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,lconn,3,9,"Bus_3 13.8 KV",Reference,lconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,33,"Bus_1 16.5 KV",Reference,lconn,1,12,"16.5 KV/230 KV 5.76 %Z",Reference,lconn,1,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,33,"Bus_1 16.5 KV",Reference,lconn,3,12,"16.5 KV/230 KV 5.76 %Z",Reference,lconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,33,"Bus_1 16.5 KV",Reference,lconn,2,12,"16.5 KV/230 KV 5.76 %Z",Reference,lconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,rconn,1,34,"Bus_9 230 KV",SubSystem,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,rconn,2,34,"Bus_9 230 KV",SubSystem,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,11,"13.8 KV/230 KV 5.86 %Z",Reference,rconn,3,34,"Bus_9 230 KV",SubSystem,rconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,51,"Bus_4 230 KV",SubSystem,lconn,1,12,"16.5 KV/230 KV 5.76 %Z",Reference,rconn,1,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,51,"Bus_4 230 KV",SubSystem,lconn,2,12,"16.5 KV/230 KV 5.76 %Z",Reference,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,lconn,1,50,"Bus_8 230 KV",Reference,lconn,1,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,50,"Bus_8 230 KV",Reference,lconn,2,88,"Line 8 - 9",Reference,lconn,2,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,lconn,3,50,"Bus_8 230 KV",Reference,lconn,3,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,12,"16.5 KV/230 KV 5.76 %Z",Reference,rconn,3,51,"Bus_4 230 KV",SubSystem,lconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,lconn,3,882,"Three-Phase Breaker",Reference,lconn,3,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,lconn,3,189,"load2",Reference,lconn,3,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,1,701,"load4",Reference,lconn,1,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,1,31,"Bus_6 230 KV",Reference,rconn,1,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,2,31,"Bus_6 230 KV",Reference,rconn,2,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,3,701,"load4",Reference,lconn,3,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,lconn,3,31,"Bus_6 230 KV",Reference,rconn,3,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,lconn,1,17,"Bus_7 230 KV",SubSystem,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,lconn,2,17,"Bus_7 230 KV",SubSystem,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,17,"Bus_7 230 KV",SubSystem,rconn,3,87,"Line 7- 8",Reference,lconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,50,"Bus_8 230 KV",Reference,rconn,1,87,"Line 7- 8",Reference,rconn,1,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,rconn,2,50,"Bus_8 230 KV",Reference,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,87,"Line 7- 8",Reference,rconn,3,50,"Bus_8 230 KV",Reference,rconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,rconn,2,34,"Bus_9 230 KV",SubSystem,lconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,rconn,1,34,"Bus_9 230 KV",SubSystem,lconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,88,"Line 8 - 9",Reference,rconn,3,34,"Bus_9 230 KV",SubSystem,lconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,rconn,1,30,"Bus_5 230 KV",Reference,lconn,1,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,rconn,2,30,"Bus_5 230 KV",Reference,lconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,rconn,3,30,"Bus_5 230 KV",Reference,lconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,lconn,1,17,"Bus_7 230 KV",SubSystem,rconn,6,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,lconn,2,17,"Bus_7 230 KV",SubSystem,rconn,5,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,89,"Line 5 - 7",Reference,lconn,3,17,"Bus_7 230 KV",SubSystem,rconn,4,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,90,"Line 6 - 9",Reference,rconn,1,34,"Bus_9 230 KV",SubSystem,lconn,4,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,34,"Bus_9 230 KV",SubSystem,lconn,5,90,"Line 6 - 9",Reference,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,31,"Bus_6 230 KV",Reference,lconn,1,90,"Line 6 - 9",Reference,lconn,1,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,31,"Bus_6 230 KV",Reference,lconn,2,90,"Line 6 - 9",Reference,lconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,31,"Bus_6 230 KV",Reference,lconn,3,90,"Line 6 - 9",Reference,lconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,90,"Line 6 - 9",Reference,rconn,3,34,"Bus_9 230 KV",SubSystem,lconn,6,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,rconn,2,51,"Bus_4 230 KV",SubSystem,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,rconn,1,51,"Bus_4 230 KV",SubSystem,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,91,"Line 4 - 5",Reference,rconn,3,51,"Bus_4 230 KV",SubSystem,rconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,rconn,2,51,"Bus_4 230 KV",SubSystem,rconn,5,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,rconn,1,51,"Bus_4 230 KV",SubSystem,rconn,4,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,92,"Line 4 - 6",Reference,rconn,3,51,"Bus_4 230 KV",SubSystem,rconn,6,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,555,"G3",SubSystem,lconn,1,9,"Bus_3 13.8 KV",Reference,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,555,"G3",SubSystem,lconn,2,9,"Bus_3 13.8 KV",Reference,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,555,"G3",SubSystem,lconn,3,9,"Bus_3 13.8 KV",Reference,rconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,879,"Three-Phase Transformer (Two Windings)",Reference,rconn,3,4,"Bus_2 18 KV",Reference,lconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,4,"Bus_2 18 KV",Reference,lconn,1,879,"Three-Phase Transformer (Two Windings)",Reference,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,468,"G1",SubSystem,lconn,1,33,"Bus_1 16.5 KV",Reference,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,468,"G1",SubSystem,lconn,2,33,"Bus_1 16.5 KV",Reference,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,468,"G1",SubSystem,lconn,3,33,"Bus_1 16.5 KV",Reference,rconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,1,459,"Machines",Scope,in,1,w (pu),Line,NO
+finalmodel3,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,2,459,"Machines",Scope,in,2,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,3,459,"Machines",Scope,in,3,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,4,459,"Machines",Scope,in,4,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,599,"PSS model",Constant,out,1,598,"Goto",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,343,"Machine Signals",SubSystem,out,5,602,"Stop simulation  if loss of synchronism",Stop,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,847,"Three-Phase Series RLC Branch3",Reference,rconn,1,847,"Three-Phase Series RLC Branch3",Reference,rconn,3,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,1074,"Universal Bridge",Reference,lconn,1,802,"Inverter Side V-I Measurement1",Reference,lconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,879,"Three-Phase Transformer (Two Windings)",Reference,lconn,3,803,"Inverter Side V-I Measurement2",Reference,rconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,845,"Three-Phase Series RLC Branch1",Reference,lconn,3,802,"Inverter Side V-I Measurement1",Reference,rconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,845,"Three-Phase Series RLC Branch1",Reference,lconn,2,802,"Inverter Side V-I Measurement1",Reference,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,rconn,1,879,"Three-Phase Transformer (Two Windings)",Reference,lconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,rconn,2,879,"Three-Phase Transformer (Two Windings)",Reference,lconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,845,"Three-Phase Series RLC Branch1",Reference,lconn,1,802,"Inverter Side V-I Measurement1",Reference,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,1074,"Universal Bridge",Reference,lconn,3,802,"Inverter Side V-I Measurement1",Reference,lconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,827,"Power (3ph, Instantaneous)",Reference,out,1,771,"Gain1",Gain,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,772,"Gain2",Gain,out,1,786,"Goto15",Goto,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,772,"Gain2",Gain,out,1,731,"Display2",Display,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,754,"From26",From,out,1,777,"Gain7",Gain,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,758,"From3",From,out,1,827,"Power (3ph, Instantaneous)",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,1,832,"Scope2",Scope,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,1,853,"Vabc",Goto,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,1,1085,"Goto1",Goto,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,749,"From21",From,out,1,819,"PV ( V, I, P )",Scope,in,3,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,755,"From27",From,out,1,811,"Mux5",Mux,in,2,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,771,"Gain1",Gain,out,1,785,"Goto14",Goto,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,771,"Gain1",Gain,out,1,730,"Display1",Display,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,753,"From25",From,out,1,728,"Demux3",Demux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,763,"From34",From,out,1,823,"PV ( V, I, P )4",Scope,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,756,"From28",From,out,1,821,"PV ( V, I, P )2",Scope,in,2,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,809,"Mux3",Mux,out,1,820,"PV ( V, I, P )1",Scope,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,762,"From33",From,out,1,812,"Mux6",Mux,in,2,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,770,"Gain",Gain,out,1,810,"Mux4",Mux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,761,"From32",From,out,1,812,"Mux6",Mux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,out,2,792,"Goto5",Goto,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,out,2,831,"Scope1",Scope,in,2,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,811,"Mux5",Mux,out,1,821,"PV ( V, I, P )2",Scope,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,750,"From22",From,out,1,809,"Mux3",Mux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,748,"From20",From,out,1,819,"PV ( V, I, P )",Scope,in,2,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,out,1,831,"Scope1",Scope,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,844,"THD",Reference,out,1,773,"Gain3",Gain,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,827,"Power (3ph, Instantaneous)",Reference,out,2,772,"Gain2",Gain,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,773,"Gain3",Gain,out,1,787,"Goto16",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,728,"Demux3",Demux,out,1,844,"THD",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,777,"Gain7",Gain,out,1,811,"Mux5",Mux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,2,832,"Scope2",Scope,in,2,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,2,1086,"Goto2",Goto,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,803,"Inverter Side V-I Measurement2",Reference,out,2,800,"Ilabc",Goto,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,760,"From31",From,out,1,813,"Mux7",Mux,in,2,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,759,"From30",From,out,1,813,"Mux7",Mux,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,812,"Mux6",Mux,out,1,822,"PV ( V, I, P )3",Scope,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,768,"From8",From,out,1,810,"Mux4",Mux,in,2,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,757,"From29",From,out,1,821,"PV ( V, I, P )2",Scope,in,3,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,736,"From1",From,out,1,827,"Power (3ph, Instantaneous)",Reference,in,2,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,810,"Mux4",Mux,out,1,819,"PV ( V, I, P )",Scope,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,813,"Mux7",Mux,out,1,822,"PV ( V, I, P )3",Scope,in,2,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,751,"From23",From,out,1,809,"Mux3",Mux,in,2,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,752,"From24",From,out,1,770,"Gain",Gain,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,886,"Three-Phase Parallel RLC Load",Reference,lconn,1,882,"Three-Phase Breaker",Reference,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,886,"Three-Phase Parallel RLC Load",Reference,lconn,2,882,"Three-Phase Breaker",Reference,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,886,"Three-Phase Parallel RLC Load",Reference,lconn,3,882,"Three-Phase Breaker",Reference,rconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,189,"load2",Reference,lconn,2,30,"Bus_5 230 KV",Reference,rconn,2,,Branch,YES
+finalmodel3,simulink/systems/system_root.xml,895,"Vabc5_From",From,out,1,896,"Vabc5_log",ToWorkspace,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1074,"Universal Bridge",Reference,rconn,1,1075,"Vdclink/2",Reference,rconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,802,"Inverter Side V-I Measurement1",Reference,lconn,2,1074,"Universal Bridge",Reference,lconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,1076,"Vdclink/2.",Reference,lconn,1,1074,"Universal Bridge",Reference,rconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,1059,"Normalizer",Gain,out,1,1074,"Universal Bridge",Reference,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1040,"From7",From,out,1,937,"Controller",SubSystem,in,4,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1044,"From18",From,out,1,937,"Controller",SubSystem,in,5,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1041,"From12",From,out,1,1065,"Scope5",Scope,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,1041,"From12",From,out,1,897,"Amplitiude Detector",SubSystem,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,1079,"Constant2",Constant,out,1,1054,"Goto11",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1045,"From9",From,out,1,937,"Controller",SubSystem,in,6,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1043,"From17",From,out,1,937,"Controller",SubSystem,in,9,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1047,"From11",From,out,1,937,"Controller",SubSystem,in,8,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1049,"From14",From,out,1,937,"Controller",SubSystem,in,3,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1080,"Constant3",Constant,out,1,1055,"Goto12",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,936,"Constant",Constant,out,1,937,"Controller",SubSystem,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1082,"Constant5",Constant,out,1,1057,"Goto17",Goto,in,1,Qset (VAr),Line,NO
+finalmodel3,simulink/systems/system_root.xml,1081,"Constant4",Constant,out,1,1056,"Goto13",Goto,in,1,Pset (W),Line,NO
+finalmodel3,simulink/systems/system_root.xml,897,"Amplitiude Detector",SubSystem,out,1,1051,"Goto8",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1048,"From13",From,out,1,937,"Controller",SubSystem,in,2,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1046,"From10",From,out,1,937,"Controller",SubSystem,in,7,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1078,"Constant1",Constant,out,1,1053,"Goto9",Goto,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1050,"From15",From,out,1,1059,"Normalizer",Gain,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,937,"Controller",SubSystem,out,1,1077,"Scope6",Scope,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,937,"Controller",SubSystem,out,1,1052,"Goto10",Goto,in,1,,Branch,NO
+finalmodel3,simulink/systems/system_root.xml,846,"Three-Phase Series RLC Branch2",Reference,rconn,1,1088,"PCC_VI_Meas",Reference,lconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,1088,"PCC_VI_Meas",Reference,rconn,1,803,"Inverter Side V-I Measurement2",Reference,lconn,1,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,846,"Three-Phase Series RLC Branch2",Reference,rconn,2,1088,"PCC_VI_Meas",Reference,lconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,1088,"PCC_VI_Meas",Reference,rconn,2,803,"Inverter Side V-I Measurement2",Reference,lconn,2,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,846,"Three-Phase Series RLC Branch2",Reference,rconn,3,1088,"PCC_VI_Meas",Reference,lconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,1088,"PCC_VI_Meas",Reference,rconn,3,803,"Inverter Side V-I Measurement2",Reference,lconn,3,,Line,YES
+finalmodel3,simulink/systems/system_root.xml,1088,"PCC_VI_Meas",Reference,out,1,1089,"Vpcc_ToWS",ToWorkspace,in,1,,Line,NO
+finalmodel3,simulink/systems/system_root.xml,1088,"PCC_VI_Meas",Reference,out,2,1090,"Ipcc_ToWS",ToWorkspace,in,1,,Line,NO

@@ -1,0 +1,1327 @@
+Model,BlockPath,BlockType,Name,MaskType,ReferenceBlock,Params
+WSCC01,"WSCC01/13.8 KV//230 KV
+5.86 %Z",SubSystem,"13.8 KV/230 KV
+5.86 %Z","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+WSCC01,"WSCC01/16.5 KV//230 KV
+5.76 %Z     ",SubSystem,"16.5 KV/230 KV
+5.76 %Z     ","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+WSCC01,"WSCC01/18KV//230KV
+6.25 %Z",SubSystem,"18KV/230KV
+6.25 %Z","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+WSCC01,"WSCC01/Bus_1
+16.5 KV",SubSystem,"Bus_1
+16.5 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+WSCC01,"WSCC01/Bus_2
+18 KV",SubSystem,"Bus_2
+18 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+WSCC01,"WSCC01/Bus_3
+13.8 KV",SubSystem,"Bus_3
+13.8 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+WSCC01,"WSCC01/Bus_4
+230 KV",SubSystem,"Bus_4
+230 KV","","",
+WSCC01,"WSCC01/Bus_4
+230 KV/Three-Phase
+V-I Measurement1",SubSystem,"Three-Phase
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+WSCC01,"WSCC01/Bus_4
+230 KV/Three-Phase
+V-I Measurement3",SubSystem,"Three-Phase
+V-I Measurement3","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+WSCC01,"WSCC01/Bus_5
+230 KV",SubSystem,"Bus_5
+230 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+WSCC01,"WSCC01/Bus_6
+230 KV",SubSystem,"Bus_6
+230 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+WSCC01,"WSCC01/Bus_7
+230 KV",SubSystem,"Bus_7
+230 KV","","",
+WSCC01,"WSCC01/Bus_7
+230 KV/Three-Phase
+V-I Measurement1",SubSystem,"Three-Phase
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+WSCC01,"WSCC01/Bus_7
+230 KV/Three-Phase
+V-I Measurement3",SubSystem,"Three-Phase
+V-I Measurement3","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+WSCC01,"WSCC01/Bus_8
+230 KV",SubSystem,"Bus_8
+230 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+WSCC01,"WSCC01/Bus_9
+230 KV",SubSystem,"Bus_9
+230 KV","","",
+WSCC01,"WSCC01/Bus_9
+230 KV/Three-Phase
+V-I Measurement1",SubSystem,"Three-Phase
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+WSCC01,"WSCC01/Bus_9
+230 KV/Three-Phase
+V-I Measurement3",SubSystem,"Three-Phase
+V-I Measurement3","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+WSCC01,"WSCC01/Constant",Constant,"Constant","","",
+WSCC01,"WSCC01/G1",SubSystem,"G1","","",
+WSCC01,"WSCC01/G1/From1",From,"From1","","",
+WSCC01,"WSCC01/G1/G1",SubSystem,"G1","Synchronous Machine","spsSynchronousMachinepuStandardLib/Synchronous Machine
+pu Standard",
+WSCC01,"WSCC01/G1/Gain",Gain,"Gain","","",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators",SubSystem,"M1: Turbine & Regulators","","",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/EXCITATION1",SubSystem,"EXCITATION1","Excitation System","spsExcitationSystemLib/Excitation System",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/Goto",Goto,"Goto","","",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/Goto1",Goto,"Goto1","","",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/Goto2",Goto,"Goto2","","",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/Goto3",Goto,"Goto3","","",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/Goto4",Goto,"Goto4","","",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/Goto5",Goto,"Goto5","","",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/Goto6",Goto,"Goto6","","",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/Goto7",Goto,"Goto7","","",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/Multi-Band
+Power System Stabilizer",SubSystem,"Multi-Band
+Power System Stabilizer","Multi-Band Power System Stabilizer ","spsMultiBandPowerSystemStabilizerLib/Multi-Band
+Power System Stabilizer",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/PSS model3",Constant,"PSS model3","","",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/PSS model4",Constant,"PSS model4","","",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/STG1",SubSystem,"STG1","Steam Turbine and Governor","spsSteamTurbineandGovernorLib/Steam Turbine
+and Governor",
+WSCC01,"WSCC01/G1/M1: Turbine & Regulators/wref",Constant,"wref","","",
+WSCC01,"WSCC01/G1/Pref1",Constant,"Pref1","","",
+WSCC01,"WSCC01/G1/To Workspace",ToWorkspace,"To Workspace","","",
+WSCC01,"WSCC01/G1/To Workspace1",ToWorkspace,"To Workspace1","","",
+WSCC01,"WSCC01/G1/Vref1",Constant,"Vref1","","",
+WSCC01,"WSCC01/G2",SubSystem,"G2","","",
+WSCC01,"WSCC01/G2/From1",From,"From1","","",
+WSCC01,"WSCC01/G2/G2",SubSystem,"G2","Synchronous Machine","spsSynchronousMachinepuStandardLib/Synchronous Machine
+pu Standard",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators",SubSystem,"M1: Turbine & Regulators","","",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/EXCITATION1",SubSystem,"EXCITATION1","Excitation System","spsExcitationSystemLib/Excitation System",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/Goto",Goto,"Goto","","",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/Goto1",Goto,"Goto1","","",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/Goto2",Goto,"Goto2","","",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/Goto3",Goto,"Goto3","","",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/Goto4",Goto,"Goto4","","",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/Goto5",Goto,"Goto5","","",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/Goto6",Goto,"Goto6","","",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/Goto7",Goto,"Goto7","","",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/Multi-Band
+Power System Stabilizer",SubSystem,"Multi-Band
+Power System Stabilizer","Multi-Band Power System Stabilizer ","spsMultiBandPowerSystemStabilizerLib/Multi-Band
+Power System Stabilizer",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/PSS model3",Constant,"PSS model3","","",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/PSS model4",Constant,"PSS model4","","",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/STG1",SubSystem,"STG1","Steam Turbine and Governor","spsSteamTurbineandGovernorLib/Steam Turbine
+and Governor",
+WSCC01,"WSCC01/G2/M1: Turbine & Regulators/wref",Constant,"wref","","",
+WSCC01,"WSCC01/G2/Pref2",Constant,"Pref2","","",
+WSCC01,"WSCC01/G2/Vref2",Constant,"Vref2","","",
+WSCC01,"WSCC01/G3",SubSystem,"G3","","",
+WSCC01,"WSCC01/G3/From1",From,"From1","","",
+WSCC01,"WSCC01/G3/G3",SubSystem,"G3","Synchronous Machine","spsSynchronousMachinepuStandardLib/Synchronous Machine
+pu Standard",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators",SubSystem,"M1: Turbine & Regulators","","",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/EXCITATION1",SubSystem,"EXCITATION1","Excitation System","spsExcitationSystemLib/Excitation System",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/Goto",Goto,"Goto","","",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/Goto1",Goto,"Goto1","","",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/Goto2",Goto,"Goto2","","",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/Goto3",Goto,"Goto3","","",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/Goto4",Goto,"Goto4","","",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/Goto5",Goto,"Goto5","","",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/Goto6",Goto,"Goto6","","",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/Goto7",Goto,"Goto7","","",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/Multi-Band
+Power System Stabilizer",SubSystem,"Multi-Band
+Power System Stabilizer","Multi-Band Power System Stabilizer ","spsMultiBandPowerSystemStabilizerLib/Multi-Band
+Power System Stabilizer",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/PSS model3",Constant,"PSS model3","","",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/PSS model4",Constant,"PSS model4","","",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/STG1",SubSystem,"STG1","Steam Turbine and Governor","spsSteamTurbineandGovernorLib/Steam Turbine
+and Governor",
+WSCC01,"WSCC01/G3/M1: Turbine & Regulators/wref",Constant,"wref","","",
+WSCC01,"WSCC01/G3/Pref3",Constant,"Pref3","","",
+WSCC01,"WSCC01/G3/Vref3",Constant,"Vref3","","",
+WSCC01,"WSCC01/Goto",Goto,"Goto","","",
+WSCC01,"WSCC01/Machine
+Signals",SubSystem,"Machine
+Signals","","",
+WSCC01,"WSCC01/Machine
+Signals/From",From,"From","","",
+WSCC01,"WSCC01/Machine
+Signals/From1",From,"From1","","",
+WSCC01,"WSCC01/Machine
+Signals/From10",From,"From10","","",
+WSCC01,"WSCC01/Machine
+Signals/From11",From,"From11","","",
+WSCC01,"WSCC01/Machine
+Signals/From12",From,"From12","","",
+WSCC01,"WSCC01/Machine
+Signals/From14",From,"From14","","",
+WSCC01,"WSCC01/Machine
+Signals/From15",From,"From15","","",
+WSCC01,"WSCC01/Machine
+Signals/From16",From,"From16","","",
+WSCC01,"WSCC01/Machine
+Signals/From19",From,"From19","","",
+WSCC01,"WSCC01/Machine
+Signals/From2",From,"From2","","",
+WSCC01,"WSCC01/Machine
+Signals/From20",From,"From20","","",
+WSCC01,"WSCC01/Machine
+Signals/From21",From,"From21","","",
+WSCC01,"WSCC01/Machine
+Signals/From22",From,"From22","","",
+WSCC01,"WSCC01/Machine
+Signals/From24",From,"From24","","",
+WSCC01,"WSCC01/Machine
+Signals/From25",From,"From25","","",
+WSCC01,"WSCC01/Machine
+Signals/From26",From,"From26","","",
+WSCC01,"WSCC01/Machine
+Signals/From3",From,"From3","","",
+WSCC01,"WSCC01/Machine
+Signals/From4",From,"From4","","",
+WSCC01,"WSCC01/Machine
+Signals/From5",From,"From5","","",
+WSCC01,"WSCC01/Machine
+Signals/From6",From,"From6","","",
+WSCC01,"WSCC01/Machine
+Signals/From8",From,"From8","","",
+WSCC01,"WSCC01/Machine
+Signals/Mux1",Mux,"Mux1","","",
+WSCC01,"WSCC01/Machine
+Signals/Mux2",Mux,"Mux2","","",
+WSCC01,"WSCC01/Machine
+Signals/Mux3",Mux,"Mux3","","",
+WSCC01,"WSCC01/Machine
+Signals/Mux4",Mux,"Mux4","","",
+WSCC01,"WSCC01/Machine
+Signals/Mux5",Mux,"Mux5","","",
+WSCC01,"WSCC01/Machine
+Signals/Mux6",Mux,"Mux6","","",
+WSCC01,"WSCC01/Machine
+Signals/Mux8",Mux,"Mux8","","",
+WSCC01,"WSCC01/Machine
+Signals/Pref2",Constant,"Pref2","","",
+WSCC01,"WSCC01/Machine
+Signals/W1",ToWorkspace,"W1","","",
+WSCC01,"WSCC01/Machine
+Signals/W2",ToWorkspace,"W2","","",
+WSCC01,"WSCC01/Machine
+Signals/W3",ToWorkspace,"W3","","",
+WSCC01,"WSCC01/Machine
+Signals/W4",ToWorkspace,"W4","","",
+WSCC01,"WSCC01/Machine
+Signals/W5",ToWorkspace,"W5","","",
+WSCC01,"WSCC01/Machine
+Signals/W6",ToWorkspace,"W6","","",
+WSCC01,"WSCC01/Machine
+Signals/W7",ToWorkspace,"W7","","",
+WSCC01,"WSCC01/Machine
+Signals/W9",ToWorkspace,"W9","","",
+WSCC01,"WSCC01/Mux",Mux,"Mux","","",
+WSCC01,"WSCC01/PSS model",Constant,"PSS model","","",
+WSCC01,"WSCC01/Step",Step,"Step","","",
+WSCC01,"WSCC01/Three-Phase
+Dynamic Load",SubSystem,"Three-Phase
+Dynamic Load","Three-Phase Dynamic Load","spsThreePhaseDynamicLoadLib/Three-Phase
+Dynamic Load",
+WSCC01,"WSCC01/powergui",SubSystem,"powergui","PSB option menu block","spspowerguiLib/powergui",
+finalmodel1,"finalmodel1/13.8 KV//230 KV
+5.86 %Z",SubSystem,"13.8 KV/230 KV
+5.86 %Z","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+finalmodel1,"finalmodel1/16.5 KV//230 KV
+5.76 %Z     ",SubSystem,"16.5 KV/230 KV
+5.76 %Z     ","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+finalmodel1,"finalmodel1/18KV//230KV
+6.25 %Z",SubSystem,"18KV/230KV
+6.25 %Z","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+finalmodel1,"finalmodel1/Alpha-Beta-Zero
+to dq0",SubSystem,"Alpha-Beta-Zero
+to dq0","Alpha-Beta-Zero to dq0 Transformation","spsAlphaBetaZerotodq0Lib/Alpha-Beta-Zero
+to dq0",
+finalmodel1,"finalmodel1/Alpha-Beta-Zero
+to dq1",SubSystem,"Alpha-Beta-Zero
+to dq1","Alpha-Beta-Zero to dq0 Transformation","spsAlphaBetaZerotodq0Lib/Alpha-Beta-Zero
+to dq0",
+finalmodel1,"finalmodel1/Bus_1
+16.5 KV",SubSystem,"Bus_1
+16.5 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Bus_2
+18 KV",SubSystem,"Bus_2
+18 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Bus_3
+13.8 KV",SubSystem,"Bus_3
+13.8 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Bus_4
+230 KV",SubSystem,"Bus_4
+230 KV","","",
+finalmodel1,"finalmodel1/Bus_4
+230 KV/Three-Phase
+V-I Measurement1",SubSystem,"Three-Phase
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Bus_4
+230 KV/Three-Phase
+V-I Measurement3",SubSystem,"Three-Phase
+V-I Measurement3","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Bus_5
+230 KV",SubSystem,"Bus_5
+230 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Bus_6
+230 KV",SubSystem,"Bus_6
+230 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Bus_7
+230 KV",SubSystem,"Bus_7
+230 KV","","",
+finalmodel1,"finalmodel1/Bus_7
+230 KV/Three-Phase
+V-I Measurement1",SubSystem,"Three-Phase
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Bus_7
+230 KV/Three-Phase
+V-I Measurement3",SubSystem,"Three-Phase
+V-I Measurement3","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Bus_8
+230 KV",SubSystem,"Bus_8
+230 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Bus_9
+230 KV",SubSystem,"Bus_9
+230 KV","","",
+finalmodel1,"finalmodel1/Bus_9
+230 KV/Three-Phase
+V-I Measurement1",SubSystem,"Three-Phase
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Bus_9
+230 KV/Three-Phase
+V-I Measurement3",SubSystem,"Three-Phase
+V-I Measurement3","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Constant1",Constant,"Constant1","","",
+finalmodel1,"finalmodel1/Constant4",Constant,"Constant4","","",
+finalmodel1,"finalmodel1/Diode1",SubSystem,"Diode1","Diode","spsDiodeLib/Diode",
+finalmodel1,"finalmodel1/From",From,"From","","",
+finalmodel1,"finalmodel1/From1",From,"From1","","",
+finalmodel1,"finalmodel1/From10",From,"From10","","",
+finalmodel1,"finalmodel1/From11",From,"From11","","",
+finalmodel1,"finalmodel1/From12",From,"From12","","",
+finalmodel1,"finalmodel1/From13",From,"From13","","",
+finalmodel1,"finalmodel1/From14",From,"From14","","",
+finalmodel1,"finalmodel1/From15",From,"From15","","",
+finalmodel1,"finalmodel1/From16",From,"From16","","",
+finalmodel1,"finalmodel1/From17",From,"From17","","",
+finalmodel1,"finalmodel1/From18",From,"From18","","",
+finalmodel1,"finalmodel1/From19",From,"From19","","",
+finalmodel1,"finalmodel1/From2",From,"From2","","",
+finalmodel1,"finalmodel1/From20",From,"From20","","",
+finalmodel1,"finalmodel1/From21",From,"From21","","",
+finalmodel1,"finalmodel1/From22",From,"From22","","",
+finalmodel1,"finalmodel1/From23",From,"From23","","",
+finalmodel1,"finalmodel1/From24",From,"From24","","",
+finalmodel1,"finalmodel1/From25",From,"From25","","",
+finalmodel1,"finalmodel1/From26",From,"From26","","",
+finalmodel1,"finalmodel1/From27",From,"From27","","",
+finalmodel1,"finalmodel1/From28",From,"From28","","",
+finalmodel1,"finalmodel1/From29",From,"From29","","",
+finalmodel1,"finalmodel1/From3",From,"From3","","",
+finalmodel1,"finalmodel1/From30",From,"From30","","",
+finalmodel1,"finalmodel1/From31",From,"From31","","",
+finalmodel1,"finalmodel1/From32",From,"From32","","",
+finalmodel1,"finalmodel1/From33",From,"From33","","",
+finalmodel1,"finalmodel1/From34",From,"From34","","",
+finalmodel1,"finalmodel1/From4",From,"From4","","",
+finalmodel1,"finalmodel1/From5",From,"From5","","",
+finalmodel1,"finalmodel1/From6",From,"From6","","",
+finalmodel1,"finalmodel1/From7",From,"From7","","",
+finalmodel1,"finalmodel1/From8",From,"From8","","",
+finalmodel1,"finalmodel1/From9",From,"From9","","",
+finalmodel1,"finalmodel1/G1",SubSystem,"G1","","",
+finalmodel1,"finalmodel1/G1/From1",From,"From1","","",
+finalmodel1,"finalmodel1/G1/G1",SubSystem,"G1","Synchronous Machine","spsSynchronousMachinepuStandardLib/Synchronous Machine
+pu Standard",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators",SubSystem,"M1: Turbine & Regulators","","",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/EXCITATION1",SubSystem,"EXCITATION1","Excitation System","spsExcitationSystemLib/Excitation System",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/Goto",Goto,"Goto","","",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/Goto1",Goto,"Goto1","","",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/Goto2",Goto,"Goto2","","",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/Goto3",Goto,"Goto3","","",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/Goto4",Goto,"Goto4","","",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/Goto5",Goto,"Goto5","","",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/Goto6",Goto,"Goto6","","",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/Goto7",Goto,"Goto7","","",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/Multi-Band
+Power System Stabilizer",SubSystem,"Multi-Band
+Power System Stabilizer","Multi-Band Power System Stabilizer ","spsMultiBandPowerSystemStabilizerLib/Multi-Band
+Power System Stabilizer",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/PSS model3",Constant,"PSS model3","","",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/PSS model4",Constant,"PSS model4","","",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/Pm1_G1_log",ToWorkspace,"Pm1_G1_log","","",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/STG1",SubSystem,"STG1","Steam Turbine and Governor","spsSteamTurbineandGovernorLib/Steam Turbine
+and Governor",
+finalmodel1,"finalmodel1/G1/M1: Turbine & Regulators/wref",Constant,"wref","","",
+finalmodel1,"finalmodel1/G1/Pref1",Constant,"Pref1","","",
+finalmodel1,"finalmodel1/G1/Vref1",Constant,"Vref1","","",
+finalmodel1,"finalmodel1/G3",SubSystem,"G3","","",
+finalmodel1,"finalmodel1/G3/From1",From,"From1","","",
+finalmodel1,"finalmodel1/G3/G3",SubSystem,"G3","Synchronous Machine","spsSynchronousMachinepuStandardLib/Synchronous Machine
+pu Standard",
+finalmodel1,"finalmodel1/G3/Gain",Gain,"Gain","","",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators",SubSystem,"M1: Turbine & Regulators","","",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/EXCITATION1",SubSystem,"EXCITATION1","Excitation System","spsExcitationSystemLib/Excitation System",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/Goto",Goto,"Goto","","",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/Goto1",Goto,"Goto1","","",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/Goto2",Goto,"Goto2","","",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/Goto3",Goto,"Goto3","","",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/Goto4",Goto,"Goto4","","",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/Goto5",Goto,"Goto5","","",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/Goto6",Goto,"Goto6","","",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/Goto7",Goto,"Goto7","","",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/Multi-Band
+Power System Stabilizer",SubSystem,"Multi-Band
+Power System Stabilizer","Multi-Band Power System Stabilizer ","spsMultiBandPowerSystemStabilizerLib/Multi-Band
+Power System Stabilizer",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/PSS model3",Constant,"PSS model3","","",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/PSS model4",Constant,"PSS model4","","",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/Pm3_log",ToWorkspace,"Pm3_log","","",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/STG1",SubSystem,"STG1","Steam Turbine and Governor","spsSteamTurbineandGovernorLib/Steam Turbine
+and Governor",
+finalmodel1,"finalmodel1/G3/M1: Turbine & Regulators/wref",Constant,"wref","","",
+finalmodel1,"finalmodel1/G3/Pref3",Constant,"Pref3","","",
+finalmodel1,"finalmodel1/G3/To Workspace",ToWorkspace,"To Workspace","","",
+finalmodel1,"finalmodel1/G3/To Workspace1",ToWorkspace,"To Workspace1","","",
+finalmodel1,"finalmodel1/G3/Vref3",Constant,"Vref3","","",
+finalmodel1,"finalmodel1/Gain",Gain,"Gain","","",
+finalmodel1,"finalmodel1/Gain1",Gain,"Gain1","","",
+finalmodel1,"finalmodel1/Gain2",Gain,"Gain2","","",
+finalmodel1,"finalmodel1/Gain3",Gain,"Gain3","","",
+finalmodel1,"finalmodel1/Gain4",Gain,"Gain4","","",
+finalmodel1,"finalmodel1/Gain5",Gain,"Gain5","","",
+finalmodel1,"finalmodel1/Gain6",Gain,"Gain6","","",
+finalmodel1,"finalmodel1/Gain7",Gain,"Gain7","","",
+finalmodel1,"finalmodel1/Gain8",Gain,"Gain8","","",
+finalmodel1,"finalmodel1/Goto",Goto,"Goto","","",
+finalmodel1,"finalmodel1/Goto1",Goto,"Goto1","","",
+finalmodel1,"finalmodel1/Goto10",Goto,"Goto10","","",
+finalmodel1,"finalmodel1/Goto11",Goto,"Goto11","","",
+finalmodel1,"finalmodel1/Goto12",Goto,"Goto12","","",
+finalmodel1,"finalmodel1/Goto13",Goto,"Goto13","","",
+finalmodel1,"finalmodel1/Goto14",Goto,"Goto14","","",
+finalmodel1,"finalmodel1/Goto15",Goto,"Goto15","","",
+finalmodel1,"finalmodel1/Goto16",Goto,"Goto16","","",
+finalmodel1,"finalmodel1/Goto17",Goto,"Goto17","","",
+finalmodel1,"finalmodel1/Goto18",Goto,"Goto18","","",
+finalmodel1,"finalmodel1/Goto19",Goto,"Goto19","","",
+finalmodel1,"finalmodel1/Goto2",Goto,"Goto2","","",
+finalmodel1,"finalmodel1/Goto3",Goto,"Goto3","","",
+finalmodel1,"finalmodel1/Goto4",Goto,"Goto4","","",
+finalmodel1,"finalmodel1/Goto5",Goto,"Goto5","","",
+finalmodel1,"finalmodel1/Goto6",Goto,"Goto6","","",
+finalmodel1,"finalmodel1/Goto7",Goto,"Goto7","","",
+finalmodel1,"finalmodel1/Goto8",Goto,"Goto8","","",
+finalmodel1,"finalmodel1/Goto9",Goto,"Goto9","","",
+finalmodel1,"finalmodel1/IGBT//Diode1",SubSystem,"IGBT/Diode1","IGBT/Diode","spsIGBTDiodeLib/IGBT//Diode",
+finalmodel1,"finalmodel1/Ilabc",Goto,"Ilabc","","",
+finalmodel1,"finalmodel1/Inverter Side
+V-I Measurement1",SubSystem,"Inverter Side
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Inverter Side
+V-I Measurement2",SubSystem,"Inverter Side
+V-I Measurement2","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel1,"finalmodel1/Ipcc1_log",ToWorkspace,"Ipcc1_log","","",
+finalmodel1,"finalmodel1/Iq*",Constant,"Iq*","","",
+finalmodel1,"finalmodel1/Irradiance
+(W//m2)",SubSystem,"Irradiance
+(W/m2)","Stair Generator","spsStairGeneratorLib/Stair
+Generator",
+finalmodel1,"finalmodel1/Machine
+Signals",SubSystem,"Machine
+Signals","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From",From,"From","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From1",From,"From1","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From10",From,"From10","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From11",From,"From11","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From12",From,"From12","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From14",From,"From14","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From15",From,"From15","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From16",From,"From16","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From19",From,"From19","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From2",From,"From2","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From20",From,"From20","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From21",From,"From21","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From22",From,"From22","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From24",From,"From24","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From25",From,"From25","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From26",From,"From26","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From3",From,"From3","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From4",From,"From4","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From5",From,"From5","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From6",From,"From6","","",
+finalmodel1,"finalmodel1/Machine
+Signals/From8",From,"From8","","",
+finalmodel1,"finalmodel1/Machine
+Signals/Mux1",Mux,"Mux1","","",
+finalmodel1,"finalmodel1/Machine
+Signals/Mux2",Mux,"Mux2","","",
+finalmodel1,"finalmodel1/Machine
+Signals/Mux3",Mux,"Mux3","","",
+finalmodel1,"finalmodel1/Machine
+Signals/Mux4",Mux,"Mux4","","",
+finalmodel1,"finalmodel1/Machine
+Signals/Mux5",Mux,"Mux5","","",
+finalmodel1,"finalmodel1/Machine
+Signals/Mux6",Mux,"Mux6","","",
+finalmodel1,"finalmodel1/Machine
+Signals/Mux8",Mux,"Mux8","","",
+finalmodel1,"finalmodel1/Machine
+Signals/Pref2",Constant,"Pref2","","",
+finalmodel1,"finalmodel1/Machine
+Signals/W1",ToWorkspace,"W1","","",
+finalmodel1,"finalmodel1/Machine
+Signals/W2",ToWorkspace,"W2","","",
+finalmodel1,"finalmodel1/Machine
+Signals/W3",ToWorkspace,"W3","","",
+finalmodel1,"finalmodel1/Machine
+Signals/W4",ToWorkspace,"W4","","",
+finalmodel1,"finalmodel1/Machine
+Signals/W5",ToWorkspace,"W5","","",
+finalmodel1,"finalmodel1/Machine
+Signals/W6",ToWorkspace,"W6","","",
+finalmodel1,"finalmodel1/Machine
+Signals/W7",ToWorkspace,"W7","","",
+finalmodel1,"finalmodel1/Machine
+Signals/W9",ToWorkspace,"W9","","",
+finalmodel1,"finalmodel1/Mux1",Mux,"Mux1","","",
+finalmodel1,"finalmodel1/Mux2",Mux,"Mux2","","",
+finalmodel1,"finalmodel1/Mux3",Mux,"Mux3","","",
+finalmodel1,"finalmodel1/Mux4",Mux,"Mux4","","",
+finalmodel1,"finalmodel1/Mux5",Mux,"Mux5","","",
+finalmodel1,"finalmodel1/Mux6",Mux,"Mux6","","",
+finalmodel1,"finalmodel1/Mux7",Mux,"Mux7","","",
+finalmodel1,"finalmodel1/P&O",SubSystem,"P&O","","",
+finalmodel1,"finalmodel1/PID Controller1",SubSystem,"PID Controller1","PID 1dof","slpidlib/PID Controller",
+finalmodel1,"finalmodel1/PID Controller2",SubSystem,"PID Controller2","PID 1dof","slpidlib/PID Controller",
+finalmodel1,"finalmodel1/PID Controller3",SubSystem,"PID Controller3","PID 1dof","slpidlib/PID Controller",
+finalmodel1,"finalmodel1/PID Controller5",SubSystem,"PID Controller5","PID 1dof","slpidlib/PID Controller",
+finalmodel1,"finalmodel1/PSS model",Constant,"PSS model","","",
+finalmodel1,"finalmodel1/PV Array1",SubSystem,"PV Array1","PV array","",
+finalmodel1,"finalmodel1/PWM Generator
+(2-Level)",SubSystem,"PWM Generator
+(2-Level)","PWM Generator (2-Level)","spsPWMGenerator2LevelLib/PWM Generator
+(2-Level)",
+finalmodel1,"finalmodel1/PWM Generator
+(DC - DC) ",SubSystem,"PWM Generator
+(DC - DC) ","PWM Generator (DC-DC)","spsPWMGeneratorDCDCLib/PWM Generator
+(DC-DC)",
+finalmodel1,"finalmodel1/Power
+(3ph, Instantaneous)",SubSystem,"Power
+(3ph, Instantaneous)","Power (3ph, Instantaneous)","spsPower3phInstantaneousLib/Power
+(3ph, Instantaneous)",
+finalmodel1,"finalmodel1/Repeating
+Sequence1",SubSystem,"Repeating
+Sequence1","Repeating table","simulink/Sources/Repeating
+Sequence",
+finalmodel1,"finalmodel1/THD",SubSystem,"THD","THD","spsTHDLib/THD",
+finalmodel1,"finalmodel1/Three-Phase
+Transformer
+(Two Windings)",SubSystem,"Three-Phase
+Transformer
+(Two Windings)","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+finalmodel1,"finalmodel1/Three-Phase Breaker",SubSystem,"Three-Phase Breaker","Three-Phase Breaker","spsThreePhaseBreakerLib/Three-Phase Breaker",
+finalmodel1,"finalmodel1/Two-Level Converter",SubSystem,"Two-Level Converter","Two-Level Converter","spsTwoLevelConverterLib/Two-Level Converter",
+finalmodel1,"finalmodel1/V_dc",From,"V_dc","","",
+finalmodel1,"finalmodel1/V_dc*",From,"V_dc*","","",
+finalmodel1,"finalmodel1/Vabc",Goto,"Vabc","","",
+finalmodel1,"finalmodel1/Vabc5_From",From,"Vabc5_From","","",
+finalmodel1,"finalmodel1/Vabc5_log",ToWorkspace,"Vabc5_log","","",
+finalmodel1,"finalmodel1/Vgq",Constant,"Vgq","","",
+finalmodel1,"finalmodel1/Voltage Measurement1",SubSystem,"Voltage Measurement1","Voltage Measurement","spsVoltageMeasurementLib/Voltage Measurement",
+finalmodel1,"finalmodel1/Vpcc1_log",ToWorkspace,"Vpcc1_log","","",
+finalmodel1,"finalmodel1/abc to
+Alpha-Beta-Zero",SubSystem,"abc to
+Alpha-Beta-Zero","abc to Alpha-Beta-Zero Transformation","spsabctoAlphaBetaZeroLib/abc to
+Alpha-Beta-Zero",
+finalmodel1,"finalmodel1/abc to
+Alpha-Beta-Zero1",SubSystem,"abc to
+Alpha-Beta-Zero1","abc to Alpha-Beta-Zero Transformation","spsabctoAlphaBetaZeroLib/abc to
+Alpha-Beta-Zero",
+finalmodel1,"finalmodel1/abc to dq0",SubSystem,"abc to dq0","abc to dq0 Transformation","spsabctodq0Lib/abc to dq0",
+finalmodel1,"finalmodel1/dq0 to abc",SubSystem,"dq0 to abc","dq0 to abc Transformation","spsdq0toabcLib/dq0 to abc",
+finalmodel1,"finalmodel1/powergui",SubSystem,"powergui","PSB option menu block","spspowerguiLib/powergui",
+finalmodel1,"finalmodel1/powergui_auto",SubSystem,"powergui_auto","PSB option menu block","spspowerguiLib/powergui",
+finalmodel1,"finalmodel1/wL",Gain,"wL","","",
+finalmodel2,"finalmodel2/
+",SubSystem,"
+","","",
+finalmodel2,"finalmodel2/
+/Gain",Gain,"Gain","","",
+finalmodel2,"finalmodel2/13.8 KV//230 KV
+5.86 %Z",SubSystem,"13.8 KV/230 KV
+5.86 %Z","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+finalmodel2,"finalmodel2/16.5 KV//230 KV
+5.76 %Z     ",SubSystem,"16.5 KV/230 KV
+5.76 %Z     ","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+finalmodel2,"finalmodel2/18KV//230KV
+6.25 %Z",SubSystem,"18KV/230KV
+6.25 %Z","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+finalmodel2,"finalmodel2/Bus_1
+16.5 KV",SubSystem,"Bus_1
+16.5 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Bus_2
+18 KV",SubSystem,"Bus_2
+18 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Bus_3
+13.8 KV",SubSystem,"Bus_3
+13.8 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Bus_4
+230 KV",SubSystem,"Bus_4
+230 KV","","",
+finalmodel2,"finalmodel2/Bus_4
+230 KV/Three-Phase
+V-I Measurement1",SubSystem,"Three-Phase
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Bus_4
+230 KV/Three-Phase
+V-I Measurement3",SubSystem,"Three-Phase
+V-I Measurement3","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Bus_5
+230 KV",SubSystem,"Bus_5
+230 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Bus_6
+230 KV",SubSystem,"Bus_6
+230 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Bus_7
+230 KV",SubSystem,"Bus_7
+230 KV","","",
+finalmodel2,"finalmodel2/Bus_7
+230 KV/Three-Phase
+V-I Measurement1",SubSystem,"Three-Phase
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Bus_7
+230 KV/Three-Phase
+V-I Measurement3",SubSystem,"Three-Phase
+V-I Measurement3","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Bus_8
+230 KV",SubSystem,"Bus_8
+230 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Bus_9
+230 KV",SubSystem,"Bus_9
+230 KV","","",
+finalmodel2,"finalmodel2/Bus_9
+230 KV/Three-Phase
+V-I Measurement1",SubSystem,"Three-Phase
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Bus_9
+230 KV/Three-Phase
+V-I Measurement3",SubSystem,"Three-Phase
+V-I Measurement3","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Constant",Constant,"Constant","","",
+finalmodel2,"finalmodel2/Constant1",Constant,"Constant1","","",
+finalmodel2,"finalmodel2/Constant2",Constant,"Constant2","","",
+finalmodel2,"finalmodel2/Expand to three-phase 1",Constant,"Expand to three-phase 1","","",
+finalmodel2,"finalmodel2/From",From,"From","","",
+finalmodel2,"finalmodel2/From1",From,"From1","","",
+finalmodel2,"finalmodel2/From10",From,"From10","","",
+finalmodel2,"finalmodel2/From11",From,"From11","","",
+finalmodel2,"finalmodel2/From12",From,"From12","","",
+finalmodel2,"finalmodel2/From13",From,"From13","","",
+finalmodel2,"finalmodel2/From14",From,"From14","","",
+finalmodel2,"finalmodel2/From15",From,"From15","","",
+finalmodel2,"finalmodel2/From16",From,"From16","","",
+finalmodel2,"finalmodel2/From17",From,"From17","","",
+finalmodel2,"finalmodel2/From18",From,"From18","","",
+finalmodel2,"finalmodel2/From19",From,"From19","","",
+finalmodel2,"finalmodel2/From2",From,"From2","","",
+finalmodel2,"finalmodel2/From20",From,"From20","","",
+finalmodel2,"finalmodel2/From21",From,"From21","","",
+finalmodel2,"finalmodel2/From22",From,"From22","","",
+finalmodel2,"finalmodel2/From23",From,"From23","","",
+finalmodel2,"finalmodel2/From24",From,"From24","","",
+finalmodel2,"finalmodel2/From25",From,"From25","","",
+finalmodel2,"finalmodel2/From26",From,"From26","","",
+finalmodel2,"finalmodel2/From27",From,"From27","","",
+finalmodel2,"finalmodel2/From28",From,"From28","","",
+finalmodel2,"finalmodel2/From29",From,"From29","","",
+finalmodel2,"finalmodel2/From3",From,"From3","","",
+finalmodel2,"finalmodel2/From30",From,"From30","","",
+finalmodel2,"finalmodel2/From31",From,"From31","","",
+finalmodel2,"finalmodel2/From32",From,"From32","","",
+finalmodel2,"finalmodel2/From33",From,"From33","","",
+finalmodel2,"finalmodel2/From34",From,"From34","","",
+finalmodel2,"finalmodel2/From35",From,"From35","","",
+finalmodel2,"finalmodel2/From36",From,"From36","","",
+finalmodel2,"finalmodel2/From37",From,"From37","","",
+finalmodel2,"finalmodel2/From39",From,"From39","","",
+finalmodel2,"finalmodel2/From4",From,"From4","","",
+finalmodel2,"finalmodel2/From5",From,"From5","","",
+finalmodel2,"finalmodel2/From6",From,"From6","","",
+finalmodel2,"finalmodel2/From7",From,"From7","","",
+finalmodel2,"finalmodel2/From8",From,"From8","","",
+finalmodel2,"finalmodel2/From9",From,"From9","","",
+finalmodel2,"finalmodel2/G1",SubSystem,"G1","","",
+finalmodel2,"finalmodel2/G1/From1",From,"From1","","",
+finalmodel2,"finalmodel2/G1/G1",SubSystem,"G1","Synchronous Machine","spsSynchronousMachinepuStandardLib/Synchronous Machine
+pu Standard",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators",SubSystem,"M1: Turbine & Regulators","","",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/EXCITATION1",SubSystem,"EXCITATION1","Excitation System","spsExcitationSystemLib/Excitation System",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/Goto",Goto,"Goto","","",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/Goto1",Goto,"Goto1","","",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/Goto2",Goto,"Goto2","","",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/Goto3",Goto,"Goto3","","",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/Goto4",Goto,"Goto4","","",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/Goto5",Goto,"Goto5","","",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/Goto6",Goto,"Goto6","","",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/Goto7",Goto,"Goto7","","",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/Multi-Band
+Power System Stabilizer",SubSystem,"Multi-Band
+Power System Stabilizer","Multi-Band Power System Stabilizer ","spsMultiBandPowerSystemStabilizerLib/Multi-Band
+Power System Stabilizer",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/PSS model3",Constant,"PSS model3","","",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/PSS model4",Constant,"PSS model4","","",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/Pm1_G1_log",ToWorkspace,"Pm1_G1_log","","",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/STG1",SubSystem,"STG1","Steam Turbine and Governor","spsSteamTurbineandGovernorLib/Steam Turbine
+and Governor",
+finalmodel2,"finalmodel2/G1/M1: Turbine & Regulators/wref",Constant,"wref","","",
+finalmodel2,"finalmodel2/G1/Pref1",Constant,"Pref1","","",
+finalmodel2,"finalmodel2/G1/Vref1",Constant,"Vref1","","",
+finalmodel2,"finalmodel2/G3",SubSystem,"G3","","",
+finalmodel2,"finalmodel2/G3/From1",From,"From1","","",
+finalmodel2,"finalmodel2/G3/G3",SubSystem,"G3","Synchronous Machine","spsSynchronousMachinepuStandardLib/Synchronous Machine
+pu Standard",
+finalmodel2,"finalmodel2/G3/Gain",Gain,"Gain","","",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators",SubSystem,"M1: Turbine & Regulators","","",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/EXCITATION1",SubSystem,"EXCITATION1","Excitation System","spsExcitationSystemLib/Excitation System",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/Goto",Goto,"Goto","","",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/Goto1",Goto,"Goto1","","",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/Goto2",Goto,"Goto2","","",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/Goto3",Goto,"Goto3","","",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/Goto4",Goto,"Goto4","","",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/Goto5",Goto,"Goto5","","",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/Goto6",Goto,"Goto6","","",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/Goto7",Goto,"Goto7","","",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/Multi-Band
+Power System Stabilizer",SubSystem,"Multi-Band
+Power System Stabilizer","Multi-Band Power System Stabilizer ","spsMultiBandPowerSystemStabilizerLib/Multi-Band
+Power System Stabilizer",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/PSS model3",Constant,"PSS model3","","",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/PSS model4",Constant,"PSS model4","","",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/Pm3_log",ToWorkspace,"Pm3_log","","",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/STG1",SubSystem,"STG1","Steam Turbine and Governor","spsSteamTurbineandGovernorLib/Steam Turbine
+and Governor",
+finalmodel2,"finalmodel2/G3/M1: Turbine & Regulators/wref",Constant,"wref","","",
+finalmodel2,"finalmodel2/G3/Pref3",Constant,"Pref3","","",
+finalmodel2,"finalmodel2/G3/To Workspace",ToWorkspace,"To Workspace","","",
+finalmodel2,"finalmodel2/G3/To Workspace1",ToWorkspace,"To Workspace1","","",
+finalmodel2,"finalmodel2/G3/Vref3",Constant,"Vref3","","",
+finalmodel2,"finalmodel2/Gain",Gain,"Gain","","",
+finalmodel2,"finalmodel2/Gain1",Gain,"Gain1","","",
+finalmodel2,"finalmodel2/Gain10",Gain,"Gain10","","",
+finalmodel2,"finalmodel2/Gain2",Gain,"Gain2","","",
+finalmodel2,"finalmodel2/Gain3",Gain,"Gain3","","",
+finalmodel2,"finalmodel2/Gain4",Gain,"Gain4","","",
+finalmodel2,"finalmodel2/Gain5",Gain,"Gain5","","",
+finalmodel2,"finalmodel2/Gain7",Gain,"Gain7","","",
+finalmodel2,"finalmodel2/Gain8",Gain,"Gain8","","",
+finalmodel2,"finalmodel2/Gain9",Gain,"Gain9","","",
+finalmodel2,"finalmodel2/Goto",Goto,"Goto","","",
+finalmodel2,"finalmodel2/Goto1",Goto,"Goto1","","",
+finalmodel2,"finalmodel2/Goto10",Goto,"Goto10","","",
+finalmodel2,"finalmodel2/Goto11",Goto,"Goto11","","",
+finalmodel2,"finalmodel2/Goto12",Goto,"Goto12","","",
+finalmodel2,"finalmodel2/Goto13",Goto,"Goto13","","",
+finalmodel2,"finalmodel2/Goto14",Goto,"Goto14","","",
+finalmodel2,"finalmodel2/Goto15",Goto,"Goto15","","",
+finalmodel2,"finalmodel2/Goto16",Goto,"Goto16","","",
+finalmodel2,"finalmodel2/Goto17",Goto,"Goto17","","",
+finalmodel2,"finalmodel2/Goto18",Goto,"Goto18","","",
+finalmodel2,"finalmodel2/Goto19",Goto,"Goto19","","",
+finalmodel2,"finalmodel2/Goto2",Goto,"Goto2","","",
+finalmodel2,"finalmodel2/Goto20",Goto,"Goto20","","",
+finalmodel2,"finalmodel2/Goto21",Goto,"Goto21","","",
+finalmodel2,"finalmodel2/Goto3",Goto,"Goto3","","",
+finalmodel2,"finalmodel2/Goto4",Goto,"Goto4","","",
+finalmodel2,"finalmodel2/Goto5",Goto,"Goto5","","",
+finalmodel2,"finalmodel2/Goto6",Goto,"Goto6","","",
+finalmodel2,"finalmodel2/Goto7",Goto,"Goto7","","",
+finalmodel2,"finalmodel2/Goto8",Goto,"Goto8","","",
+finalmodel2,"finalmodel2/Goto9",Goto,"Goto9","","",
+finalmodel2,"finalmodel2/Ilabc",Goto,"Ilabc","","",
+finalmodel2,"finalmodel2/Inverter Side
+V-I Measurement1",SubSystem,"Inverter Side
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Inverter Side
+V-I Measurement2",SubSystem,"Inverter Side
+V-I Measurement2","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/Ipcc_ToWS",ToWorkspace,"Ipcc_ToWS","","",
+finalmodel2,"finalmodel2/Machine
+Signals",SubSystem,"Machine
+Signals","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From",From,"From","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From1",From,"From1","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From10",From,"From10","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From11",From,"From11","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From12",From,"From12","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From14",From,"From14","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From15",From,"From15","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From16",From,"From16","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From19",From,"From19","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From2",From,"From2","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From20",From,"From20","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From21",From,"From21","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From22",From,"From22","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From24",From,"From24","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From25",From,"From25","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From26",From,"From26","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From3",From,"From3","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From4",From,"From4","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From5",From,"From5","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From6",From,"From6","","",
+finalmodel2,"finalmodel2/Machine
+Signals/From8",From,"From8","","",
+finalmodel2,"finalmodel2/Machine
+Signals/Mux1",Mux,"Mux1","","",
+finalmodel2,"finalmodel2/Machine
+Signals/Mux2",Mux,"Mux2","","",
+finalmodel2,"finalmodel2/Machine
+Signals/Mux3",Mux,"Mux3","","",
+finalmodel2,"finalmodel2/Machine
+Signals/Mux4",Mux,"Mux4","","",
+finalmodel2,"finalmodel2/Machine
+Signals/Mux5",Mux,"Mux5","","",
+finalmodel2,"finalmodel2/Machine
+Signals/Mux6",Mux,"Mux6","","",
+finalmodel2,"finalmodel2/Machine
+Signals/Mux8",Mux,"Mux8","","",
+finalmodel2,"finalmodel2/Machine
+Signals/Pref2",Constant,"Pref2","","",
+finalmodel2,"finalmodel2/Machine
+Signals/W1",ToWorkspace,"W1","","",
+finalmodel2,"finalmodel2/Machine
+Signals/W2",ToWorkspace,"W2","","",
+finalmodel2,"finalmodel2/Machine
+Signals/W3",ToWorkspace,"W3","","",
+finalmodel2,"finalmodel2/Machine
+Signals/W4",ToWorkspace,"W4","","",
+finalmodel2,"finalmodel2/Machine
+Signals/W5",ToWorkspace,"W5","","",
+finalmodel2,"finalmodel2/Machine
+Signals/W6",ToWorkspace,"W6","","",
+finalmodel2,"finalmodel2/Machine
+Signals/W7",ToWorkspace,"W7","","",
+finalmodel2,"finalmodel2/Machine
+Signals/W9",ToWorkspace,"W9","","",
+finalmodel2,"finalmodel2/Mux3",Mux,"Mux3","","",
+finalmodel2,"finalmodel2/Mux4",Mux,"Mux4","","",
+finalmodel2,"finalmodel2/Mux5",Mux,"Mux5","","",
+finalmodel2,"finalmodel2/Mux6",Mux,"Mux6","","",
+finalmodel2,"finalmodel2/Mux7",Mux,"Mux7","","",
+finalmodel2,"finalmodel2/Normalizer",Gain,"Normalizer","","",
+finalmodel2,"finalmodel2/PCC_VI_Meas",SubSystem,"PCC_VI_Meas","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel2,"finalmodel2/PSS model",Constant,"PSS model","","",
+finalmodel2,"finalmodel2/Power
+(3ph, Instantaneous)",SubSystem,"Power
+(3ph, Instantaneous)","Power (3ph, Instantaneous)","spsPower3phInstantaneousLib/Power
+(3ph, Instantaneous)",
+finalmodel2,"finalmodel2/Pref",Constant,"Pref","","",
+finalmodel2,"finalmodel2/THD",SubSystem,"THD","THD","spsTHDLib/THD",
+finalmodel2,"finalmodel2/Three-Phase
+Transformer
+(Two Windings)",SubSystem,"Three-Phase
+Transformer
+(Two Windings)","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+finalmodel2,"finalmodel2/Three-Phase Breaker",SubSystem,"Three-Phase Breaker","Three-Phase Breaker","spsThreePhaseBreakerLib/Three-Phase Breaker",
+finalmodel2,"finalmodel2/Universal Bridge",SubSystem,"Universal Bridge","Universal Bridge","spsUniversalBridgeLib/Universal Bridge",
+finalmodel2,"finalmodel2/Vabc",Goto,"Vabc","","",
+finalmodel2,"finalmodel2/Vabc5_From",From,"Vabc5_From","","",
+finalmodel2,"finalmodel2/Vabc5_log",ToWorkspace,"Vabc5_log","","",
+finalmodel2,"finalmodel2/Vdclink//2",SubSystem,"Vdclink/2","DC Voltage Source","spsDCVoltageSourceLib/DC Voltage Source",
+finalmodel2,"finalmodel2/Vdclink//2.",SubSystem,"Vdclink/2.","DC Voltage Source","spsDCVoltageSourceLib/DC Voltage Source",
+finalmodel2,"finalmodel2/Voltage and current double closed loop",SubSystem,"Voltage and current double closed loop","","",
+finalmodel2,"finalmodel2/Voltage and current double closed loop/Constant",Constant,"Constant","","",
+finalmodel2,"finalmodel2/Voltage and current double closed loop/From2",From,"From2","","",
+finalmodel2,"finalmodel2/Voltage and current double closed loop/From20",From,"From20","","",
+finalmodel2,"finalmodel2/Voltage and current double closed loop/Gain",Gain,"Gain","","",
+finalmodel2,"finalmodel2/Voltage and current double closed loop/Gain1",Gain,"Gain1","","",
+finalmodel2,"finalmodel2/Voltage and current double closed loop/Mux",Mux,"Mux","","",
+finalmodel2,"finalmodel2/Voltage and current double closed loop/PID Controller1",SubSystem,"PID Controller1","PID 1dof","slpidlib/PID Controller",
+finalmodel2,"finalmodel2/Voltage and current double closed loop/PID Controller4",SubSystem,"PID Controller4","PID 1dof","slpidlib/PID Controller",
+finalmodel2,"finalmodel2/Voltage and current double closed loop/WC",Gain,"WC","","",
+finalmodel2,"finalmodel2/Voltage and current double closed loop/WL",Gain,"WL","","",
+finalmodel2,"finalmodel2/Voltage and current double closed loop/dq0 to abc1",SubSystem,"dq0 to abc1","dq0 to abc Transformation","spsdq0toabcLib/dq0 to abc",
+finalmodel2,"finalmodel2/Vpcc_ToWS",ToWorkspace,"Vpcc_ToWS","","",
+finalmodel2,"finalmodel2/abc to dq",SubSystem,"abc to dq","abc to dq0 Transformation","spsabctodq0Lib/abc to dq0",
+finalmodel2,"finalmodel2/abc to dq1",SubSystem,"abc to dq1","abc to dq0 Transformation","spsabctodq0Lib/abc to dq0",
+finalmodel2,"finalmodel2/abc to dq2",SubSystem,"abc to dq2","abc to dq0 Transformation","spsabctodq0Lib/abc to dq0",
+finalmodel2,"finalmodel2/abc to dq3",SubSystem,"abc to dq3","abc to dq0 Transformation","spsabctodq0Lib/abc to dq0",
+finalmodel2,"finalmodel2/f_ref1",Constant,"f_ref1","","",
+finalmodel2,"finalmodel2/f_ref5",Constant,"f_ref5","","",
+finalmodel2,"finalmodel2/f_vsg_ToWS",ToWorkspace,"f_vsg_ToWS","","",
+finalmodel2,"finalmodel2/powergui_auto",SubSystem,"powergui_auto","PSB option menu block","spspowerguiLib/powergui",
+finalmodel3,"finalmodel3/13.8 KV//230 KV
+5.86 %Z",SubSystem,"13.8 KV/230 KV
+5.86 %Z","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+finalmodel3,"finalmodel3/16.5 KV//230 KV
+5.76 %Z     ",SubSystem,"16.5 KV/230 KV
+5.76 %Z     ","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+finalmodel3,"finalmodel3/18KV//230KV
+6.25 %Z",SubSystem,"18KV/230KV
+6.25 %Z","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+finalmodel3,"finalmodel3/Amplitiude Detector",SubSystem,"Amplitiude Detector","","",
+finalmodel3,"finalmodel3/Amplitiude Detector/Constant8",Constant,"Constant8","","",
+finalmodel3,"finalmodel3/Amplitiude Detector/Constant9",Constant,"Constant9","","",
+finalmodel3,"finalmodel3/Amplitiude Detector/Varying Lowpass Filter",SubSystem,"Varying Lowpass Filter","Varying Lowpass Filter","cstblocks/Linear Parameter Varying/Varying Lowpass Filter",
+finalmodel3,"finalmodel3/Bus_1
+16.5 KV",SubSystem,"Bus_1
+16.5 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Bus_2
+18 KV",SubSystem,"Bus_2
+18 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Bus_3
+13.8 KV",SubSystem,"Bus_3
+13.8 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Bus_4
+230 KV",SubSystem,"Bus_4
+230 KV","","",
+finalmodel3,"finalmodel3/Bus_4
+230 KV/Three-Phase
+V-I Measurement1",SubSystem,"Three-Phase
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Bus_4
+230 KV/Three-Phase
+V-I Measurement3",SubSystem,"Three-Phase
+V-I Measurement3","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Bus_5
+230 KV",SubSystem,"Bus_5
+230 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Bus_6
+230 KV",SubSystem,"Bus_6
+230 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Bus_7
+230 KV",SubSystem,"Bus_7
+230 KV","","",
+finalmodel3,"finalmodel3/Bus_7
+230 KV/Three-Phase
+V-I Measurement1",SubSystem,"Three-Phase
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Bus_7
+230 KV/Three-Phase
+V-I Measurement3",SubSystem,"Three-Phase
+V-I Measurement3","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Bus_8
+230 KV",SubSystem,"Bus_8
+230 KV","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Bus_9
+230 KV",SubSystem,"Bus_9
+230 KV","","",
+finalmodel3,"finalmodel3/Bus_9
+230 KV/Three-Phase
+V-I Measurement1",SubSystem,"Three-Phase
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Bus_9
+230 KV/Three-Phase
+V-I Measurement3",SubSystem,"Three-Phase
+V-I Measurement3","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Constant",Constant,"Constant","","",
+finalmodel3,"finalmodel3/Constant1",Constant,"Constant1","","",
+finalmodel3,"finalmodel3/Constant2",Constant,"Constant2","","",
+finalmodel3,"finalmodel3/Constant3",Constant,"Constant3","","",
+finalmodel3,"finalmodel3/Constant4",Constant,"Constant4","","",
+finalmodel3,"finalmodel3/Constant5",Constant,"Constant5","","",
+finalmodel3,"finalmodel3/Controller",SubSystem,"Controller","","",
+finalmodel3,"finalmodel3/Controller/Constant",Constant,"Constant","","",
+finalmodel3,"finalmodel3/Controller/Constant1",Constant,"Constant1","","",
+finalmodel3,"finalmodel3/Controller/Constant2",Constant,"Constant2","","",
+finalmodel3,"finalmodel3/Controller/Constant3",Constant,"Constant3","","",
+finalmodel3,"finalmodel3/Controller/Constant4",Constant,"Constant4","","",
+finalmodel3,"finalmodel3/Controller/Formulas",SubSystem,"Formulas","","",
+finalmodel3,"finalmodel3/Controller/Formulas/Constant1",Constant,"Constant1","","",
+finalmodel3,"finalmodel3/Controller/Formulas/Constant2",Constant,"Constant2","","",
+finalmodel3,"finalmodel3/Controller/Formulas/Constant3",Constant,"Constant3","","",
+finalmodel3,"finalmodel3/Controller/Formulas/Constant4",Constant,"Constant4","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From",From,"From","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From1",From,"From1","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From10",From,"From10","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From13",From,"From13","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From14",From,"From14","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From15",From,"From15","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From16",From,"From16","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From17",From,"From17","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From2",From,"From2","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From3",From,"From3","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From4",From,"From4","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From5",From,"From5","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From6",From,"From6","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From7",From,"From7","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From8",From,"From8","","",
+finalmodel3,"finalmodel3/Controller/Formulas/From9",From,"From9","","",
+finalmodel3,"finalmodel3/Controller/Formulas/Gain1",Gain,"Gain1","","",
+finalmodel3,"finalmodel3/Controller/Formulas/Goto",Goto,"Goto","","",
+finalmodel3,"finalmodel3/Controller/Formulas/Goto1",Goto,"Goto1","","",
+finalmodel3,"finalmodel3/Controller/Formulas/Goto2",Goto,"Goto2","","",
+finalmodel3,"finalmodel3/Controller/Formulas/Goto3",Goto,"Goto3","","",
+finalmodel3,"finalmodel3/Controller/Formulas/Goto4",Goto,"Goto4","","",
+finalmodel3,"finalmodel3/Controller/Formulas/Goto5",Goto,"Goto5","","",
+finalmodel3,"finalmodel3/Controller/Gain",Gain,"Gain","","",
+finalmodel3,"finalmodel3/Controller/Gain1",Gain,"Gain1","","",
+finalmodel3,"finalmodel3/Controller/Gain2",Gain,"Gain2","","",
+finalmodel3,"finalmodel3/Controller/Gain3",Gain,"Gain3","","",
+finalmodel3,"finalmodel3/Controller/Gain4",Gain,"Gain4","","",
+finalmodel3,"finalmodel3/Controller/Gain5",Gain,"Gain5","","",
+finalmodel3,"finalmodel3/Controller/L , R",SubSystem,"L , R","Transfer Function with Initial States","simulink_extras/Additional
+Linear/Transfer Fcn
+(with initial states)",
+finalmodel3,"finalmodel3/Controller/PI Controller",SubSystem,"PI Controller","PID 1dof","slpidlib/PID Controller",
+finalmodel3,"finalmodel3/Controller/Transfer Fcn
+(with initial states)",SubSystem,"Transfer Fcn
+(with initial states)","Transfer Function with Initial States","simulink_extras/Additional
+Linear/Transfer Fcn
+(with initial states)",
+finalmodel3,"finalmodel3/Controller/Transfer Fcn
+(with initial states)1",SubSystem,"Transfer Fcn
+(with initial states)1","Transfer Function with Initial States","simulink_extras/Additional
+Linear/Transfer Fcn
+(with initial states)",
+finalmodel3,"finalmodel3/Controller/Transfer Fcn
+(with initial states)3",SubSystem,"Transfer Fcn
+(with initial states)3","Transfer Function with Initial States","simulink_extras/Additional
+Linear/Transfer Fcn
+(with initial states)",
+finalmodel3,"finalmodel3/Controller/Transfer Fcn
+(with initial states)4",SubSystem,"Transfer Fcn
+(with initial states)4","Transfer Function with Initial States","simulink_extras/Additional
+Linear/Transfer Fcn
+(with initial states)",
+finalmodel3,"finalmodel3/From1",From,"From1","","",
+finalmodel3,"finalmodel3/From10",From,"From10","","",
+finalmodel3,"finalmodel3/From11",From,"From11","","",
+finalmodel3,"finalmodel3/From12",From,"From12","","",
+finalmodel3,"finalmodel3/From13",From,"From13","","",
+finalmodel3,"finalmodel3/From14",From,"From14","","",
+finalmodel3,"finalmodel3/From15",From,"From15","","",
+finalmodel3,"finalmodel3/From17",From,"From17","","",
+finalmodel3,"finalmodel3/From18",From,"From18","","",
+finalmodel3,"finalmodel3/From20",From,"From20","","",
+finalmodel3,"finalmodel3/From21",From,"From21","","",
+finalmodel3,"finalmodel3/From22",From,"From22","","",
+finalmodel3,"finalmodel3/From23",From,"From23","","",
+finalmodel3,"finalmodel3/From24",From,"From24","","",
+finalmodel3,"finalmodel3/From25",From,"From25","","",
+finalmodel3,"finalmodel3/From26",From,"From26","","",
+finalmodel3,"finalmodel3/From27",From,"From27","","",
+finalmodel3,"finalmodel3/From28",From,"From28","","",
+finalmodel3,"finalmodel3/From29",From,"From29","","",
+finalmodel3,"finalmodel3/From3",From,"From3","","",
+finalmodel3,"finalmodel3/From30",From,"From30","","",
+finalmodel3,"finalmodel3/From31",From,"From31","","",
+finalmodel3,"finalmodel3/From32",From,"From32","","",
+finalmodel3,"finalmodel3/From33",From,"From33","","",
+finalmodel3,"finalmodel3/From34",From,"From34","","",
+finalmodel3,"finalmodel3/From7",From,"From7","","",
+finalmodel3,"finalmodel3/From8",From,"From8","","",
+finalmodel3,"finalmodel3/From9",From,"From9","","",
+finalmodel3,"finalmodel3/G1",SubSystem,"G1","","",
+finalmodel3,"finalmodel3/G1/From1",From,"From1","","",
+finalmodel3,"finalmodel3/G1/G1",SubSystem,"G1","Synchronous Machine","spsSynchronousMachinepuStandardLib/Synchronous Machine
+pu Standard",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators",SubSystem,"M1: Turbine & Regulators","","",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/EXCITATION1",SubSystem,"EXCITATION1","Excitation System","spsExcitationSystemLib/Excitation System",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/Goto",Goto,"Goto","","",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/Goto1",Goto,"Goto1","","",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/Goto2",Goto,"Goto2","","",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/Goto3",Goto,"Goto3","","",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/Goto4",Goto,"Goto4","","",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/Goto5",Goto,"Goto5","","",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/Goto6",Goto,"Goto6","","",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/Goto7",Goto,"Goto7","","",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/Multi-Band
+Power System Stabilizer",SubSystem,"Multi-Band
+Power System Stabilizer","Multi-Band Power System Stabilizer ","spsMultiBandPowerSystemStabilizerLib/Multi-Band
+Power System Stabilizer",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/PSS model3",Constant,"PSS model3","","",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/PSS model4",Constant,"PSS model4","","",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/Pm1_G1_log",ToWorkspace,"Pm1_G1_log","","",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/STG1",SubSystem,"STG1","Steam Turbine and Governor","spsSteamTurbineandGovernorLib/Steam Turbine
+and Governor",
+finalmodel3,"finalmodel3/G1/M1: Turbine & Regulators/wref",Constant,"wref","","",
+finalmodel3,"finalmodel3/G1/Pref1",Constant,"Pref1","","",
+finalmodel3,"finalmodel3/G1/Vref1",Constant,"Vref1","","",
+finalmodel3,"finalmodel3/G3",SubSystem,"G3","","",
+finalmodel3,"finalmodel3/G3/From1",From,"From1","","",
+finalmodel3,"finalmodel3/G3/G3",SubSystem,"G3","Synchronous Machine","spsSynchronousMachinepuStandardLib/Synchronous Machine
+pu Standard",
+finalmodel3,"finalmodel3/G3/Gain",Gain,"Gain","","",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators",SubSystem,"M1: Turbine & Regulators","","",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/EXCITATION1",SubSystem,"EXCITATION1","Excitation System","spsExcitationSystemLib/Excitation System",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/Goto",Goto,"Goto","","",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/Goto1",Goto,"Goto1","","",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/Goto2",Goto,"Goto2","","",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/Goto3",Goto,"Goto3","","",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/Goto4",Goto,"Goto4","","",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/Goto5",Goto,"Goto5","","",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/Goto6",Goto,"Goto6","","",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/Goto7",Goto,"Goto7","","",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/Multi-Band
+Power System Stabilizer",SubSystem,"Multi-Band
+Power System Stabilizer","Multi-Band Power System Stabilizer ","spsMultiBandPowerSystemStabilizerLib/Multi-Band
+Power System Stabilizer",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/PSS model3",Constant,"PSS model3","","",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/PSS model4",Constant,"PSS model4","","",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/Pm3_log",ToWorkspace,"Pm3_log","","",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/STG1",SubSystem,"STG1","Steam Turbine and Governor","spsSteamTurbineandGovernorLib/Steam Turbine
+and Governor",
+finalmodel3,"finalmodel3/G3/M1: Turbine & Regulators/wref",Constant,"wref","","",
+finalmodel3,"finalmodel3/G3/Pref3",Constant,"Pref3","","",
+finalmodel3,"finalmodel3/G3/To Workspace",ToWorkspace,"To Workspace","","",
+finalmodel3,"finalmodel3/G3/To Workspace1",ToWorkspace,"To Workspace1","","",
+finalmodel3,"finalmodel3/G3/Vref3",Constant,"Vref3","","",
+finalmodel3,"finalmodel3/Gain",Gain,"Gain","","",
+finalmodel3,"finalmodel3/Gain1",Gain,"Gain1","","",
+finalmodel3,"finalmodel3/Gain2",Gain,"Gain2","","",
+finalmodel3,"finalmodel3/Gain3",Gain,"Gain3","","",
+finalmodel3,"finalmodel3/Gain7",Gain,"Gain7","","",
+finalmodel3,"finalmodel3/Goto",Goto,"Goto","","",
+finalmodel3,"finalmodel3/Goto1",Goto,"Goto1","","",
+finalmodel3,"finalmodel3/Goto10",Goto,"Goto10","","",
+finalmodel3,"finalmodel3/Goto11",Goto,"Goto11","","",
+finalmodel3,"finalmodel3/Goto12",Goto,"Goto12","","",
+finalmodel3,"finalmodel3/Goto13",Goto,"Goto13","","",
+finalmodel3,"finalmodel3/Goto14",Goto,"Goto14","","",
+finalmodel3,"finalmodel3/Goto15",Goto,"Goto15","","",
+finalmodel3,"finalmodel3/Goto16",Goto,"Goto16","","",
+finalmodel3,"finalmodel3/Goto17",Goto,"Goto17","","",
+finalmodel3,"finalmodel3/Goto2",Goto,"Goto2","","",
+finalmodel3,"finalmodel3/Goto5",Goto,"Goto5","","",
+finalmodel3,"finalmodel3/Goto8",Goto,"Goto8","","",
+finalmodel3,"finalmodel3/Goto9",Goto,"Goto9","","",
+finalmodel3,"finalmodel3/Ilabc",Goto,"Ilabc","","",
+finalmodel3,"finalmodel3/Inverter Side
+V-I Measurement1",SubSystem,"Inverter Side
+V-I Measurement1","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Inverter Side
+V-I Measurement2",SubSystem,"Inverter Side
+V-I Measurement2","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/Ipcc_ToWS",ToWorkspace,"Ipcc_ToWS","","",
+finalmodel3,"finalmodel3/Machine
+Signals",SubSystem,"Machine
+Signals","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From",From,"From","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From1",From,"From1","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From10",From,"From10","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From11",From,"From11","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From12",From,"From12","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From14",From,"From14","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From15",From,"From15","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From16",From,"From16","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From19",From,"From19","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From2",From,"From2","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From20",From,"From20","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From21",From,"From21","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From22",From,"From22","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From24",From,"From24","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From25",From,"From25","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From26",From,"From26","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From3",From,"From3","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From4",From,"From4","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From5",From,"From5","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From6",From,"From6","","",
+finalmodel3,"finalmodel3/Machine
+Signals/From8",From,"From8","","",
+finalmodel3,"finalmodel3/Machine
+Signals/Mux1",Mux,"Mux1","","",
+finalmodel3,"finalmodel3/Machine
+Signals/Mux2",Mux,"Mux2","","",
+finalmodel3,"finalmodel3/Machine
+Signals/Mux3",Mux,"Mux3","","",
+finalmodel3,"finalmodel3/Machine
+Signals/Mux4",Mux,"Mux4","","",
+finalmodel3,"finalmodel3/Machine
+Signals/Mux5",Mux,"Mux5","","",
+finalmodel3,"finalmodel3/Machine
+Signals/Mux6",Mux,"Mux6","","",
+finalmodel3,"finalmodel3/Machine
+Signals/Mux8",Mux,"Mux8","","",
+finalmodel3,"finalmodel3/Machine
+Signals/Pref2",Constant,"Pref2","","",
+finalmodel3,"finalmodel3/Machine
+Signals/W1",ToWorkspace,"W1","","",
+finalmodel3,"finalmodel3/Machine
+Signals/W2",ToWorkspace,"W2","","",
+finalmodel3,"finalmodel3/Machine
+Signals/W3",ToWorkspace,"W3","","",
+finalmodel3,"finalmodel3/Machine
+Signals/W4",ToWorkspace,"W4","","",
+finalmodel3,"finalmodel3/Machine
+Signals/W5",ToWorkspace,"W5","","",
+finalmodel3,"finalmodel3/Machine
+Signals/W6",ToWorkspace,"W6","","",
+finalmodel3,"finalmodel3/Machine
+Signals/W7",ToWorkspace,"W7","","",
+finalmodel3,"finalmodel3/Machine
+Signals/W9",ToWorkspace,"W9","","",
+finalmodel3,"finalmodel3/Mux3",Mux,"Mux3","","",
+finalmodel3,"finalmodel3/Mux4",Mux,"Mux4","","",
+finalmodel3,"finalmodel3/Mux5",Mux,"Mux5","","",
+finalmodel3,"finalmodel3/Mux6",Mux,"Mux6","","",
+finalmodel3,"finalmodel3/Mux7",Mux,"Mux7","","",
+finalmodel3,"finalmodel3/Normalizer",Gain,"Normalizer","","",
+finalmodel3,"finalmodel3/PCC_VI_Meas",SubSystem,"PCC_VI_Meas","Three-Phase VI Measurement","spsThreePhaseVIMeasurementLib/Three-Phase
+V-I Measurement",
+finalmodel3,"finalmodel3/PSS model",Constant,"PSS model","","",
+finalmodel3,"finalmodel3/Power
+(3ph, Instantaneous)",SubSystem,"Power
+(3ph, Instantaneous)","Power (3ph, Instantaneous)","spsPower3phInstantaneousLib/Power
+(3ph, Instantaneous)",
+finalmodel3,"finalmodel3/THD",SubSystem,"THD","THD","spsTHDLib/THD",
+finalmodel3,"finalmodel3/Three-Phase
+Transformer
+(Two Windings)",SubSystem,"Three-Phase
+Transformer
+(Two Windings)","Three-Phase Transformer (Two Windings)","spsThreePhaseTransformerTwoWindingsLib/Three-Phase
+Transformer
+(Two Windings)",
+finalmodel3,"finalmodel3/Three-Phase Breaker",SubSystem,"Three-Phase Breaker","Three-Phase Breaker","spsThreePhaseBreakerLib/Three-Phase Breaker",
+finalmodel3,"finalmodel3/Universal Bridge",SubSystem,"Universal Bridge","Universal Bridge","spsUniversalBridgeLib/Universal Bridge",
+finalmodel3,"finalmodel3/Vabc",Goto,"Vabc","","",
+finalmodel3,"finalmodel3/Vabc5_From",From,"Vabc5_From","","",
+finalmodel3,"finalmodel3/Vabc5_log",ToWorkspace,"Vabc5_log","","",
+finalmodel3,"finalmodel3/Vdclink//2",SubSystem,"Vdclink/2","DC Voltage Source","spsDCVoltageSourceLib/DC Voltage Source",
+finalmodel3,"finalmodel3/Vdclink//2.",SubSystem,"Vdclink/2.","DC Voltage Source","spsDCVoltageSourceLib/DC Voltage Source",
+finalmodel3,"finalmodel3/Vpcc_ToWS",ToWorkspace,"Vpcc_ToWS","","",
+finalmodel3,"finalmodel3/powergui_auto",SubSystem,"powergui_auto","PSB option menu block","spspowerguiLib/powergui",

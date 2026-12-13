@@ -1,0 +1,17 @@
+﻿model,scenario,reported_status,classification,criteria,gfl_loss_of_sync,validity
+Model 0 (All-SG),S1_LoadStep_30MW,Stable,Stable and settled - estimator/default validation required,No raw trajectory validation; 25 s and zeta conditions reviewed,Not applicable,EVIDENCE LIMITED
+Model 1 (GFL PV),S1_LoadStep_30MW,Stable,Stable; settling validity requires raw data,No raw trajectory validation; 25 s and zeta conditions reviewed,Applicable only to Model 1,EVIDENCE LIMITED
+Model 2 (RoCoF-VSG),S1_LoadStep_30MW,Stable,Stable but poorly damped,No raw trajectory validation; 25 s and zeta conditions reviewed,Not applicable,EVIDENCE LIMITED
+Model 3 (Synchronverter),S1_LoadStep_30MW,Stable,Stable; settling validity requires raw data,No raw trajectory validation; 25 s and zeta conditions reviewed,Not applicable,EVIDENCE LIMITED
+Model 0 (All-SG),S2_LoadShed_45MW,Stable,Stable and settled - estimator/default validation required,No raw trajectory validation; 25 s and zeta conditions reviewed,Not applicable,EVIDENCE LIMITED
+Model 1 (GFL PV),S2_LoadShed_45MW,Stable,Stable; settling validity requires raw data,No raw trajectory validation; 25 s and zeta conditions reviewed,Applicable only to Model 1,EVIDENCE LIMITED
+Model 2 (RoCoF-VSG),S2_LoadShed_45MW,Stable,Stable but poorly damped,No raw trajectory validation; 25 s and zeta conditions reviewed,Not applicable,EVIDENCE LIMITED
+Model 3 (Synchronverter),S2_LoadShed_45MW,Stable,Stable; settling validity requires raw data,No raw trajectory validation; 25 s and zeta conditions reviewed,Not applicable,EVIDENCE LIMITED
+Model 0 (All-SG),S3_WeakGrid_30MW,Stable,Stable and settled - estimator/default validation required,No raw trajectory validation; 25 s and zeta conditions reviewed,Not applicable,EVIDENCE LIMITED
+Model 1 (GFL PV),S3_WeakGrid_30MW,Unstable,Loss of synchronism/divergent,No raw trajectory validation; 25 s and zeta conditions reviewed,Applicable only to Model 1,EVIDENCE LIMITED
+Model 2 (RoCoF-VSG),S3_WeakGrid_30MW,Stable,Stable and settled - estimator/default validation required,No raw trajectory validation; 25 s and zeta conditions reviewed,Not applicable,EVIDENCE LIMITED
+Model 3 (Synchronverter),S3_WeakGrid_30MW,Stable,Stable but poorly damped,No raw trajectory validation; 25 s and zeta conditions reviewed,Not applicable,EVIDENCE LIMITED
+Model 0 (All-SG),S4_HighRES_100MVA,Stable,Stable and settled - estimator/default validation required,No raw trajectory validation; 25 s and zeta conditions reviewed,Not applicable,EVIDENCE LIMITED
+Model 1 (GFL PV),S4_HighRES_100MVA,Unstable,Loss of synchronism/divergent,No raw trajectory validation; 25 s and zeta conditions reviewed,Applicable only to Model 1,EVIDENCE LIMITED
+Model 2 (RoCoF-VSG),S4_HighRES_100MVA,Stable,Stable; settling validity requires raw data,No raw trajectory validation; 25 s and zeta conditions reviewed,Not applicable,EVIDENCE LIMITED
+Model 3 (Synchronverter),S4_HighRES_100MVA,Stable,Stable and settled - estimator/default validation required,No raw trajectory validation; 25 s and zeta conditions reviewed,Not applicable,EVIDENCE LIMITED

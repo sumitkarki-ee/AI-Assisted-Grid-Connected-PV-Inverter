@@ -1,0 +1,49 @@
+Model,G3ParentSID,XmlFile,SrcSID,SrcBlockName,SrcBlockType,SrcPortClass,SrcPortNumber,DstSID,DstBlockName,DstBlockType,DstPortClass,DstPortNumber,SignalName,EdgeKind,IsElectricalConnection
+WSCC01,555,simulink/systems/system_555.xml,593,Vref3,Constant,out,1,558,M1: Turbine & Regulators,SubSystem,in,3,,Line,NO
+WSCC01,555,simulink/systems/system_555.xml,557,G3,Reference,out,1,558,M1: Turbine & Regulators,SubSystem,in,1,,Line,NO
+WSCC01,555,simulink/systems/system_555.xml,558,M1: Turbine & Regulators,SubSystem,out,2,557,G3,Reference,in,2,,Line,NO
+WSCC01,555,simulink/systems/system_555.xml,558,M1: Turbine & Regulators,SubSystem,out,1,557,G3,Reference,in,1,,Line,NO
+WSCC01,555,simulink/systems/system_555.xml,556,From1,From,out,1,558,M1: Turbine & Regulators,SubSystem,in,4,,Line,NO
+WSCC01,555,simulink/systems/system_555.xml,592,Pref3,Constant,out,1,558,M1: Turbine & Regulators,SubSystem,in,2,,Line,NO
+WSCC01,555,simulink/systems/system_555.xml,596,C,PMIOPort,rconn,1,557,G3,Reference,rconn,3,,Line,YES
+WSCC01,555,simulink/systems/system_555.xml,595,B,PMIOPort,rconn,1,557,G3,Reference,rconn,2,,Line,YES
+WSCC01,555,simulink/systems/system_555.xml,594,A,PMIOPort,rconn,1,557,G3,Reference,rconn,1,,Line,YES
+finalmodel1,555,simulink/systems/system_555.xml,593,Vref3,Constant,out,1,558,M1: Turbine & Regulators,SubSystem,in,3,,Line,NO
+finalmodel1,555,simulink/systems/system_555.xml,557,G3,Reference,out,1,713,Bus Selector,BusSelector,in,1,,Branch,NO
+finalmodel1,555,simulink/systems/system_555.xml,557,G3,Reference,out,1,558,M1: Turbine & Regulators,SubSystem,in,1,,Branch,NO
+finalmodel1,555,simulink/systems/system_555.xml,558,M1: Turbine & Regulators,SubSystem,out,2,557,G3,Reference,in,2,,Line,NO
+finalmodel1,555,simulink/systems/system_555.xml,558,M1: Turbine & Regulators,SubSystem,out,1,557,G3,Reference,in,1,,Line,NO
+finalmodel1,555,simulink/systems/system_555.xml,556,From1,From,out,1,558,M1: Turbine & Regulators,SubSystem,in,4,,Line,NO
+finalmodel1,555,simulink/systems/system_555.xml,592,Pref3,Constant,out,1,558,M1: Turbine & Regulators,SubSystem,in,2,,Line,NO
+finalmodel1,555,simulink/systems/system_555.xml,596,C,PMIOPort,rconn,1,557,G3,Reference,rconn,3,,Line,YES
+finalmodel1,555,simulink/systems/system_555.xml,595,B,PMIOPort,rconn,1,557,G3,Reference,rconn,2,,Line,YES
+finalmodel1,555,simulink/systems/system_555.xml,594,A,PMIOPort,rconn,1,557,G3,Reference,rconn,1,,Line,YES
+finalmodel1,555,simulink/systems/system_555.xml,884,Gain,Gain,out,1,885,To Workspace1,ToWorkspace,in,1,,Line,NO
+finalmodel1,555,simulink/systems/system_555.xml,713,Bus Selector,BusSelector,out,1,708,To Workspace,ToWorkspace,in,1,<Electrical power  Pe (pu)>,Line,NO
+finalmodel1,555,simulink/systems/system_555.xml,713,Bus Selector,BusSelector,out,2,884,Gain,Gain,in,1,<Rotor speed  wm  (pu)>,Line,NO
+finalmodel2,555,simulink/systems/system_555.xml,593,Vref3,Constant,out,1,558,M1: Turbine & Regulators,SubSystem,in,3,,Line,NO
+finalmodel2,555,simulink/systems/system_555.xml,557,G3,Reference,out,1,713,Bus Selector,BusSelector,in,1,,Branch,NO
+finalmodel2,555,simulink/systems/system_555.xml,557,G3,Reference,out,1,558,M1: Turbine & Regulators,SubSystem,in,1,,Branch,NO
+finalmodel2,555,simulink/systems/system_555.xml,558,M1: Turbine & Regulators,SubSystem,out,2,557,G3,Reference,in,2,,Line,NO
+finalmodel2,555,simulink/systems/system_555.xml,558,M1: Turbine & Regulators,SubSystem,out,1,557,G3,Reference,in,1,,Line,NO
+finalmodel2,555,simulink/systems/system_555.xml,556,From1,From,out,1,558,M1: Turbine & Regulators,SubSystem,in,4,,Line,NO
+finalmodel2,555,simulink/systems/system_555.xml,592,Pref3,Constant,out,1,558,M1: Turbine & Regulators,SubSystem,in,2,,Line,NO
+finalmodel2,555,simulink/systems/system_555.xml,596,C,PMIOPort,rconn,1,557,G3,Reference,rconn,3,,Line,YES
+finalmodel2,555,simulink/systems/system_555.xml,595,B,PMIOPort,rconn,1,557,G3,Reference,rconn,2,,Line,YES
+finalmodel2,555,simulink/systems/system_555.xml,594,A,PMIOPort,rconn,1,557,G3,Reference,rconn,1,,Line,YES
+finalmodel2,555,simulink/systems/system_555.xml,884,Gain,Gain,out,1,885,To Workspace1,ToWorkspace,in,1,,Line,NO
+finalmodel2,555,simulink/systems/system_555.xml,713,Bus Selector,BusSelector,out,1,708,To Workspace,ToWorkspace,in,1,<Electrical power  Pe (pu)>,Line,NO
+finalmodel2,555,simulink/systems/system_555.xml,713,Bus Selector,BusSelector,out,2,884,Gain,Gain,in,1,<Rotor speed  wm  (pu)>,Line,NO
+finalmodel3,555,simulink/systems/system_555.xml,593,Vref3,Constant,out,1,558,M1: Turbine & Regulators,SubSystem,in,3,,Line,NO
+finalmodel3,555,simulink/systems/system_555.xml,557,G3,Reference,out,1,713,Bus Selector,BusSelector,in,1,,Branch,NO
+finalmodel3,555,simulink/systems/system_555.xml,557,G3,Reference,out,1,558,M1: Turbine & Regulators,SubSystem,in,1,,Branch,NO
+finalmodel3,555,simulink/systems/system_555.xml,558,M1: Turbine & Regulators,SubSystem,out,2,557,G3,Reference,in,2,,Line,NO
+finalmodel3,555,simulink/systems/system_555.xml,558,M1: Turbine & Regulators,SubSystem,out,1,557,G3,Reference,in,1,,Line,NO
+finalmodel3,555,simulink/systems/system_555.xml,556,From1,From,out,1,558,M1: Turbine & Regulators,SubSystem,in,4,,Line,NO
+finalmodel3,555,simulink/systems/system_555.xml,592,Pref3,Constant,out,1,558,M1: Turbine & Regulators,SubSystem,in,2,,Line,NO
+finalmodel3,555,simulink/systems/system_555.xml,596,C,PMIOPort,rconn,1,557,G3,Reference,rconn,3,,Line,YES
+finalmodel3,555,simulink/systems/system_555.xml,595,B,PMIOPort,rconn,1,557,G3,Reference,rconn,2,,Line,YES
+finalmodel3,555,simulink/systems/system_555.xml,594,A,PMIOPort,rconn,1,557,G3,Reference,rconn,1,,Line,YES
+finalmodel3,555,simulink/systems/system_555.xml,884,Gain,Gain,out,1,885,To Workspace1,ToWorkspace,in,1,,Line,NO
+finalmodel3,555,simulink/systems/system_555.xml,713,Bus Selector,BusSelector,out,1,708,To Workspace,ToWorkspace,in,1,<Electrical power  Pe (pu)>,Line,NO
+finalmodel3,555,simulink/systems/system_555.xml,713,Bus Selector,BusSelector,out,2,884,Gain,Gain,in,1,<Rotor speed  wm  (pu)>,Line,NO

@@ -1,0 +1,57 @@
+IEEE STAGE 1C - READ-ONLY CONNECTION AND MEASUREMENT AUDIT
+Generated: 2026-12-10 22:16:10
+Repository: D:\Projects\final year project
+No model was loaded, simulated, modified, or saved.
+ 
+MODEL: WSCC01
+  Blocks: 243 | line records: 323
+  G3 machine blocks found: 1
+  G3 parent subsystem SIDs: 555
+  Bus 3 measurement SIDs: 9
+  G3/BUS3 STATUS: G3 MACHINE SUBSYSTEM CONNECTOR IS DIRECTLY WIRED TO BUS 3 V-I MEASUREMENT
+    ROOT LINK: 555#lconn:1 -> 9#rconn:1 (signal label: )
+    ROOT LINK: 555#lconn:2 -> 9#rconn:2 (signal label: )
+    ROOT LINK: 555#lconn:3 -> 9#rconn:3 (signal label: )
+  Frequency/power logging candidates: 2
+  Converter/controller candidates: 0
+ 
+MODEL: finalmodel1
+  Blocks: 456 | line records: 549
+  G3 machine blocks found: 1
+  G3 parent subsystem SIDs: 555
+  Bus 3 measurement SIDs: 9
+  G3/BUS3 STATUS: G3 MACHINE SUBSYSTEM CONNECTOR IS DIRECTLY WIRED TO BUS 3 V-I MEASUREMENT
+    ROOT LINK: 555#lconn:1 -> 9#rconn:1 (signal label: )
+    ROOT LINK: 555#lconn:2 -> 9#rconn:2 (signal label: )
+    ROOT LINK: 555#lconn:3 -> 9#rconn:3 (signal label: )
+  Frequency/power logging candidates: 2
+  Converter/controller candidates: 4
+ 
+MODEL: finalmodel2
+  Blocks: 398 | line records: 505
+  G3 machine blocks found: 1
+  G3 parent subsystem SIDs: 555
+  Bus 3 measurement SIDs: 9
+  G3/BUS3 STATUS: G3 MACHINE SUBSYSTEM CONNECTOR IS DIRECTLY WIRED TO BUS 3 V-I MEASUREMENT
+    ROOT LINK: 555#lconn:1 -> 9#rconn:1 (signal label: )
+    ROOT LINK: 555#lconn:2 -> 9#rconn:2 (signal label: )
+    ROOT LINK: 555#lconn:3 -> 9#rconn:3 (signal label: )
+  Frequency/power logging candidates: 2
+  Converter/controller candidates: 10
+ 
+MODEL: finalmodel3
+  Blocks: 417 | line records: 508
+  G3 machine blocks found: 1
+  G3 parent subsystem SIDs: 555
+  Bus 3 measurement SIDs: 9
+  G3/BUS3 STATUS: G3 MACHINE SUBSYSTEM CONNECTOR IS DIRECTLY WIRED TO BUS 3 V-I MEASUREMENT
+    ROOT LINK: 555#lconn:1 -> 9#rconn:1 (signal label: )
+    ROOT LINK: 555#lconn:2 -> 9#rconn:2 (signal label: )
+    ROOT LINK: 555#lconn:3 -> 9#rconn:3 (signal label: )
+  Frequency/power logging candidates: 2
+  Converter/controller candidates: 5
+ 
+IMPORTANT INTERPRETATION
+A direct G3-subsystem-to-Bus3-measurement connector match is structural evidence that the G3 branch remains connected at Bus 3.
+This is not yet an instruction to delete G3. The inverter terminal and its transformer/filter path must first be identified so the replacement topology can be rewired without leaving an open network or shorting incompatible voltage levels.
+This audit does not modify any SLX model. It is safe to run before the subsequent programmatic repair stage.

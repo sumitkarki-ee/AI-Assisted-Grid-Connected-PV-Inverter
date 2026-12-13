@@ -1,0 +1,50 @@
+
+MACHINE: WSCC01/G1/G1
+  BP Qmin = -Inf
+  BP Qmax = Inf
+
+MACHINE: WSCC01/G2/G2
+  BP Qmin = -Inf
+  BP Qmax = Inf
+
+MACHINE: WSCC01/G3/G3
+  BP Qmin = -Inf
+  BP Qmax = Inf
+
+MACHINE: finalmodel1/G1/G1
+  BP Qmin = -Inf
+  BP Qmax = Inf
+
+MACHINE: finalmodel1/G3/G3
+  BP Qmin = -Inf
+  BP Qmax = Inf
+
+MACHINE: finalmodel2/G1/G1
+  BP Qmin = -Inf
+  BP Qmax = Inf
+
+MACHINE: finalmodel2/G3/G3
+  BP Qmin = -Inf
+  BP Qmax = Inf
+
+MACHINE: finalmodel3/G1/G1
+  BP Qmin = -Inf
+  BP Qmax = Inf
+
+MACHINE: finalmodel3/G3/G3
+  BP Qmin = -Inf
+  BP Qmax = Inf
+
+TRANSFORMER WSCC01/18KV//230KV\n 6.25 %Z: NOT FOUND
+
+TRANSFORMER finalmodel1/18KV//230KV\n 6.25 %Z: NOT FOUND
+
+TRANSFORMER finalmodel2/18KV//230KV\n 6.25 %Z: NOT FOUND
+
+TRANSFORMER finalmodel3/18KV//230KV\n 6.25 %Z: NOT FOUND
+
+TRANSFORMER: finalmodel1/Three-Phase Transformer (Two Windings)
+
+TRANSFORMER: finalmodel2/Three-Phase Transformer (Two Windings)
+
+TRANSFORMER: finalmodel3/Three-Phase Transformer (Two Windings)

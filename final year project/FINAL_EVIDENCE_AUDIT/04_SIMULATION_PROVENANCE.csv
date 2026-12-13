@@ -1,0 +1,17 @@
+﻿scenario,model,source_data,model_file,raw_time_series,rerun_available,execution_status,record_status
+S1_LoadStep_30MW,Model 0 (All-SG),results\reviewer_fixed_all_scenarios.csv,models/WSCC01.slx,MISSING,NO,MATLAB unavailable,Stable
+S1_LoadStep_30MW,Model 1 (GFL PV),results\reviewer_fixed_all_scenarios.csv,models/finalmodel1.slx,MISSING,NO,MATLAB unavailable,Stable
+S1_LoadStep_30MW,Model 2 (RoCoF-VSG),results\reviewer_fixed_all_scenarios.csv,models/finalmodel2.slx,MISSING,NO,MATLAB unavailable,Stable
+S1_LoadStep_30MW,Model 3 (Synchronverter),results\reviewer_fixed_all_scenarios.csv,models/finalmodel3.slx,MISSING,NO,MATLAB unavailable,Stable
+S2_LoadShed_45MW,Model 0 (All-SG),results\reviewer_fixed_all_scenarios.csv,models/WSCC01.slx,MISSING,NO,MATLAB unavailable,Stable
+S2_LoadShed_45MW,Model 1 (GFL PV),results\reviewer_fixed_all_scenarios.csv,models/finalmodel1.slx,MISSING,NO,MATLAB unavailable,Stable
+S2_LoadShed_45MW,Model 2 (RoCoF-VSG),results\reviewer_fixed_all_scenarios.csv,models/finalmodel2.slx,MISSING,NO,MATLAB unavailable,Stable
+S2_LoadShed_45MW,Model 3 (Synchronverter),results\reviewer_fixed_all_scenarios.csv,models/finalmodel3.slx,MISSING,NO,MATLAB unavailable,Stable
+S3_WeakGrid_30MW,Model 0 (All-SG),results\reviewer_fixed_all_scenarios.csv,models/WSCC01.slx,MISSING,NO,MATLAB unavailable,Stable
+S3_WeakGrid_30MW,Model 1 (GFL PV),results\reviewer_fixed_all_scenarios.csv,models/finalmodel1.slx,MISSING,NO,MATLAB unavailable,Unstable
+S3_WeakGrid_30MW,Model 2 (RoCoF-VSG),results\reviewer_fixed_all_scenarios.csv,models/finalmodel2.slx,MISSING,NO,MATLAB unavailable,Stable
+S3_WeakGrid_30MW,Model 3 (Synchronverter),results\reviewer_fixed_all_scenarios.csv,models/finalmodel3.slx,MISSING,NO,MATLAB unavailable,Stable
+S4_HighRES_100MVA,Model 0 (All-SG),results\reviewer_fixed_all_scenarios.csv,models/WSCC01.slx,MISSING,NO,MATLAB unavailable,Stable
+S4_HighRES_100MVA,Model 1 (GFL PV),results\reviewer_fixed_all_scenarios.csv,models/finalmodel1.slx,MISSING,NO,MATLAB unavailable,Unstable
+S4_HighRES_100MVA,Model 2 (RoCoF-VSG),results\reviewer_fixed_all_scenarios.csv,models/finalmodel2.slx,MISSING,NO,MATLAB unavailable,Stable
+S4_HighRES_100MVA,Model 3 (Synchronverter),results\reviewer_fixed_all_scenarios.csv,models/finalmodel3.slx,MISSING,NO,MATLAB unavailable,Stable

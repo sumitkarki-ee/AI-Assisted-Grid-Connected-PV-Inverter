@@ -1,0 +1,127 @@
+Model,BlockPath,VariableName,SaveFormat,SampleTime,SrcBlock,SrcPort
+WSCC01,WSCC01/G1/To Workspace,P_out,Timeseries,-1,WSCC01/G1/Bus
+Selector,1
+WSCC01,WSCC01/G1/To Workspace1,f_out,Timeseries,-1,WSCC01/G1/Gain,1
+WSCC01,WSCC01/Machine
+Signals/W1,Pa,Timeseries,1/60,WSCC01/Machine
+Signals/Mux2,1
+WSCC01,WSCC01/Machine
+Signals/W2,Pe,Timeseries,1/60,WSCC01/Machine
+Signals/Mux5,1
+WSCC01,WSCC01/Machine
+Signals/W3,DTH,Timeseries,1/60,WSCC01/Machine
+Signals/Mux1,1
+WSCC01,WSCC01/Machine
+Signals/W4,Vt,Timeseries,1/60,WSCC01/Machine
+Signals/Mux3,1
+WSCC01,WSCC01/Machine
+Signals/W5,PSS,Timeseries,1/60,WSCC01/Machine
+Signals/Mux4,1
+WSCC01,WSCC01/Machine
+Signals/W6,EFD,Timeseries,1/60,WSCC01/Machine
+Signals/Mux6,1
+WSCC01,WSCC01/Machine
+Signals/W7,t,Timeseries,1/60,WSCC01/Machine
+Signals/Clock,1
+WSCC01,WSCC01/Machine
+Signals/W9,w,Timeseries,1/60,WSCC01/Machine
+Signals/Mux8,1
+finalmodel1,finalmodel1/G1/M1: Turbine & Regulators/Pm1_G1_log,Pm1_G1_log,Timeseries,-1,finalmodel1/G1/M1: Turbine & Regulators/STG1,4
+finalmodel1,finalmodel1/G3/M1: Turbine & Regulators/Pm3_log,Pm3,Timeseries,-1,finalmodel1/G3/M1: Turbine & Regulators/STG1,4
+finalmodel1,finalmodel1/G3/To Workspace,P_out,Timeseries,SampleTime,finalmodel1/G3/Bus
+Selector,1
+finalmodel1,finalmodel1/G3/To Workspace1,f_out,Timeseries,SampleTime,finalmodel1/G3/Gain,1
+finalmodel1,finalmodel1/Ipcc1_log,Ipcc1_log,Timeseries,-1,finalmodel1/Inverter Side
+V-I Measurement2,2
+finalmodel1,finalmodel1/Machine
+Signals/W1,Pa,Timeseries,SampleTime,finalmodel1/Machine
+Signals/Mux2,1
+finalmodel1,finalmodel1/Machine
+Signals/W2,Pe,Timeseries,SampleTime,finalmodel1/Machine
+Signals/Mux5,1
+finalmodel1,finalmodel1/Machine
+Signals/W3,DTH,Timeseries,SampleTime,finalmodel1/Machine
+Signals/Mux1,1
+finalmodel1,finalmodel1/Machine
+Signals/W4,Vt,Timeseries,SampleTime,finalmodel1/Machine
+Signals/Mux3,1
+finalmodel1,finalmodel1/Machine
+Signals/W5,PSS,Timeseries,SampleTime,finalmodel1/Machine
+Signals/Mux4,1
+finalmodel1,finalmodel1/Machine
+Signals/W6,EFD,Timeseries,SampleTime,finalmodel1/Machine
+Signals/Mux6,1
+finalmodel1,finalmodel1/Machine
+Signals/W7,t,Timeseries,SampleTime,finalmodel1/Machine
+Signals/Clock,1
+finalmodel1,finalmodel1/Machine
+Signals/W9,w,Timeseries,SampleTime,finalmodel1/Machine
+Signals/Mux8,1
+finalmodel1,finalmodel1/Vabc5_log,Vabc5_log,Timeseries,-1,finalmodel1/Vabc5_From,1
+finalmodel1,finalmodel1/Vpcc1_log,Vpcc1_log,Timeseries,-1,finalmodel1/Inverter Side
+V-I Measurement2,1
+finalmodel2,finalmodel2/G1/M1: Turbine & Regulators/Pm1_G1_log,Pm1_G1_log,Timeseries,-1,finalmodel2/G1/M1: Turbine & Regulators/STG1,4
+finalmodel2,finalmodel2/G3/M1: Turbine & Regulators/Pm3_log,Pm3,Timeseries,-1,finalmodel2/G3/M1: Turbine & Regulators/STG1,4
+finalmodel2,finalmodel2/G3/To Workspace,P_out,Timeseries,SampleTime,finalmodel2/G3/Bus
+Selector,1
+finalmodel2,finalmodel2/G3/To Workspace1,f_out,Timeseries,SampleTime,finalmodel2/G3/Gain,1
+finalmodel2,finalmodel2/Ipcc_ToWS,Ipcc_log,Timeseries,SampleTime,finalmodel2/PCC_VI_Meas,2
+finalmodel2,finalmodel2/Machine
+Signals/W1,Pa,Timeseries,SampleTime,finalmodel2/Machine
+Signals/Mux2,1
+finalmodel2,finalmodel2/Machine
+Signals/W2,Pe,Timeseries,SampleTime,finalmodel2/Machine
+Signals/Mux5,1
+finalmodel2,finalmodel2/Machine
+Signals/W3,DTH,Timeseries,SampleTime,finalmodel2/Machine
+Signals/Mux1,1
+finalmodel2,finalmodel2/Machine
+Signals/W4,Vt,Timeseries,SampleTime,finalmodel2/Machine
+Signals/Mux3,1
+finalmodel2,finalmodel2/Machine
+Signals/W5,PSS,Timeseries,SampleTime,finalmodel2/Machine
+Signals/Mux4,1
+finalmodel2,finalmodel2/Machine
+Signals/W6,EFD,Timeseries,SampleTime,finalmodel2/Machine
+Signals/Mux6,1
+finalmodel2,finalmodel2/Machine
+Signals/W7,t,Timeseries,SampleTime,finalmodel2/Machine
+Signals/Clock,1
+finalmodel2,finalmodel2/Machine
+Signals/W9,w,Timeseries,SampleTime,finalmodel2/Machine
+Signals/Mux8,1
+finalmodel2,finalmodel2/Vabc5_log,Vabc5_log,Timeseries,-1,finalmodel2/Vabc5_From,1
+finalmodel2,finalmodel2/Vpcc_ToWS,Vpcc_log,Timeseries,SampleTime,finalmodel2/PCC_VI_Meas,1
+finalmodel2,finalmodel2/f_vsg_ToWS,f_vsg_log,Timeseries,-1,finalmodel2/Gain9,1
+finalmodel3,finalmodel3/G1/M1: Turbine & Regulators/Pm1_G1_log,Pm1_G1_log,Timeseries,-1,finalmodel3/G1/M1: Turbine & Regulators/STG1,4
+finalmodel3,finalmodel3/G3/M1: Turbine & Regulators/Pm3_log,Pm3,Timeseries,-1,finalmodel3/G3/M1: Turbine & Regulators/STG1,4
+finalmodel3,finalmodel3/G3/To Workspace,P_out,Timeseries,SampleTime,finalmodel3/G3/Bus
+Selector,1
+finalmodel3,finalmodel3/G3/To Workspace1,f_out,Timeseries,SampleTime,finalmodel3/G3/Gain,1
+finalmodel3,finalmodel3/Ipcc_ToWS,Ipcc_log,Timeseries,SampleTime,finalmodel3/PCC_VI_Meas,2
+finalmodel3,finalmodel3/Machine
+Signals/W1,Pa,Timeseries,SampleTime,finalmodel3/Machine
+Signals/Mux2,1
+finalmodel3,finalmodel3/Machine
+Signals/W2,Pe,Timeseries,SampleTime,finalmodel3/Machine
+Signals/Mux5,1
+finalmodel3,finalmodel3/Machine
+Signals/W3,DTH,Timeseries,SampleTime,finalmodel3/Machine
+Signals/Mux1,1
+finalmodel3,finalmodel3/Machine
+Signals/W4,Vt,Timeseries,SampleTime,finalmodel3/Machine
+Signals/Mux3,1
+finalmodel3,finalmodel3/Machine
+Signals/W5,PSS,Timeseries,SampleTime,finalmodel3/Machine
+Signals/Mux4,1
+finalmodel3,finalmodel3/Machine
+Signals/W6,EFD,Timeseries,SampleTime,finalmodel3/Machine
+Signals/Mux6,1
+finalmodel3,finalmodel3/Machine
+Signals/W7,t,Timeseries,SampleTime,finalmodel3/Machine
+Signals/Clock,1
+finalmodel3,finalmodel3/Machine
+Signals/W9,w,Timeseries,SampleTime,finalmodel3/Machine
+Signals/Mux8,1
+finalmodel3,finalmodel3/Vabc5_log,Vabc5_log,Timeseries,-1,finalmodel3/Vabc5_From,1
+finalmodel3,finalmodel3/Vpcc_ToWS,Vpcc_log,Timeseries,SampleTime,finalmodel3/PCC_VI_Meas,1

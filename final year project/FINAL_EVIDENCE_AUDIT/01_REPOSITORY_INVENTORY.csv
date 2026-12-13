@@ -1,0 +1,121 @@
+﻿path,type,size_bytes,status,audit_role
+demo_all.m,m,351,FOUND,Analysis/script
+ieee_stage1_repository_audit.m,m,13709,FOUND,Analysis/script
+ieee_stage1B_slx_static_inspector.m,m,9009,FOUND,Analysis/script
+IEEE_STAGE1C_CONNECTION_AUDIT.m,m,14852,FOUND,Analysis/script
+IEEE_STAGE1D_DEEP_TOPOLOGY_AUDIT.m,m,24482,FOUND,Analysis/script
+plot_all_10_kpis.m,m,96,FOUND,Analysis/script
+run_all_simulations.m,m,15,FOUND,Analysis/script
+run_optionB_parallel.m,m,11829,FOUND,Analysis/script
+startup.m,m,593,FOUND,Analysis/script
+FINAL_PROJECT_STATUS.md,md,782,FOUND,Documentation
+FINAL_TECHNICAL_AUDIT.md,md,50,FOUND,Documentation
+README.md,md,14153,FOUND,Documentation
+models/finalmodel1.slx,slx,1906329,FOUND,Authoritative model
+models/finalmodel2.mat,mat,3483,FOUND,Existing result
+models/finalmodel2.slx,slx,548246,FOUND,Authoritative model
+models/finalmodel3.mat,mat,3483,FOUND,Existing result
+models/finalmodel3.slx,slx,554844,FOUND,Authoritative model
+models/WSCC01.slx,slx,298862,FOUND,Authoritative model
+scripts/diag_wscc01.m,m,857,FOUND,Analysis/script
+scripts/fast_finish_sweeps_and_s4.m,m,18626,FOUND,Analysis/script
+scripts/finalmodel2.mat,mat,2390,FOUND,Existing result
+scripts/finalmodel2.slxc,slxc,94163,FOUND,Supporting asset
+scripts/fix_all_reviewer_issues.m,m,47739,FOUND,Analysis/script
+scripts/fix_and_calibrate_all.m,m,29058,FOUND,Analysis/script
+scripts/generate_s3_fig_and_readme.m,m,12351,FOUND,Analysis/script
+scripts/repair_sweeps_and_readme.m,m,29649,FOUND,Analysis/script
+scripts/run_kpi_analysis.m,m,320,FOUND,Analysis/script
+scripts/run_synchronverter_kpi.m,m,19515,FOUND,Analysis/script
+scripts/run_vsg_kpi.m,m,11914,FOUND,Analysis/script
+scripts/save_permanent_model_logging.m,m,1410,FOUND,Analysis/script
+scripts/slprj/accel/finalmodel2/amsi_serial.mat,mat,235,FOUND,Existing result
+scripts/slprj/accel/finalmodel2/finalmodel2_instrumentation_settings.mat,mat,180,FOUND,Existing result
+scripts/slprj/accel/finalmodel2/finalmodel2_SolverChangeInfo.mat,mat,734,FOUND,Existing result
+scripts/slprj/accel/finalmodel2/finalmodel2_top_vm.bc,bc,129324,FOUND,Supporting asset
+scripts/slprj/accel/finalmodel2/tmwinternal/simulink_cache.xml,xml,376,FOUND,Supporting asset
+scripts/slprj/sim/varcache/finalmodel2/checksumOfCache.mat,mat,392,FOUND,Existing result
+scripts/slprj/sim/varcache/finalmodel2/tmwinternal/simulink_cache.xml,xml,376,FOUND,Supporting asset
+scripts/slprj/sim/varcache/finalmodel2/varInfo.mat,mat,10352,FOUND,Existing result
+scripts/slprj/sim/varcache/WSCC01/checksumOfCache.mat,mat,392,FOUND,Existing result
+scripts/slprj/sim/varcache/WSCC01/tmwinternal/simulink_cache.xml,xml,376,FOUND,Supporting asset
+scripts/slprj/sim/varcache/WSCC01/varInfo.mat,mat,7544,FOUND,Existing result
+scripts/slprj/sl_proj.tmw,tmw,83,FOUND,Supporting asset
+scripts/stage2_model_inspector.m,m,9315,FOUND,Analysis/script
+scripts/stage2_param_audit.m,m,2341,FOUND,Analysis/script
+scripts/update_readme_docs.m,m,9181,FOUND,Analysis/script
+scripts/WSCC01.slxc,slxc,5221,FOUND,Supporting asset
+scripts/wscc9_kpi_pipeline.m,m,49620,FOUND,Analysis/script
+scripts/wscc9_power_settling_overshoot.m,m,4121,FOUND,Analysis/script
+data/finalmodel2.mat,mat,2390,FOUND,Existing result
+data/finalmodel3.mat,mat,5427,FOUND,Existing result
+data/model0_kpis.mat,mat,458,FOUND,Existing result
+data/model1_kpis.mat,mat,475,FOUND,Existing result
+data/model2_kpis.mat,mat,488,FOUND,Existing result
+data/model3_kpis.mat,mat,430,FOUND,Existing result
+data/vsg_kpi_summary.csv,csv,891,FOUND,Existing result
+data/vsg_kpis.mat,mat,801,FOUND,Existing result
+results/all_10_kpis_comparison.png,png,281249,FOUND,Existing result
+results/all_10_kpis_normalized.png,png,119851,FOUND,Existing result
+results/all_models_comparison.png,png,189691,FOUND,Existing result
+results/decoupled_H_D_sensitivity.csv,csv,4918,FOUND,Existing result
+results/decoupled_H_D_sensitivity.png,png,240513,FOUND,Existing result
+results/fig1_power_stage.png,png,24627,FOUND,Existing result
+results/fig2_control_loops.png,png,26044,FOUND,Existing result
+results/gfl_vs_vsg_comparison.png,png,54793,FOUND,Existing result
+results/model0_response.png,png,88517,FOUND,Existing result
+results/model1_response.png,png,98516,FOUND,Existing result
+results/model_architecture.pdf,pdf,243607,FOUND,Existing result
+results/model_architecture.png,png,2375536,FOUND,Existing result
+results/model_equations_and_gains.txt,txt,2770,FOUND,Supporting asset
+results/multi_scenario_benchmark.png,png,153049,FOUND,Existing result
+results/response_calib1_t50.png,png,197948,FOUND,Existing result
+results/reviewer_fixed_all_scenarios.csv,csv,3592,FOUND,Existing result
+results/s3_weak_grid_collapse.png,png,216856,FOUND,Existing result
+results/synchronverter_kpi_response.png,png,135702,FOUND,Existing result
+results/vsg_kpi_response.png,png,224955,FOUND,Existing result
+results/vsg_theory_and_harmonics.png,png,60625,FOUND,Existing result
+results/zoom_load_step_calib1_t50.png,png,165133,FOUND,Existing result
+audit/stage1/required_assets.csv,csv,478,FOUND,Existing result
+audit/stage1/source_scan.csv,csv,1315,FOUND,Existing result
+audit/stage1/stage1_flags.csv,csv,2431,FOUND,Existing result
+audit/stage1/stage1_repository_audit.txt,txt,5036,FOUND,Supporting asset
+audit/stage1/stage1B_slx_block_inventory.csv,csv,650692,FOUND,Existing result
+audit/stage1/stage1B_slx_line_inventory.csv,csv,96270,FOUND,Existing result
+audit/stage1/stage1B_slx_signal_candidates.csv,csv,522080,FOUND,Existing result
+audit/stage1/stage1B_slx_static_inspection.txt,txt,1249,FOUND,Supporting asset
+audit/stage1/stage1C_connection_audit.txt,txt,2621,FOUND,Supporting asset
+audit/stage1/stage1C_converter_candidates.csv,csv,38923,FOUND,Existing result
+audit/stage1/stage1C_frequency_power_logs.csv,csv,2016,FOUND,Existing result
+audit/stage1/stage1C_g3_bus3_connection.csv,csv,582,FOUND,Existing result
+audit/stage1/stage1C_model_summary.csv,csv,520,FOUND,Existing result
+audit/stage1/stage1C_root_bus3_neighbours.csv,csv,946,FOUND,Existing result
+audit/stage1D/stage1D_all_connection_edges.csv,csv,191860,FOUND,Existing result
+audit/stage1D/stage1D_block_inventory.csv,csv,649044,FOUND,Existing result
+audit/stage1D/stage1D_bus3_g3_adjacency.csv,csv,1853,FOUND,Existing result
+audit/stage1D/stage1D_controller_candidates.csv,csv,14350,FOUND,Existing result
+audit/stage1D/stage1D_converter_filter_adjacency.csv,csv,111969,FOUND,Existing result
+audit/stage1D/stage1D_deep_topology_audit.txt,txt,44505,FOUND,Supporting asset
+audit/stage1D/stage1D_internal_g3_edges.csv,csv,6000,FOUND,Existing result
+audit/stage1D/stage1D_logging_signal_sources.csv,csv,6869,FOUND,Existing result
+audit/stage1D/stage1D_root_electrical_edges.csv,csv,42152,FOUND,Existing result
+audit/stage1D.zip,zip,108611,FOUND,Supporting asset
+audit/stage2/stage2_block_inventory.csv,csv,67960,FOUND,Existing result
+audit/stage2/stage2_breakers.csv,csv,39,FOUND,Existing result
+audit/stage2/stage2_bus_blocks.csv,csv,2822,FOUND,Existing result
+audit/stage2/stage2_converters.csv,csv,39,FOUND,Existing result
+audit/stage2/stage2_filters.csv,csv,39,FOUND,Existing result
+audit/stage2/stage2_g2g3_blocks.csv,csv,1396,FOUND,Existing result
+audit/stage2/stage2_logging_provenance.csv,csv,3285,FOUND,Existing result
+audit/stage2/stage2_measurements.csv,csv,39,FOUND,Existing result
+audit/stage2/stage2_model_inspection.txt,txt,9167,FOUND,Supporting asset
+audit/stage2/stage2_parameter_audit.txt,txt,956,FOUND,Supporting asset
+audit/stage2/stage2_toworkspace.csv,csv,5649,FOUND,Existing result
+audit/stage2/stage2_transformers.csv,csv,29,FOUND,Existing result
+backup_original_slx/demo_all_orig.m,m,3118,FOUND,Analysis/script
+backup_original_slx/run_synchronverter_kpi_orig.m,m,19515,FOUND,Analysis/script
+backup_original_slx/run_vsg_kpi_orig.m,m,11914,FOUND,Analysis/script
+tests/BenchmarkVerificationTest.m,m,1501,FOUND,Analysis/script
+report/_build_temp.docx,docx,615490,FOUND,Documentation
+report/proposal.pdf,pdf,462494,FOUND,Existing result
+report/Synchronverter_BE_Major_Project_Thesis_Report.pdf,pdf,758794,FOUND,Existing result

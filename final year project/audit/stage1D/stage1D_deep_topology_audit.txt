@@ -1,0 +1,601 @@
+IEEE STAGE 1D - DEEP TOPOLOGY AND SIGNAL-PROVENANCE AUDIT
+Generated: 2026-12-10 22:17:14
+Repository: D:\Projects\final year project
+READ ONLY: no Simulink model was loaded, simulated, changed, or saved.
+ 
+MODEL: WSCC01
+  Parsed blocks: 243 | parsed line/branch edges: 269
+  Root-level electrical edges: 67
+  G3 machine blocks: 1 | G3 parent SID(s): 555
+  Bus 3 measurement SID(s): 9
+  G3 PARENT SUBSYSTEM SID 555 immediate connections:
+    G3 [SubSystem:lconn] <-> 9 [Bus_3 13.8 KV:Reference] | physical=YES
+    G3 [SubSystem:lconn] <-> 9 [Bus_3 13.8 KV:Reference] | physical=YES
+    G3 [SubSystem:lconn] <-> 9 [Bus_3 13.8 KV:Reference] | physical=YES
+  BUS 3 V-I SENSOR SID 9 immediate connections:
+    No direct line edge found.
+  Root converter / transformer / filter electrical neighbours:
+    Reference SID 92 -- Reference SID 701 | Line 4 - 6 <-> load4
+    Reference SID 92 -- Reference SID 31 | Line 4 - 6 <-> Bus_6 230 KV
+    Reference SID 92 -- Reference SID 31 | Line 4 - 6 <-> Bus_6 230 KV
+    Reference SID 92 -- Reference SID 701 | Line 4 - 6 <-> load4
+    Reference SID 92 -- Reference SID 31 | Line 4 - 6 <-> Bus_6 230 KV
+    Reference SID 92 -- SubSystem SID 51 | Line 4 - 6 <-> Bus_4 230 KV
+    Reference SID 92 -- SubSystem SID 51 | Line 4 - 6 <-> Bus_4 230 KV
+    Reference SID 92 -- SubSystem SID 51 | Line 4 - 6 <-> Bus_4 230 KV
+    Reference SID 90 -- SubSystem SID 34 | Line 6 - 9 <-> Bus_9 230 KV
+    Reference SID 90 -- SubSystem SID 34 | Line 6 - 9 <-> Bus_9 230 KV
+    Reference SID 90 -- Reference SID 31 | Line 6 - 9 <-> Bus_6 230 KV
+    Reference SID 90 -- Reference SID 31 | Line 6 - 9 <-> Bus_6 230 KV
+    Reference SID 90 -- Reference SID 31 | Line 6 - 9 <-> Bus_6 230 KV
+    Reference SID 90 -- SubSystem SID 34 | Line 6 - 9 <-> Bus_9 230 KV
+    Reference SID 11 -- Reference SID 9 | 13.8 KV/230 KV 5.86 %Z <-> Bus_3 13.8 KV
+    Reference SID 11 -- Reference SID 9 | 13.8 KV/230 KV 5.86 %Z <-> Bus_3 13.8 KV
+    Reference SID 11 -- SubSystem SID 34 | 13.8 KV/230 KV 5.86 %Z <-> Bus_9 230 KV
+    Reference SID 11 -- SubSystem SID 34 | 13.8 KV/230 KV 5.86 %Z <-> Bus_9 230 KV
+    Reference SID 11 -- SubSystem SID 34 | 13.8 KV/230 KV 5.86 %Z <-> Bus_9 230 KV
+    Reference SID 12 -- Reference SID 33 | 16.5 KV/230 KV 5.76 %Z <-> Bus_1 16.5 KV
+    Reference SID 12 -- Reference SID 33 | 16.5 KV/230 KV 5.76 %Z <-> Bus_1 16.5 KV
+    Reference SID 12 -- Reference SID 33 | 16.5 KV/230 KV 5.76 %Z <-> Bus_1 16.5 KV
+    Reference SID 12 -- SubSystem SID 51 | 16.5 KV/230 KV 5.76 %Z <-> Bus_4 230 KV
+    Reference SID 12 -- SubSystem SID 51 | 16.5 KV/230 KV 5.76 %Z <-> Bus_4 230 KV
+    Reference SID 12 -- SubSystem SID 51 | 16.5 KV/230 KV 5.76 %Z <-> Bus_4 230 KV
+    Reference SID 13 -- Reference SID 4 | 18KV/230KV 6.25 %Z <-> Bus_2 18 KV
+    Reference SID 13 -- SubSystem SID 17 | 18KV/230KV 6.25 %Z <-> Bus_7 230 KV
+    Reference SID 13 -- Reference SID 4 | 18KV/230KV 6.25 %Z <-> Bus_2 18 KV
+    Reference SID 13 -- Reference SID 4 | 18KV/230KV 6.25 %Z <-> Bus_2 18 KV
+    Reference SID 13 -- SubSystem SID 17 | 18KV/230KV 6.25 %Z <-> Bus_7 230 KV
+    Reference SID 13 -- SubSystem SID 17 | 18KV/230KV 6.25 %Z <-> Bus_7 230 KV
+    Reference SID 33 -- Reference SID 12 | Bus_1 16.5 KV <-> 16.5 KV/230 KV 5.76 %Z
+    Reference SID 33 -- Reference SID 12 | Bus_1 16.5 KV <-> 16.5 KV/230 KV 5.76 %Z
+    Reference SID 33 -- Reference SID 12 | Bus_1 16.5 KV <-> 16.5 KV/230 KV 5.76 %Z
+    Reference SID 33 -- SubSystem SID 468 | Bus_1 16.5 KV <-> G1
+    Reference SID 33 -- SubSystem SID 468 | Bus_1 16.5 KV <-> G1
+    Reference SID 33 -- SubSystem SID 468 | Bus_1 16.5 KV <-> G1
+    Reference SID 4 -- SubSystem SID 512 | Bus_2 18 KV <-> G2
+    Reference SID 4 -- Reference SID 13 | Bus_2 18 KV <-> 18KV/230KV 6.25 %Z
+    Reference SID 4 -- Reference SID 13 | Bus_2 18 KV <-> 18KV/230KV 6.25 %Z
+    Reference SID 4 -- Reference SID 13 | Bus_2 18 KV <-> 18KV/230KV 6.25 %Z
+    Reference SID 4 -- SubSystem SID 512 | Bus_2 18 KV <-> G2
+    Reference SID 4 -- SubSystem SID 512 | Bus_2 18 KV <-> G2
+    Reference SID 9 -- Reference SID 101 | Bus_3 13.8 KV <-> Load Flow Bus8
+    Reference SID 9 -- Reference SID 11 | Bus_3 13.8 KV <-> 13.8 KV/230 KV 5.86 %Z
+    Reference SID 9 -- Reference SID 11 | Bus_3 13.8 KV <-> 13.8 KV/230 KV 5.86 %Z
+    Reference SID 9 -- SubSystem SID 555 | Bus_3 13.8 KV <-> G3
+    Reference SID 9 -- SubSystem SID 555 | Bus_3 13.8 KV <-> G3
+    Reference SID 9 -- SubSystem SID 555 | Bus_3 13.8 KV <-> G3
+    Reference SID 30 -- Reference SID 91 | Bus_5 230 KV <-> Line 4 - 5
+    Reference SID 30 -- Reference SID 91 | Bus_5 230 KV <-> Line 4 - 5
+    Reference SID 30 -- Reference SID 91 | Bus_5 230 KV <-> Line 4 - 5
+    Reference SID 30 -- Reference SID 89 | Bus_5 230 KV <-> Line 5 - 7
+    Reference SID 30 -- Reference SID 89 | Bus_5 230 KV <-> Line 5 - 7
+    Reference SID 30 -- Reference SID 89 | Bus_5 230 KV <-> Line 5 - 7
+    Reference SID 31 -- Reference SID 92 | Bus_6 230 KV <-> Line 4 - 6
+    Reference SID 31 -- Reference SID 92 | Bus_6 230 KV <-> Line 4 - 6
+    Reference SID 31 -- Reference SID 92 | Bus_6 230 KV <-> Line 4 - 6
+    Reference SID 31 -- Reference SID 90 | Bus_6 230 KV <-> Line 6 - 9
+    Reference SID 31 -- Reference SID 90 | Bus_6 230 KV <-> Line 6 - 9
+    Reference SID 31 -- Reference SID 90 | Bus_6 230 KV <-> Line 6 - 9
+    Reference SID 50 -- Reference SID 88 | Bus_8 230 KV <-> Line 8 - 9
+    Reference SID 50 -- Reference SID 88 | Bus_8 230 KV <-> Line 8 - 9
+    Reference SID 50 -- Reference SID 88 | Bus_8 230 KV <-> Line 8 - 9
+    Reference SID 50 -- Reference SID 87 | Bus_8 230 KV <-> Line 7- 8
+    Reference SID 50 -- Reference SID 87 | Bus_8 230 KV <-> Line 7- 8
+    Reference SID 50 -- Reference SID 87 | Bus_8 230 KV <-> Line 7- 8
+    Reference SID 91 -- Reference SID 30 | Line 4 - 5 <-> Bus_5 230 KV
+    Reference SID 91 -- Reference SID 189 | Line 4 - 5 <-> load2
+    Reference SID 91 -- Reference SID 30 | Line 4 - 5 <-> Bus_5 230 KV
+    Reference SID 91 -- Reference SID 30 | Line 4 - 5 <-> Bus_5 230 KV
+    Reference SID 91 -- Reference SID 189 | Line 4 - 5 <-> load2
+    Reference SID 91 -- SubSystem SID 51 | Line 4 - 5 <-> Bus_4 230 KV
+    Reference SID 91 -- SubSystem SID 51 | Line 4 - 5 <-> Bus_4 230 KV
+    Reference SID 91 -- SubSystem SID 51 | Line 4 - 5 <-> Bus_4 230 KV
+    Reference SID 89 -- Reference SID 30 | Line 5 - 7 <-> Bus_5 230 KV
+    Reference SID 89 -- Reference SID 30 | Line 5 - 7 <-> Bus_5 230 KV
+    Reference SID 89 -- Reference SID 30 | Line 5 - 7 <-> Bus_5 230 KV
+    Reference SID 89 -- SubSystem SID 17 | Line 5 - 7 <-> Bus_7 230 KV
+    Reference SID 89 -- SubSystem SID 17 | Line 5 - 7 <-> Bus_7 230 KV
+    Reference SID 89 -- SubSystem SID 17 | Line 5 - 7 <-> Bus_7 230 KV
+    Reference SID 87 -- SubSystem SID 17 | Line 7- 8 <-> Bus_7 230 KV
+    Reference SID 87 -- SubSystem SID 17 | Line 7- 8 <-> Bus_7 230 KV
+    Reference SID 87 -- SubSystem SID 17 | Line 7- 8 <-> Bus_7 230 KV
+    Reference SID 87 -- Reference SID 50 | Line 7- 8 <-> Bus_8 230 KV
+    Reference SID 87 -- Reference SID 50 | Line 7- 8 <-> Bus_8 230 KV
+    Reference SID 87 -- Reference SID 50 | Line 7- 8 <-> Bus_8 230 KV
+    Reference SID 88 -- Reference SID 50 | Line 8 - 9 <-> Bus_8 230 KV
+    Reference SID 88 -- Reference SID 50 | Line 8 - 9 <-> Bus_8 230 KV
+    Reference SID 88 -- Reference SID 50 | Line 8 - 9 <-> Bus_8 230 KV
+    Reference SID 88 -- SubSystem SID 34 | Line 8 - 9 <-> Bus_9 230 KV
+    Reference SID 88 -- SubSystem SID 34 | Line 8 - 9 <-> Bus_9 230 KV
+    Reference SID 88 -- SubSystem SID 34 | Line 8 - 9 <-> Bus_9 230 KV
+  To Workspace immediate signal sources:
+    Pa <- Mux2 (Mux), source port out:1
+    Pe <- Mux5 (Mux), source port out:1
+    DTH <- Mux1 (Mux), source port out:1
+    Vt <- Mux3 (Mux), source port out:1
+    PSS <- Mux4 (Mux), source port out:1
+    EFD <- Mux6 (Mux), source port out:1
+    t <- Clock (Clock), source port out:1
+    w <- Mux8 (Mux), source port out:1
+    P_out <- Bus Selector (BusSelector), source port out:1
+    f_out <- Gain (Gain), source port out:1
+ 
+MODEL: finalmodel1
+  Parsed blocks: 456 | parsed line/branch edges: 458
+  Root-level electrical edges: 85
+  G3 machine blocks: 1 | G3 parent SID(s): 555
+  Bus 3 measurement SID(s): 9
+  G3 PARENT SUBSYSTEM SID 555 immediate connections:
+    G3 [SubSystem:lconn] <-> 9 [Bus_3 13.8 KV:Reference] | physical=YES
+    G3 [SubSystem:lconn] <-> 9 [Bus_3 13.8 KV:Reference] | physical=YES
+    G3 [SubSystem:lconn] <-> 9 [Bus_3 13.8 KV:Reference] | physical=YES
+  BUS 3 V-I SENSOR SID 9 immediate connections:
+    No direct line edge found.
+  Root converter / transformer / filter electrical neighbours:
+    Reference SID 92 -- Reference SID 701 | Line 4 - 6 <-> load4
+    Reference SID 92 -- Reference SID 31 | Line 4 - 6 <-> Bus_6 230 KV
+    Reference SID 92 -- Reference SID 31 | Line 4 - 6 <-> Bus_6 230 KV
+    Reference SID 92 -- Reference SID 701 | Line 4 - 6 <-> load4
+    Reference SID 92 -- Reference SID 31 | Line 4 - 6 <-> Bus_6 230 KV
+    Reference SID 92 -- SubSystem SID 51 | Line 4 - 6 <-> Bus_4 230 KV
+    Reference SID 92 -- SubSystem SID 51 | Line 4 - 6 <-> Bus_4 230 KV
+    Reference SID 92 -- SubSystem SID 51 | Line 4 - 6 <-> Bus_4 230 KV
+    Reference SID 90 -- SubSystem SID 34 | Line 6 - 9 <-> Bus_9 230 KV
+    Reference SID 90 -- SubSystem SID 34 | Line 6 - 9 <-> Bus_9 230 KV
+    Reference SID 90 -- Reference SID 31 | Line 6 - 9 <-> Bus_6 230 KV
+    Reference SID 90 -- Reference SID 31 | Line 6 - 9 <-> Bus_6 230 KV
+    Reference SID 90 -- Reference SID 31 | Line 6 - 9 <-> Bus_6 230 KV
+    Reference SID 90 -- SubSystem SID 34 | Line 6 - 9 <-> Bus_9 230 KV
+    Reference SID 11 -- Reference SID 9 | 13.8 KV/230 KV 5.86 %Z <-> Bus_3 13.8 KV
+    Reference SID 11 -- Reference SID 9 | 13.8 KV/230 KV 5.86 %Z <-> Bus_3 13.8 KV
+    Reference SID 11 -- SubSystem SID 34 | 13.8 KV/230 KV 5.86 %Z <-> Bus_9 230 KV
+    Reference SID 11 -- SubSystem SID 34 | 13.8 KV/230 KV 5.86 %Z <-> Bus_9 230 KV
+    Reference SID 11 -- SubSystem SID 34 | 13.8 KV/230 KV 5.86 %Z <-> Bus_9 230 KV
+    Reference SID 12 -- Reference SID 33 | 16.5 KV/230 KV 5.76 %Z <-> Bus_1 16.5 KV
+    Reference SID 12 -- Reference SID 33 | 16.5 KV/230 KV 5.76 %Z <-> Bus_1 16.5 KV
+    Reference SID 12 -- Reference SID 33 | 16.5 KV/230 KV 5.76 %Z <-> Bus_1 16.5 KV
+    Reference SID 12 -- SubSystem SID 51 | 16.5 KV/230 KV 5.76 %Z <-> Bus_4 230 KV
+    Reference SID 12 -- SubSystem SID 51 | 16.5 KV/230 KV 5.76 %Z <-> Bus_4 230 KV
+    Reference SID 12 -- SubSystem SID 51 | 16.5 KV/230 KV 5.76 %Z <-> Bus_4 230 KV
+    Reference SID 13 -- Reference SID 4 | 18KV/230KV 6.25 %Z <-> Bus_2 18 KV
+    Reference SID 13 -- SubSystem SID 17 | 18KV/230KV 6.25 %Z <-> Bus_7 230 KV
+    Reference SID 13 -- Reference SID 4 | 18KV/230KV 6.25 %Z <-> Bus_2 18 KV
+    Reference SID 13 -- Reference SID 4 | 18KV/230KV 6.25 %Z <-> Bus_2 18 KV
+    Reference SID 13 -- SubSystem SID 17 | 18KV/230KV 6.25 %Z <-> Bus_7 230 KV
+    Reference SID 13 -- SubSystem SID 17 | 18KV/230KV 6.25 %Z <-> Bus_7 230 KV
+    Reference SID 33 -- Reference SID 12 | Bus_1 16.5 KV <-> 16.5 KV/230 KV 5.76 %Z
+    Reference SID 33 -- Reference SID 12 | Bus_1 16.5 KV <-> 16.5 KV/230 KV 5.76 %Z
+    Reference SID 33 -- Reference SID 12 | Bus_1 16.5 KV <-> 16.5 KV/230 KV 5.76 %Z
+    Reference SID 33 -- SubSystem SID 468 | Bus_1 16.5 KV <-> G1
+    Reference SID 33 -- SubSystem SID 468 | Bus_1 16.5 KV <-> G1
+    Reference SID 33 -- SubSystem SID 468 | Bus_1 16.5 KV <-> G1
+    Reference SID 4 -- Reference SID 879 | Bus_2 18 KV <-> Three-Phase Transformer (Two Windings)
+    Reference SID 4 -- Reference SID 13 | Bus_2 18 KV <-> 18KV/230KV 6.25 %Z
+    Reference SID 4 -- Reference SID 13 | Bus_2 18 KV <-> 18KV/230KV 6.25 %Z
+    Reference SID 4 -- Reference SID 13 | Bus_2 18 KV <-> 18KV/230KV 6.25 %Z
+    Reference SID 4 -- Reference SID 879 | Bus_2 18 KV <-> Three-Phase Transformer (Two Windings)
+    Reference SID 4 -- Reference SID 879 | Bus_2 18 KV <-> Three-Phase Transformer (Two Windings)
+    Reference SID 9 -- Reference SID 101 | Bus_3 13.8 KV <-> Load Flow Bus8
+    Reference SID 9 -- Reference SID 11 | Bus_3 13.8 KV <-> 13.8 KV/230 KV 5.86 %Z
+    Reference SID 9 -- Reference SID 11 | Bus_3 13.8 KV <-> 13.8 KV/230 KV 5.86 %Z
+    Reference SID 9 -- SubSystem SID 555 | Bus_3 13.8 KV <-> G3
+    Reference SID 9 -- SubSystem SID 555 | Bus_3 13.8 KV <-> G3
+    Reference SID 9 -- SubSystem SID 555 | Bus_3 13.8 KV <-> G3
+    Reference SID 30 -- Reference SID 89 | Bus_5 230 KV <-> Line 5 - 7
+    Reference SID 30 -- Reference SID 89 | Bus_5 230 KV <-> Line 5 - 7
+    Reference SID 30 -- Reference SID 89 | Bus_5 230 KV <-> Line 5 - 7
+    Reference SID 30 -- Reference SID 189 | Bus_5 230 KV <-> load2
+    Reference SID 31 -- Reference SID 92 | Bus_6 230 KV <-> Line 4 - 6
+    Reference SID 31 -- Reference SID 92 | Bus_6 230 KV <-> Line 4 - 6
+    Reference SID 31 -- Reference SID 92 | Bus_6 230 KV <-> Line 4 - 6
+    Reference SID 31 -- Reference SID 90 | Bus_6 230 KV <-> Line 6 - 9
+    Reference SID 31 -- Reference SID 90 | Bus_6 230 KV <-> Line 6 - 9
+    Reference SID 31 -- Reference SID 90 | Bus_6 230 KV <-> Line 6 - 9
+    Reference SID 50 -- Reference SID 88 | Bus_8 230 KV <-> Line 8 - 9
+    Reference SID 50 -- Reference SID 88 | Bus_8 230 KV <-> Line 8 - 9
+    Reference SID 50 -- Reference SID 88 | Bus_8 230 KV <-> Line 8 - 9
+    Reference SID 50 -- Reference SID 87 | Bus_8 230 KV <-> Line 7- 8
+    Reference SID 50 -- Reference SID 87 | Bus_8 230 KV <-> Line 7- 8
+    Reference SID 50 -- Reference SID 87 | Bus_8 230 KV <-> Line 7- 8
+    Reference SID 721 -- Reference SID 806 | C3 <-> L1
+    Reference SID 799 -- Reference SID 806 | IGBT/Diode1 <-> L1
+    Reference SID 802 -- Reference SID 849 | Inverter Side V-I Measurement1 <-> Two-Level Converter
+    Reference SID 802 -- Reference SID 845 | Inverter Side V-I Measurement1 <-> Three-Phase Series RLC Branch1
+    Reference SID 802 -- Reference SID 845 | Inverter Side V-I Measurement1 <-> Three-Phase Series RLC Branch1
+    Reference SID 802 -- Reference SID 845 | Inverter Side V-I Measurement1 <-> Three-Phase Series RLC Branch1
+    Reference SID 802 -- Reference SID 849 | Inverter Side V-I Measurement1 <-> Two-Level Converter
+    Reference SID 802 -- Reference SID 849 | Inverter Side V-I Measurement1 <-> Two-Level Converter
+    Reference SID 803 -- Reference SID 879 | Inverter Side V-I Measurement2 <-> Three-Phase Transformer (Two Windings)
+    Reference SID 803 -- Reference SID 846 | Inverter Side V-I Measurement2 <-> Three-Phase Series RLC Branch2
+    Reference SID 803 -- Reference SID 879 | Inverter Side V-I Measurement2 <-> Three-Phase Transformer (Two Windings)
+    Reference SID 803 -- Reference SID 846 | Inverter Side V-I Measurement2 <-> Three-Phase Series RLC Branch2
+    Reference SID 803 -- Reference SID 879 | Inverter Side V-I Measurement2 <-> Three-Phase Transformer (Two Windings)
+    Reference SID 803 -- Reference SID 846 | Inverter Side V-I Measurement2 <-> Three-Phase Series RLC Branch2
+    Reference SID 806 -- Reference SID 721 | L1 <-> C3
+    Reference SID 806 -- SubSystem SID 824 | L1 <-> PV Array1
+    Reference SID 806 -- Reference SID 729 | L1 <-> Diode1
+    Reference SID 806 -- Reference SID 799 | L1 <-> IGBT/Diode1
+    Reference SID 91 -- Reference SID 882 | Line 4 - 5 <-> Three-Phase Breaker
+    Reference SID 91 -- Reference SID 189 | Line 4 - 5 <-> load2
+    Reference SID 91 -- SubSystem SID 51 | Line 4 - 5 <-> Bus_4 230 KV
+    Reference SID 91 -- SubSystem SID 51 | Line 4 - 5 <-> Bus_4 230 KV
+    Reference SID 91 -- SubSystem SID 51 | Line 4 - 5 <-> Bus_4 230 KV
+    Reference SID 89 -- Reference SID 30 | Line 5 - 7 <-> Bus_5 230 KV
+    Reference SID 89 -- Reference SID 30 | Line 5 - 7 <-> Bus_5 230 KV
+    Reference SID 89 -- Reference SID 30 | Line 5 - 7 <-> Bus_5 230 KV
+    Reference SID 89 -- SubSystem SID 17 | Line 5 - 7 <-> Bus_7 230 KV
+    Reference SID 89 -- SubSystem SID 17 | Line 5 - 7 <-> Bus_7 230 KV
+    Reference SID 89 -- SubSystem SID 17 | Line 5 - 7 <-> Bus_7 230 KV
+    Reference SID 87 -- SubSystem SID 17 | Line 7- 8 <-> Bus_7 230 KV
+    Reference SID 87 -- SubSystem SID 17 | Line 7- 8 <-> Bus_7 230 KV
+    Reference SID 87 -- SubSystem SID 17 | Line 7- 8 <-> Bus_7 230 KV
+    Reference SID 87 -- Reference SID 50 | Line 7- 8 <-> Bus_8 230 KV
+    Reference SID 87 -- Reference SID 50 | Line 7- 8 <-> Bus_8 230 KV
+    Reference SID 87 -- Reference SID 50 | Line 7- 8 <-> Bus_8 230 KV
+    Reference SID 88 -- Reference SID 50 | Line 8 - 9 <-> Bus_8 230 KV
+    Reference SID 88 -- Reference SID 50 | Line 8 - 9 <-> Bus_8 230 KV
+    Reference SID 88 -- Reference SID 50 | Line 8 - 9 <-> Bus_8 230 KV
+    Reference SID 88 -- SubSystem SID 34 | Line 8 - 9 <-> Bus_9 230 KV
+    Reference SID 88 -- SubSystem SID 34 | Line 8 - 9 <-> Bus_9 230 KV
+    Reference SID 88 -- SubSystem SID 34 | Line 8 - 9 <-> Bus_9 230 KV
+    Reference SID 845 -- Reference SID 802 | Three-Phase Series RLC Branch1 <-> Inverter Side V-I Measurement1
+    Reference SID 845 -- Reference SID 802 | Three-Phase Series RLC Branch1 <-> Inverter Side V-I Measurement1
+    Reference SID 845 -- Reference SID 802 | Three-Phase Series RLC Branch1 <-> Inverter Side V-I Measurement1
+    Reference SID 846 -- Reference SID 803 | Three-Phase Series RLC Branch2 <-> Inverter Side V-I Measurement2
+    Reference SID 846 -- Reference SID 803 | Three-Phase Series RLC Branch2 <-> Inverter Side V-I Measurement2
+    Reference SID 846 -- Reference SID 803 | Three-Phase Series RLC Branch2 <-> Inverter Side V-I Measurement2
+    Reference SID 847 -- Reference SID 847 | Three-Phase Series RLC Branch3 <-> Three-Phase Series RLC Branch3
+    Reference SID 879 -- Reference SID 4 | Three-Phase Transformer (Two Windings) <-> Bus_2 18 KV
+    Reference SID 879 -- Reference SID 4 | Three-Phase Transformer (Two Windings) <-> Bus_2 18 KV
+    Reference SID 879 -- Reference SID 4 | Three-Phase Transformer (Two Windings) <-> Bus_2 18 KV
+    Reference SID 879 -- Reference SID 803 | Three-Phase Transformer (Two Windings) <-> Inverter Side V-I Measurement2
+    Reference SID 879 -- Reference SID 803 | Three-Phase Transformer (Two Windings) <-> Inverter Side V-I Measurement2
+    Reference SID 879 -- Reference SID 803 | Three-Phase Transformer (Two Windings) <-> Inverter Side V-I Measurement2
+    Reference SID 882 -- Reference SID 91 | Three-Phase Breaker <-> Line 4 - 5
+    Reference SID 882 -- Reference SID 886 | Three-Phase Breaker <-> Three-Phase Parallel RLC Load
+    Reference SID 882 -- Reference SID 886 | Three-Phase Breaker <-> Three-Phase Parallel RLC Load
+    Reference SID 882 -- Reference SID 886 | Three-Phase Breaker <-> Three-Phase Parallel RLC Load
+    Reference SID 849 -- Reference SID 802 | Two-Level Converter <-> Inverter Side V-I Measurement1
+    Reference SID 849 -- Reference SID 802 | Two-Level Converter <-> Inverter Side V-I Measurement1
+    Reference SID 849 -- Reference SID 802 | Two-Level Converter <-> Inverter Side V-I Measurement1
+  To Workspace immediate signal sources:
+    Pa <- Mux2 (Mux), source port out:1
+    Pe <- Mux5 (Mux), source port out:1
+    DTH <- Mux1 (Mux), source port out:1
+    Vt <- Mux3 (Mux), source port out:1
+    PSS <- Mux4 (Mux), source port out:1
+    EFD <- Mux6 (Mux), source port out:1
+    t <- Clock (Clock), source port out:1
+    w <- Mux8 (Mux), source port out:1
+    Pm1_G1_log <- STG1 (Reference), source port out:4
+    P_out <- Bus Selector (BusSelector), source port out:1
+    f_out <- Gain (Gain), source port out:1
+    Pm3 <- STG1 (Reference), source port out:4
+    tuvar <- NO DIRECT SOURCE FOUND (), source port :
+    Ipcc1_log <- Inverter Side V-I Measurement2 (Reference), source port out:2
+    Vabc5_log <- Vabc5_From (From), source port out:1
+    Vpcc1_log <- Inverter Side V-I Measurement2 (Reference), source port out:1
+ 
+MODEL: finalmodel2
+  Parsed blocks: 398 | parsed line/branch edges: 427
+  Root-level electrical edges: 87
+  G3 machine blocks: 1 | G3 parent SID(s): 555
+  Bus 3 measurement SID(s): 9
+  G3 PARENT SUBSYSTEM SID 555 immediate connections:
+    G3 [SubSystem:lconn] <-> 9 [Bus_3 13.8 KV:Reference] | physical=YES
+    G3 [SubSystem:lconn] <-> 9 [Bus_3 13.8 KV:Reference] | physical=YES
+    G3 [SubSystem:lconn] <-> 9 [Bus_3 13.8 KV:Reference] | physical=YES
+  BUS 3 V-I SENSOR SID 9 immediate connections:
+    No direct line edge found.
+  Root converter / transformer / filter electrical neighbours:
+    Reference SID 92 -- Reference SID 701 | Line 4 - 6 <-> load4
+    Reference SID 92 -- Reference SID 31 | Line 4 - 6 <-> Bus_6 230 KV
+    Reference SID 92 -- Reference SID 31 | Line 4 - 6 <-> Bus_6 230 KV
+    Reference SID 92 -- Reference SID 701 | Line 4 - 6 <-> load4
+    Reference SID 92 -- Reference SID 31 | Line 4 - 6 <-> Bus_6 230 KV
+    Reference SID 92 -- SubSystem SID 51 | Line 4 - 6 <-> Bus_4 230 KV
+    Reference SID 92 -- SubSystem SID 51 | Line 4 - 6 <-> Bus_4 230 KV
+    Reference SID 92 -- SubSystem SID 51 | Line 4 - 6 <-> Bus_4 230 KV
+    Reference SID 90 -- SubSystem SID 34 | Line 6 - 9 <-> Bus_9 230 KV
+    Reference SID 90 -- SubSystem SID 34 | Line 6 - 9 <-> Bus_9 230 KV
+    Reference SID 90 -- Reference SID 31 | Line 6 - 9 <-> Bus_6 230 KV
+    Reference SID 90 -- Reference SID 31 | Line 6 - 9 <-> Bus_6 230 KV
+    Reference SID 90 -- Reference SID 31 | Line 6 - 9 <-> Bus_6 230 KV
+    Reference SID 90 -- SubSystem SID 34 | Line 6 - 9 <-> Bus_9 230 KV
+    Reference SID 11 -- Reference SID 9 | 13.8 KV/230 KV 5.86 %Z <-> Bus_3 13.8 KV
+    Reference SID 11 -- Reference SID 9 | 13.8 KV/230 KV 5.86 %Z <-> Bus_3 13.8 KV
+    Reference SID 11 -- SubSystem SID 34 | 13.8 KV/230 KV 5.86 %Z <-> Bus_9 230 KV
+    Reference SID 11 -- SubSystem SID 34 | 13.8 KV/230 KV 5.86 %Z <-> Bus_9 230 KV
+    Reference SID 11 -- SubSystem SID 34 | 13.8 KV/230 KV 5.86 %Z <-> Bus_9 230 KV
+    Reference SID 12 -- Reference SID 33 | 16.5 KV/230 KV 5.76 %Z <-> Bus_1 16.5 KV
+    Reference SID 12 -- Reference SID 33 | 16.5 KV/230 KV 5.76 %Z <-> Bus_1 16.5 KV
+    Reference SID 12 -- Reference SID 33 | 16.5 KV/230 KV 5.76 %Z <-> Bus_1 16.5 KV
+    Reference SID 12 -- SubSystem SID 51 | 16.5 KV/230 KV 5.76 %Z <-> Bus_4 230 KV
+    Reference SID 12 -- SubSystem SID 51 | 16.5 KV/230 KV 5.76 %Z <-> Bus_4 230 KV
+    Reference SID 12 -- SubSystem SID 51 | 16.5 KV/230 KV 5.76 %Z <-> Bus_4 230 KV
+    Reference SID 13 -- Reference SID 4 | 18KV/230KV 6.25 %Z <-> Bus_2 18 KV
+    Reference SID 13 -- SubSystem SID 17 | 18KV/230KV 6.25 %Z <-> Bus_7 230 KV
+    Reference SID 13 -- Reference SID 4 | 18KV/230KV 6.25 %Z <-> Bus_2 18 KV
+    Reference SID 13 -- Reference SID 4 | 18KV/230KV 6.25 %Z <-> Bus_2 18 KV
+    Reference SID 13 -- SubSystem SID 17 | 18KV/230KV 6.25 %Z <-> Bus_7 230 KV
+    Reference SID 13 -- SubSystem SID 17 | 18KV/230KV 6.25 %Z <-> Bus_7 230 KV
+    Reference SID 33 -- Reference SID 12 | Bus_1 16.5 KV <-> 16.5 KV/230 KV 5.76 %Z
+    Reference SID 33 -- Reference SID 12 | Bus_1 16.5 KV <-> 16.5 KV/230 KV 5.76 %Z
+    Reference SID 33 -- Reference SID 12 | Bus_1 16.5 KV <-> 16.5 KV/230 KV 5.76 %Z
+    Reference SID 33 -- SubSystem SID 468 | Bus_1 16.5 KV <-> G1
+    Reference SID 33 -- SubSystem SID 468 | Bus_1 16.5 KV <-> G1
+    Reference SID 33 -- SubSystem SID 468 | Bus_1 16.5 KV <-> G1
+    Reference SID 4 -- Reference SID 879 | Bus_2 18 KV <-> Three-Phase Transformer (Two Windings)
+    Reference SID 4 -- Reference SID 13 | Bus_2 18 KV <-> 18KV/230KV 6.25 %Z
+    Reference SID 4 -- Reference SID 13 | Bus_2 18 KV <-> 18KV/230KV 6.25 %Z
+    Reference SID 4 -- Reference SID 13 | Bus_2 18 KV <-> 18KV/230KV 6.25 %Z
+    Reference SID 4 -- Reference SID 879 | Bus_2 18 KV <-> Three-Phase Transformer (Two Windings)
+    Reference SID 4 -- Reference SID 879 | Bus_2 18 KV <-> Three-Phase Transformer (Two Windings)
+    Reference SID 9 -- Reference SID 101 | Bus_3 13.8 KV <-> Load Flow Bus8
+    Reference SID 9 -- Reference SID 11 | Bus_3 13.8 KV <-> 13.8 KV/230 KV 5.86 %Z
+    Reference SID 9 -- Reference SID 11 | Bus_3 13.8 KV <-> 13.8 KV/230 KV 5.86 %Z
+    Reference SID 9 -- SubSystem SID 555 | Bus_3 13.8 KV <-> G3
+    Reference SID 9 -- SubSystem SID 555 | Bus_3 13.8 KV <-> G3
+    Reference SID 9 -- SubSystem SID 555 | Bus_3 13.8 KV <-> G3
+    Reference SID 30 -- Reference SID 89 | Bus_5 230 KV <-> Line 5 - 7
+    Reference SID 30 -- Reference SID 89 | Bus_5 230 KV <-> Line 5 - 7
+    Reference SID 30 -- Reference SID 89 | Bus_5 230 KV <-> Line 5 - 7
+    Reference SID 30 -- Reference SID 189 | Bus_5 230 KV <-> load2
+    Reference SID 31 -- Reference SID 92 | Bus_6 230 KV <-> Line 4 - 6
+    Reference SID 31 -- Reference SID 92 | Bus_6 230 KV <-> Line 4 - 6
+    Reference SID 31 -- Reference SID 92 | Bus_6 230 KV <-> Line 4 - 6
+    Reference SID 31 -- Reference SID 90 | Bus_6 230 KV <-> Line 6 - 9
+    Reference SID 31 -- Reference SID 90 | Bus_6 230 KV <-> Line 6 - 9
+    Reference SID 31 -- Reference SID 90 | Bus_6 230 KV <-> Line 6 - 9
+    Reference SID 50 -- Reference SID 88 | Bus_8 230 KV <-> Line 8 - 9
+    Reference SID 50 -- Reference SID 88 | Bus_8 230 KV <-> Line 8 - 9
+    Reference SID 50 -- Reference SID 88 | Bus_8 230 KV <-> Line 8 - 9
+    Reference SID 50 -- Reference SID 87 | Bus_8 230 KV <-> Line 7- 8
+    Reference SID 50 -- Reference SID 87 | Bus_8 230 KV <-> Line 7- 8
+    Reference SID 50 -- Reference SID 87 | Bus_8 230 KV <-> Line 7- 8
+    Reference SID 802 -- Reference SID 845 | Inverter Side V-I Measurement1 <-> Three-Phase Series RLC Branch1
+    Reference SID 802 -- Reference SID 845 | Inverter Side V-I Measurement1 <-> Three-Phase Series RLC Branch1
+    Reference SID 802 -- Reference SID 845 | Inverter Side V-I Measurement1 <-> Three-Phase Series RLC Branch1
+    Reference SID 802 -- Reference SID 1306 | Inverter Side V-I Measurement1 <-> Universal Bridge
+    Reference SID 802 -- Reference SID 1306 | Inverter Side V-I Measurement1 <-> Universal Bridge
+    Reference SID 802 -- Reference SID 1306 | Inverter Side V-I Measurement1 <-> Universal Bridge
+    Reference SID 803 -- Reference SID 879 | Inverter Side V-I Measurement2 <-> Three-Phase Transformer (Two Windings)
+    Reference SID 803 -- Reference SID 879 | Inverter Side V-I Measurement2 <-> Three-Phase Transformer (Two Windings)
+    Reference SID 803 -- Reference SID 879 | Inverter Side V-I Measurement2 <-> Three-Phase Transformer (Two Windings)
+    Reference SID 803 -- Reference SID 1088 | Inverter Side V-I Measurement2 <-> PCC_VI_Meas
+    Reference SID 803 -- Reference SID 1088 | Inverter Side V-I Measurement2 <-> PCC_VI_Meas
+    Reference SID 803 -- Reference SID 1088 | Inverter Side V-I Measurement2 <-> PCC_VI_Meas
+    Reference SID 91 -- Reference SID 882 | Line 4 - 5 <-> Three-Phase Breaker
+    Reference SID 91 -- Reference SID 189 | Line 4 - 5 <-> load2
+    Reference SID 91 -- SubSystem SID 51 | Line 4 - 5 <-> Bus_4 230 KV
+    Reference SID 91 -- SubSystem SID 51 | Line 4 - 5 <-> Bus_4 230 KV
+    Reference SID 91 -- SubSystem SID 51 | Line 4 - 5 <-> Bus_4 230 KV
+    Reference SID 89 -- Reference SID 30 | Line 5 - 7 <-> Bus_5 230 KV
+    Reference SID 89 -- Reference SID 30 | Line 5 - 7 <-> Bus_5 230 KV
+    Reference SID 89 -- Reference SID 30 | Line 5 - 7 <-> Bus_5 230 KV
+    Reference SID 89 -- SubSystem SID 17 | Line 5 - 7 <-> Bus_7 230 KV
+    Reference SID 89 -- SubSystem SID 17 | Line 5 - 7 <-> Bus_7 230 KV
+    Reference SID 89 -- SubSystem SID 17 | Line 5 - 7 <-> Bus_7 230 KV
+    Reference SID 87 -- SubSystem SID 17 | Line 7- 8 <-> Bus_7 230 KV
+    Reference SID 87 -- SubSystem SID 17 | Line 7- 8 <-> Bus_7 230 KV
+    Reference SID 87 -- SubSystem SID 17 | Line 7- 8 <-> Bus_7 230 KV
+    Reference SID 87 -- Reference SID 50 | Line 7- 8 <-> Bus_8 230 KV
+    Reference SID 87 -- Reference SID 50 | Line 7- 8 <-> Bus_8 230 KV
+    Reference SID 87 -- Reference SID 50 | Line 7- 8 <-> Bus_8 230 KV
+    Reference SID 88 -- Reference SID 50 | Line 8 - 9 <-> Bus_8 230 KV
+    Reference SID 88 -- Reference SID 50 | Line 8 - 9 <-> Bus_8 230 KV
+    Reference SID 88 -- Reference SID 50 | Line 8 - 9 <-> Bus_8 230 KV
+    Reference SID 88 -- SubSystem SID 34 | Line 8 - 9 <-> Bus_9 230 KV
+    Reference SID 88 -- SubSystem SID 34 | Line 8 - 9 <-> Bus_9 230 KV
+    Reference SID 88 -- SubSystem SID 34 | Line 8 - 9 <-> Bus_9 230 KV
+    Reference SID 1088 -- Reference SID 846 | PCC_VI_Meas <-> Three-Phase Series RLC Branch2
+    Reference SID 1088 -- Reference SID 803 | PCC_VI_Meas <-> Inverter Side V-I Measurement2
+    Reference SID 1088 -- Reference SID 846 | PCC_VI_Meas <-> Three-Phase Series RLC Branch2
+    Reference SID 1088 -- Reference SID 803 | PCC_VI_Meas <-> Inverter Side V-I Measurement2
+    Reference SID 1088 -- Reference SID 846 | PCC_VI_Meas <-> Three-Phase Series RLC Branch2
+    Reference SID 1088 -- Reference SID 803 | PCC_VI_Meas <-> Inverter Side V-I Measurement2
+    Reference SID 845 -- Reference SID 802 | Three-Phase Series RLC Branch1 <-> Inverter Side V-I Measurement1
+    Reference SID 845 -- Reference SID 802 | Three-Phase Series RLC Branch1 <-> Inverter Side V-I Measurement1
+    Reference SID 845 -- Reference SID 802 | Three-Phase Series RLC Branch1 <-> Inverter Side V-I Measurement1
+    Reference SID 846 -- Reference SID 1088 | Three-Phase Series RLC Branch2 <-> PCC_VI_Meas
+    Reference SID 846 -- Reference SID 1088 | Three-Phase Series RLC Branch2 <-> PCC_VI_Meas
+    Reference SID 846 -- Reference SID 1088 | Three-Phase Series RLC Branch2 <-> PCC_VI_Meas
+    Reference SID 847 -- Reference SID 847 | Three-Phase Series RLC Branch3 <-> Three-Phase Series RLC Branch3
+    Reference SID 879 -- Reference SID 4 | Three-Phase Transformer (Two Windings) <-> Bus_2 18 KV
+    Reference SID 879 -- Reference SID 4 | Three-Phase Transformer (Two Windings) <-> Bus_2 18 KV
+    Reference SID 879 -- Reference SID 4 | Three-Phase Transformer (Two Windings) <-> Bus_2 18 KV
+    Reference SID 879 -- Reference SID 803 | Three-Phase Transformer (Two Windings) <-> Inverter Side V-I Measurement2
+    Reference SID 879 -- Reference SID 803 | Three-Phase Transformer (Two Windings) <-> Inverter Side V-I Measurement2
+    Reference SID 879 -- Reference SID 803 | Three-Phase Transformer (Two Windings) <-> Inverter Side V-I Measurement2
+    Reference SID 882 -- Reference SID 91 | Three-Phase Breaker <-> Line 4 - 5
+    Reference SID 882 -- Reference SID 886 | Three-Phase Breaker <-> Three-Phase Parallel RLC Load
+    Reference SID 882 -- Reference SID 886 | Three-Phase Breaker <-> Three-Phase Parallel RLC Load
+    Reference SID 882 -- Reference SID 886 | Three-Phase Breaker <-> Three-Phase Parallel RLC Load
+    Reference SID 1306 -- Reference SID 1308 | Universal Bridge <-> Vdclink/2.
+    Reference SID 1306 -- Reference SID 802 | Universal Bridge <-> Inverter Side V-I Measurement1
+    Reference SID 1306 -- Reference SID 802 | Universal Bridge <-> Inverter Side V-I Measurement1
+    Reference SID 1306 -- Reference SID 802 | Universal Bridge <-> Inverter Side V-I Measurement1
+    Reference SID 1306 -- Reference SID 1307 | Universal Bridge <-> Vdclink/2
+  To Workspace immediate signal sources:
+    Pa <- Mux2 (Mux), source port out:1
+    Pe <- Mux5 (Mux), source port out:1
+    DTH <- Mux1 (Mux), source port out:1
+    Vt <- Mux3 (Mux), source port out:1
+    PSS <- Mux4 (Mux), source port out:1
+    EFD <- Mux6 (Mux), source port out:1
+    t <- Clock (Clock), source port out:1
+    w <- Mux8 (Mux), source port out:1
+    Pm1_G1_log <- STG1 (Reference), source port out:4
+    P_out <- Bus Selector (BusSelector), source port out:1
+    f_out <- Gain (Gain), source port out:1
+    Pm3 <- STG1 (Reference), source port out:4
+    tuvar <- NO DIRECT SOURCE FOUND (), source port :
+    Ipcc_log <- PCC_VI_Meas (Reference), source port out:2
+    Vabc5_log <- Vabc5_From (From), source port out:1
+    Vpcc_log <- PCC_VI_Meas (Reference), source port out:1
+    f_vsg_log <- Gain9 (Gain), source port out:1
+ 
+MODEL: finalmodel3
+  Parsed blocks: 417 | parsed line/branch edges: 434
+  Root-level electrical edges: 86
+  G3 machine blocks: 1 | G3 parent SID(s): 555
+  Bus 3 measurement SID(s): 9
+  G3 PARENT SUBSYSTEM SID 555 immediate connections:
+    G3 [SubSystem:lconn] <-> 9 [Bus_3 13.8 KV:Reference] | physical=YES
+    G3 [SubSystem:lconn] <-> 9 [Bus_3 13.8 KV:Reference] | physical=YES
+    G3 [SubSystem:lconn] <-> 9 [Bus_3 13.8 KV:Reference] | physical=YES
+  BUS 3 V-I SENSOR SID 9 immediate connections:
+    No direct line edge found.
+  Root converter / transformer / filter electrical neighbours:
+    Reference SID 92 -- Reference SID 701 | Line 4 - 6 <-> load4
+    Reference SID 92 -- Reference SID 31 | Line 4 - 6 <-> Bus_6 230 KV
+    Reference SID 92 -- Reference SID 31 | Line 4 - 6 <-> Bus_6 230 KV
+    Reference SID 92 -- Reference SID 701 | Line 4 - 6 <-> load4
+    Reference SID 92 -- Reference SID 31 | Line 4 - 6 <-> Bus_6 230 KV
+    Reference SID 92 -- SubSystem SID 51 | Line 4 - 6 <-> Bus_4 230 KV
+    Reference SID 92 -- SubSystem SID 51 | Line 4 - 6 <-> Bus_4 230 KV
+    Reference SID 92 -- SubSystem SID 51 | Line 4 - 6 <-> Bus_4 230 KV
+    Reference SID 90 -- SubSystem SID 34 | Line 6 - 9 <-> Bus_9 230 KV
+    Reference SID 90 -- SubSystem SID 34 | Line 6 - 9 <-> Bus_9 230 KV
+    Reference SID 90 -- Reference SID 31 | Line 6 - 9 <-> Bus_6 230 KV
+    Reference SID 90 -- Reference SID 31 | Line 6 - 9 <-> Bus_6 230 KV
+    Reference SID 90 -- Reference SID 31 | Line 6 - 9 <-> Bus_6 230 KV
+    Reference SID 90 -- SubSystem SID 34 | Line 6 - 9 <-> Bus_9 230 KV
+    Reference SID 11 -- Reference SID 9 | 13.8 KV/230 KV 5.86 %Z <-> Bus_3 13.8 KV
+    Reference SID 11 -- Reference SID 9 | 13.8 KV/230 KV 5.86 %Z <-> Bus_3 13.8 KV
+    Reference SID 11 -- SubSystem SID 34 | 13.8 KV/230 KV 5.86 %Z <-> Bus_9 230 KV
+    Reference SID 11 -- SubSystem SID 34 | 13.8 KV/230 KV 5.86 %Z <-> Bus_9 230 KV
+    Reference SID 11 -- SubSystem SID 34 | 13.8 KV/230 KV 5.86 %Z <-> Bus_9 230 KV
+    Reference SID 12 -- Reference SID 33 | 16.5 KV/230 KV 5.76 %Z <-> Bus_1 16.5 KV
+    Reference SID 12 -- Reference SID 33 | 16.5 KV/230 KV 5.76 %Z <-> Bus_1 16.5 KV
+    Reference SID 12 -- Reference SID 33 | 16.5 KV/230 KV 5.76 %Z <-> Bus_1 16.5 KV
+    Reference SID 12 -- SubSystem SID 51 | 16.5 KV/230 KV 5.76 %Z <-> Bus_4 230 KV
+    Reference SID 12 -- SubSystem SID 51 | 16.5 KV/230 KV 5.76 %Z <-> Bus_4 230 KV
+    Reference SID 12 -- SubSystem SID 51 | 16.5 KV/230 KV 5.76 %Z <-> Bus_4 230 KV
+    Reference SID 13 -- Reference SID 4 | 18KV/230KV 6.25 %Z <-> Bus_2 18 KV
+    Reference SID 13 -- SubSystem SID 17 | 18KV/230KV 6.25 %Z <-> Bus_7 230 KV
+    Reference SID 13 -- Reference SID 4 | 18KV/230KV 6.25 %Z <-> Bus_2 18 KV
+    Reference SID 13 -- Reference SID 4 | 18KV/230KV 6.25 %Z <-> Bus_2 18 KV
+    Reference SID 13 -- SubSystem SID 17 | 18KV/230KV 6.25 %Z <-> Bus_7 230 KV
+    Reference SID 13 -- SubSystem SID 17 | 18KV/230KV 6.25 %Z <-> Bus_7 230 KV
+    Reference SID 33 -- Reference SID 12 | Bus_1 16.5 KV <-> 16.5 KV/230 KV 5.76 %Z
+    Reference SID 33 -- Reference SID 12 | Bus_1 16.5 KV <-> 16.5 KV/230 KV 5.76 %Z
+    Reference SID 33 -- Reference SID 12 | Bus_1 16.5 KV <-> 16.5 KV/230 KV 5.76 %Z
+    Reference SID 33 -- SubSystem SID 468 | Bus_1 16.5 KV <-> G1
+    Reference SID 33 -- SubSystem SID 468 | Bus_1 16.5 KV <-> G1
+    Reference SID 33 -- SubSystem SID 468 | Bus_1 16.5 KV <-> G1
+    Reference SID 4 -- Reference SID 879 | Bus_2 18 KV <-> Three-Phase Transformer (Two Windings)
+    Reference SID 4 -- Reference SID 13 | Bus_2 18 KV <-> 18KV/230KV 6.25 %Z
+    Reference SID 4 -- Reference SID 13 | Bus_2 18 KV <-> 18KV/230KV 6.25 %Z
+    Reference SID 4 -- Reference SID 13 | Bus_2 18 KV <-> 18KV/230KV 6.25 %Z
+    Reference SID 4 -- Reference SID 879 | Bus_2 18 KV <-> Three-Phase Transformer (Two Windings)
+    Reference SID 4 -- Reference SID 879 | Bus_2 18 KV <-> Three-Phase Transformer (Two Windings)
+    Reference SID 9 -- Reference SID 101 | Bus_3 13.8 KV <-> Load Flow Bus8
+    Reference SID 9 -- Reference SID 11 | Bus_3 13.8 KV <-> 13.8 KV/230 KV 5.86 %Z
+    Reference SID 9 -- Reference SID 11 | Bus_3 13.8 KV <-> 13.8 KV/230 KV 5.86 %Z
+    Reference SID 9 -- SubSystem SID 555 | Bus_3 13.8 KV <-> G3
+    Reference SID 9 -- SubSystem SID 555 | Bus_3 13.8 KV <-> G3
+    Reference SID 9 -- SubSystem SID 555 | Bus_3 13.8 KV <-> G3
+    Reference SID 30 -- Reference SID 89 | Bus_5 230 KV <-> Line 5 - 7
+    Reference SID 30 -- Reference SID 89 | Bus_5 230 KV <-> Line 5 - 7
+    Reference SID 30 -- Reference SID 89 | Bus_5 230 KV <-> Line 5 - 7
+    Reference SID 30 -- Reference SID 189 | Bus_5 230 KV <-> load2
+    Reference SID 31 -- Reference SID 92 | Bus_6 230 KV <-> Line 4 - 6
+    Reference SID 31 -- Reference SID 92 | Bus_6 230 KV <-> Line 4 - 6
+    Reference SID 31 -- Reference SID 92 | Bus_6 230 KV <-> Line 4 - 6
+    Reference SID 31 -- Reference SID 90 | Bus_6 230 KV <-> Line 6 - 9
+    Reference SID 31 -- Reference SID 90 | Bus_6 230 KV <-> Line 6 - 9
+    Reference SID 31 -- Reference SID 90 | Bus_6 230 KV <-> Line 6 - 9
+    Reference SID 50 -- Reference SID 88 | Bus_8 230 KV <-> Line 8 - 9
+    Reference SID 50 -- Reference SID 88 | Bus_8 230 KV <-> Line 8 - 9
+    Reference SID 50 -- Reference SID 88 | Bus_8 230 KV <-> Line 8 - 9
+    Reference SID 50 -- Reference SID 87 | Bus_8 230 KV <-> Line 7- 8
+    Reference SID 50 -- Reference SID 87 | Bus_8 230 KV <-> Line 7- 8
+    Reference SID 50 -- Reference SID 87 | Bus_8 230 KV <-> Line 7- 8
+    Reference SID 802 -- Reference SID 1074 | Inverter Side V-I Measurement1 <-> Universal Bridge
+    Reference SID 802 -- Reference SID 845 | Inverter Side V-I Measurement1 <-> Three-Phase Series RLC Branch1
+    Reference SID 802 -- Reference SID 845 | Inverter Side V-I Measurement1 <-> Three-Phase Series RLC Branch1
+    Reference SID 802 -- Reference SID 845 | Inverter Side V-I Measurement1 <-> Three-Phase Series RLC Branch1
+    Reference SID 802 -- Reference SID 1074 | Inverter Side V-I Measurement1 <-> Universal Bridge
+    Reference SID 802 -- Reference SID 1074 | Inverter Side V-I Measurement1 <-> Universal Bridge
+    Reference SID 803 -- Reference SID 879 | Inverter Side V-I Measurement2 <-> Three-Phase Transformer (Two Windings)
+    Reference SID 803 -- Reference SID 879 | Inverter Side V-I Measurement2 <-> Three-Phase Transformer (Two Windings)
+    Reference SID 803 -- Reference SID 879 | Inverter Side V-I Measurement2 <-> Three-Phase Transformer (Two Windings)
+    Reference SID 803 -- Reference SID 1088 | Inverter Side V-I Measurement2 <-> PCC_VI_Meas
+    Reference SID 803 -- Reference SID 1088 | Inverter Side V-I Measurement2 <-> PCC_VI_Meas
+    Reference SID 803 -- Reference SID 1088 | Inverter Side V-I Measurement2 <-> PCC_VI_Meas
+    Reference SID 91 -- Reference SID 882 | Line 4 - 5 <-> Three-Phase Breaker
+    Reference SID 91 -- Reference SID 189 | Line 4 - 5 <-> load2
+    Reference SID 91 -- SubSystem SID 51 | Line 4 - 5 <-> Bus_4 230 KV
+    Reference SID 91 -- SubSystem SID 51 | Line 4 - 5 <-> Bus_4 230 KV
+    Reference SID 91 -- SubSystem SID 51 | Line 4 - 5 <-> Bus_4 230 KV
+    Reference SID 89 -- Reference SID 30 | Line 5 - 7 <-> Bus_5 230 KV
+    Reference SID 89 -- Reference SID 30 | Line 5 - 7 <-> Bus_5 230 KV
+    Reference SID 89 -- Reference SID 30 | Line 5 - 7 <-> Bus_5 230 KV
+    Reference SID 89 -- SubSystem SID 17 | Line 5 - 7 <-> Bus_7 230 KV
+    Reference SID 89 -- SubSystem SID 17 | Line 5 - 7 <-> Bus_7 230 KV
+    Reference SID 89 -- SubSystem SID 17 | Line 5 - 7 <-> Bus_7 230 KV
+    Reference SID 87 -- SubSystem SID 17 | Line 7- 8 <-> Bus_7 230 KV
+    Reference SID 87 -- SubSystem SID 17 | Line 7- 8 <-> Bus_7 230 KV
+    Reference SID 87 -- SubSystem SID 17 | Line 7- 8 <-> Bus_7 230 KV
+    Reference SID 87 -- Reference SID 50 | Line 7- 8 <-> Bus_8 230 KV
+    Reference SID 87 -- Reference SID 50 | Line 7- 8 <-> Bus_8 230 KV
+    Reference SID 87 -- Reference SID 50 | Line 7- 8 <-> Bus_8 230 KV
+    Reference SID 88 -- Reference SID 50 | Line 8 - 9 <-> Bus_8 230 KV
+    Reference SID 88 -- Reference SID 50 | Line 8 - 9 <-> Bus_8 230 KV
+    Reference SID 88 -- Reference SID 50 | Line 8 - 9 <-> Bus_8 230 KV
+    Reference SID 88 -- SubSystem SID 34 | Line 8 - 9 <-> Bus_9 230 KV
+    Reference SID 88 -- SubSystem SID 34 | Line 8 - 9 <-> Bus_9 230 KV
+    Reference SID 88 -- SubSystem SID 34 | Line 8 - 9 <-> Bus_9 230 KV
+    Reference SID 1088 -- Reference SID 846 | PCC_VI_Meas <-> Three-Phase Series RLC Branch2
+    Reference SID 1088 -- Reference SID 803 | PCC_VI_Meas <-> Inverter Side V-I Measurement2
+    Reference SID 1088 -- Reference SID 846 | PCC_VI_Meas <-> Three-Phase Series RLC Branch2
+    Reference SID 1088 -- Reference SID 803 | PCC_VI_Meas <-> Inverter Side V-I Measurement2
+    Reference SID 1088 -- Reference SID 846 | PCC_VI_Meas <-> Three-Phase Series RLC Branch2
+    Reference SID 1088 -- Reference SID 803 | PCC_VI_Meas <-> Inverter Side V-I Measurement2
+    Reference SID 845 -- Reference SID 802 | Three-Phase Series RLC Branch1 <-> Inverter Side V-I Measurement1
+    Reference SID 845 -- Reference SID 802 | Three-Phase Series RLC Branch1 <-> Inverter Side V-I Measurement1
+    Reference SID 845 -- Reference SID 802 | Three-Phase Series RLC Branch1 <-> Inverter Side V-I Measurement1
+    Reference SID 846 -- Reference SID 1088 | Three-Phase Series RLC Branch2 <-> PCC_VI_Meas
+    Reference SID 846 -- Reference SID 1088 | Three-Phase Series RLC Branch2 <-> PCC_VI_Meas
+    Reference SID 846 -- Reference SID 1088 | Three-Phase Series RLC Branch2 <-> PCC_VI_Meas
+    Reference SID 847 -- Reference SID 847 | Three-Phase Series RLC Branch3 <-> Three-Phase Series RLC Branch3
+    Reference SID 879 -- Reference SID 4 | Three-Phase Transformer (Two Windings) <-> Bus_2 18 KV
+    Reference SID 879 -- Reference SID 4 | Three-Phase Transformer (Two Windings) <-> Bus_2 18 KV
+    Reference SID 879 -- Reference SID 4 | Three-Phase Transformer (Two Windings) <-> Bus_2 18 KV
+    Reference SID 879 -- Reference SID 803 | Three-Phase Transformer (Two Windings) <-> Inverter Side V-I Measurement2
+    Reference SID 879 -- Reference SID 803 | Three-Phase Transformer (Two Windings) <-> Inverter Side V-I Measurement2
+    Reference SID 879 -- Reference SID 803 | Three-Phase Transformer (Two Windings) <-> Inverter Side V-I Measurement2
+    Reference SID 882 -- Reference SID 91 | Three-Phase Breaker <-> Line 4 - 5
+    Reference SID 882 -- Reference SID 886 | Three-Phase Breaker <-> Three-Phase Parallel RLC Load
+    Reference SID 882 -- Reference SID 886 | Three-Phase Breaker <-> Three-Phase Parallel RLC Load
+    Reference SID 882 -- Reference SID 886 | Three-Phase Breaker <-> Three-Phase Parallel RLC Load
+    Reference SID 1074 -- Reference SID 802 | Universal Bridge <-> Inverter Side V-I Measurement1
+    Reference SID 1074 -- Reference SID 802 | Universal Bridge <-> Inverter Side V-I Measurement1
+    Reference SID 1074 -- Reference SID 1075 | Universal Bridge <-> Vdclink/2
+    Reference SID 1074 -- Reference SID 802 | Universal Bridge <-> Inverter Side V-I Measurement1
+    Reference SID 1074 -- Reference SID 1076 | Universal Bridge <-> Vdclink/2.
+  To Workspace immediate signal sources:
+    Pa <- Mux2 (Mux), source port out:1
+    Pe <- Mux5 (Mux), source port out:1
+    DTH <- Mux1 (Mux), source port out:1
+    Vt <- Mux3 (Mux), source port out:1
+    PSS <- Mux4 (Mux), source port out:1
+    EFD <- Mux6 (Mux), source port out:1
+    t <- Clock (Clock), source port out:1
+    w <- Mux8 (Mux), source port out:1
+    Pm1_G1_log <- STG1 (Reference), source port out:4
+    P_out <- Bus Selector (BusSelector), source port out:1
+    f_out <- Gain (Gain), source port out:1
+    Pm3 <- STG1 (Reference), source port out:4
+    tuvar <- NO DIRECT SOURCE FOUND (), source port :
+    Ipcc_log <- PCC_VI_Meas (Reference), source port out:2
+    Vabc5_log <- Vabc5_From (From), source port out:1
+    Vpcc_log <- PCC_VI_Meas (Reference), source port out:1
+ 
+INTERPRETATION RULES
+1) A root edge from G3 subsystem SID 555 to Bus 3 sensor SID 9 proves that the G3 branch is still connected through that measurement block.
+2) A converter component being present is not proof that its AC terminals reach Bus 3. Follow the three phase connector edges through each filter, measurement and transformer to the Bus 3 network.
+3) A transformer nameplate voltage, winding connection and nominal MVA must be checked against the actual Bus 3 side before connection changes.
+4) The To Workspace source table identifies only the immediate signal source. A Bus Selector output must be interpreted using its OutputSignals property.
+5) No model modifications are made by this script. The outputs are evidence for a later, separately backed-up MATLAB API repair script.

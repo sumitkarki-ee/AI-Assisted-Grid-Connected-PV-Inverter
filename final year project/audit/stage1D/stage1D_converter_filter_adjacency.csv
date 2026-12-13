@@ -1,0 +1,690 @@
+Model,CandidateClass,XmlFile,CandidateBlockName,CandidateBlockType,CandidateSID,CandidateEndpoint,CandidatePortClass,CandidatePortNumber,NeighbourEndpoint,NeighbourSID,NeighbourBlockName,NeighbourBlockType,SignalName,IsElectricalConnection
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#rconn:2,rconn,2,19#rconn:1,19,Conn2,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#rconn:1,rconn,1,18#rconn:1,18,Conn1,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#rconn:3,rconn,3,20#rconn:1,20,Conn3,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#lconn:1,lconn,1,24#rconn:1,24,Conn7,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#lconn:2,lconn,2,25#rconn:1,25,Conn8,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#lconn:3,lconn,3,26#rconn:1,26,Conn9,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement3,Reference,16,16#rconn:2,rconn,2,22#rconn:1,22,Conn5,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement3,Reference,16,16#rconn:1,rconn,1,21#rconn:1,21,Conn4,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement3,Reference,16,16#rconn:3,rconn,3,23#rconn:1,23,Conn6,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#lconn:3,lconn,3,48#rconn:1,48,Conn12,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#lconn:2,lconn,2,47#rconn:1,47,Conn11,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#lconn:1,lconn,1,46#rconn:1,46,Conn10,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#rconn:3,rconn,3,42#rconn:1,42,Conn3,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#rconn:1,rconn,1,40#rconn:1,40,Conn1,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#rconn:2,rconn,2,41#rconn:1,41,Conn2,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement3,Reference,36,36#rconn:3,rconn,3,45#rconn:1,45,Conn6,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement3,Reference,36,36#rconn:1,rconn,1,43#rconn:1,43,Conn4,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement3,Reference,36,36#rconn:2,rconn,2,44#rconn:1,44,Conn5,PMIOPort,,YES
+WSCC01,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_471.xml,Real-Imag to Complex,RealImagToComplex,493,493#in:2,in,2,476#out:7,476,Bus Selector,BusSelector,<Stator voltage  vq (pu)>,NO
+WSCC01,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_471.xml,Real-Imag to Complex,RealImagToComplex,493,493#out:1,out,1,481#in:1,481,Goto1,Goto,,NO
+WSCC01,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_471.xml,Real-Imag to Complex,RealImagToComplex,493,493#in:1,in,1,476#out:6,476,Bus Selector,BusSelector,<Stator voltage  vd (pu)>,NO
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#lconn:3,lconn,3,53#lconn:3,53,Three-Phase V-I Measurement3,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#lconn:2,lconn,2,53#lconn:2,53,Three-Phase V-I Measurement3,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#lconn:1,lconn,1,53#lconn:1,53,Three-Phase V-I Measurement3,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#rconn:3,rconn,3,59#rconn:1,59,Conn3,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#rconn:1,rconn,1,57#rconn:1,57,Conn1,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#rconn:2,rconn,2,58#rconn:1,58,Conn2,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#lconn:3,lconn,3,52#lconn:3,52,Three-Phase V-I Measurement1,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#lconn:2,lconn,2,52#lconn:2,52,Three-Phase V-I Measurement1,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#lconn:1,lconn,1,52#lconn:1,52,Three-Phase V-I Measurement1,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#rconn:3,rconn,3,62#rconn:1,62,Conn6,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#rconn:1,rconn,1,60#rconn:1,60,Conn4,PMIOPort,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#rconn:2,rconn,2,61#rconn:1,61,Conn5,PMIOPort,,YES
+WSCC01,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_515.xml,Real-Imag to Complex,RealImagToComplex,537,537#in:2,in,2,520#out:7,520,Bus Selector,BusSelector,<Stator voltage  vq (pu)>,NO
+WSCC01,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_515.xml,Real-Imag to Complex,RealImagToComplex,537,537#out:1,out,1,525#in:1,525,Goto1,Goto,,NO
+WSCC01,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_515.xml,Real-Imag to Complex,RealImagToComplex,537,537#in:1,in,1,520#out:6,520,Bus Selector,BusSelector,<Stator voltage  vd (pu)>,NO
+WSCC01,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_558.xml,Real-Imag to Complex,RealImagToComplex,580,580#in:1,in,1,563#out:6,563,Bus Selector,BusSelector,<Stator voltage  vd (pu)>,NO
+WSCC01,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_558.xml,Real-Imag to Complex,RealImagToComplex,580,580#out:1,out,1,568#in:1,568,Goto1,Goto,,NO
+WSCC01,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_558.xml,Real-Imag to Complex,RealImagToComplex,580,580#in:2,in,2,563#out:7,563,Bus Selector,BusSelector,<Stator voltage  vq (pu)>,NO
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:1,lconn,1,701#lconn:1,701,load4,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:1,lconn,1,31#rconn:1,31,Bus_6 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:2,lconn,2,31#rconn:2,31,Bus_6 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:3,lconn,3,701#lconn:3,701,load4,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:3,lconn,3,31#rconn:3,31,Bus_6 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#rconn:2,rconn,2,51#rconn:5,51,Bus_4 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#rconn:1,rconn,1,51#rconn:4,51,Bus_4 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#rconn:3,rconn,3,51#rconn:6,51,Bus_4 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#rconn:1,rconn,1,34#lconn:4,34,Bus_9 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#rconn:2,rconn,2,34#lconn:5,34,Bus_9 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#lconn:1,lconn,1,31#lconn:1,31,Bus_6 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#lconn:2,lconn,2,31#lconn:2,31,Bus_6 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#lconn:3,lconn,3,31#lconn:3,31,Bus_6 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#rconn:3,rconn,3,34#lconn:6,34,Bus_9 230 KV,SubSystem,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#lconn:2,lconn,2,9#lconn:2,9,Bus_3 13.8 KV,Reference,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#lconn:3,lconn,3,9#lconn:3,9,Bus_3 13.8 KV,Reference,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#rconn:1,rconn,1,34#rconn:1,34,Bus_9 230 KV,SubSystem,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#rconn:2,rconn,2,34#rconn:2,34,Bus_9 230 KV,SubSystem,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#rconn:3,rconn,3,34#rconn:3,34,Bus_9 230 KV,SubSystem,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#lconn:1,lconn,1,33#lconn:1,33,Bus_1 16.5 KV,Reference,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#lconn:3,lconn,3,33#lconn:3,33,Bus_1 16.5 KV,Reference,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#lconn:2,lconn,2,33#lconn:2,33,Bus_1 16.5 KV,Reference,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#rconn:1,rconn,1,51#lconn:1,51,Bus_4 230 KV,SubSystem,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#rconn:2,rconn,2,51#lconn:2,51,Bus_4 230 KV,SubSystem,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#rconn:3,rconn,3,51#lconn:3,51,Bus_4 230 KV,SubSystem,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#lconn:2,lconn,2,4#rconn:2,4,Bus_2 18 KV,Reference,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#rconn:2,rconn,2,17#lconn:2,17,Bus_7 230 KV,SubSystem,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#lconn:1,lconn,1,4#rconn:1,4,Bus_2 18 KV,Reference,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#lconn:3,lconn,3,4#rconn:3,4,Bus_2 18 KV,Reference,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#rconn:1,rconn,1,17#lconn:1,17,Bus_7 230 KV,SubSystem,,YES
+WSCC01,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#rconn:3,rconn,3,17#lconn:3,17,Bus_7 230 KV,SubSystem,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#lconn:1,lconn,1,12#lconn:1,12,16.5 KV/230 KV 5.76 %Z,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#lconn:3,lconn,3,12#lconn:3,12,16.5 KV/230 KV 5.76 %Z,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#lconn:2,lconn,2,12#lconn:2,12,16.5 KV/230 KV 5.76 %Z,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#rconn:1,rconn,1,468#lconn:1,468,G1,SubSystem,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#rconn:2,rconn,2,468#lconn:2,468,G1,SubSystem,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#rconn:3,rconn,3,468#lconn:3,468,G1,SubSystem,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#lconn:2,lconn,2,512#lconn:2,512,G2,SubSystem,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#rconn:2,rconn,2,13#lconn:2,13,18KV/230KV 6.25 %Z,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#rconn:1,rconn,1,13#lconn:1,13,18KV/230KV 6.25 %Z,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#rconn:3,rconn,3,13#lconn:3,13,18KV/230KV 6.25 %Z,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#lconn:3,lconn,3,512#lconn:3,512,G2,SubSystem,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#lconn:1,lconn,1,512#lconn:1,512,G2,SubSystem,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#lconn:1,lconn,1,101#lconn:1,101,Load Flow Bus8,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#lconn:2,lconn,2,11#lconn:2,11,13.8 KV/230 KV 5.86 %Z,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#lconn:3,lconn,3,11#lconn:3,11,13.8 KV/230 KV 5.86 %Z,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#rconn:1,rconn,1,555#lconn:1,555,G3,SubSystem,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#rconn:2,rconn,2,555#lconn:2,555,G3,SubSystem,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#rconn:3,rconn,3,555#lconn:3,555,G3,SubSystem,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#rconn:1,rconn,1,91#lconn:1,91,Line 4 - 5,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#rconn:2,rconn,2,91#lconn:2,91,Line 4 - 5,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#rconn:3,rconn,3,91#lconn:3,91,Line 4 - 5,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#lconn:1,lconn,1,89#rconn:1,89,Line 5 - 7,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#lconn:2,lconn,2,89#rconn:2,89,Line 5 - 7,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#lconn:3,lconn,3,89#rconn:3,89,Line 5 - 7,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#rconn:1,rconn,1,92#lconn:1,92,Line 4 - 6,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#rconn:2,rconn,2,92#lconn:2,92,Line 4 - 6,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#rconn:3,rconn,3,92#lconn:3,92,Line 4 - 6,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#lconn:1,lconn,1,90#lconn:1,90,Line 6 - 9,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#lconn:2,lconn,2,90#lconn:2,90,Line 6 - 9,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#lconn:3,lconn,3,90#lconn:3,90,Line 6 - 9,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#lconn:1,lconn,1,88#lconn:1,88,Line 8 - 9,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#lconn:2,lconn,2,88#lconn:2,88,Line 8 - 9,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#lconn:3,lconn,3,88#lconn:3,88,Line 8 - 9,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#rconn:1,rconn,1,87#rconn:1,87,Line 7- 8,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#rconn:2,rconn,2,87#rconn:2,87,Line 7- 8,Reference,,YES
+WSCC01,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#rconn:3,rconn,3,87#rconn:3,87,Line 7- 8,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#lconn:1,lconn,1,30#rconn:1,30,Bus_5 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#lconn:1,lconn,1,189#lconn:1,189,load2,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#lconn:2,lconn,2,30#rconn:2,30,Bus_5 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#lconn:3,lconn,3,30#rconn:3,30,Bus_5 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#lconn:3,lconn,3,189#lconn:3,189,load2,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#rconn:2,rconn,2,51#rconn:2,51,Bus_4 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#rconn:1,rconn,1,51#rconn:1,51,Bus_4 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#rconn:3,rconn,3,51#rconn:3,51,Bus_4 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#rconn:1,rconn,1,30#lconn:1,30,Bus_5 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#rconn:2,rconn,2,30#lconn:2,30,Bus_5 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#rconn:3,rconn,3,30#lconn:3,30,Bus_5 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#lconn:1,lconn,1,17#rconn:6,17,Bus_7 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#lconn:2,lconn,2,17#rconn:5,17,Bus_7 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#lconn:3,lconn,3,17#rconn:4,17,Bus_7 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#lconn:1,lconn,1,17#rconn:1,17,Bus_7 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#lconn:2,lconn,2,17#rconn:2,17,Bus_7 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#lconn:3,lconn,3,17#rconn:3,17,Bus_7 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#rconn:1,rconn,1,50#rconn:1,50,Bus_8 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#rconn:2,rconn,2,50#rconn:2,50,Bus_8 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#rconn:3,rconn,3,50#rconn:3,50,Bus_8 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#lconn:1,lconn,1,50#lconn:1,50,Bus_8 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#lconn:2,lconn,2,50#lconn:2,50,Bus_8 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#lconn:3,lconn,3,50#lconn:3,50,Bus_8 230 KV,Reference,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#rconn:2,rconn,2,34#lconn:2,34,Bus_9 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#rconn:1,rconn,1,34#lconn:1,34,Bus_9 230 KV,SubSystem,,YES
+WSCC01,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#rconn:3,rconn,3,34#lconn:3,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#rconn:2,rconn,2,19#rconn:1,19,Conn2,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#rconn:1,rconn,1,18#rconn:1,18,Conn1,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#rconn:3,rconn,3,20#rconn:1,20,Conn3,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#lconn:1,lconn,1,24#rconn:1,24,Conn7,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#lconn:2,lconn,2,25#rconn:1,25,Conn8,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#lconn:3,lconn,3,26#rconn:1,26,Conn9,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement3,Reference,16,16#rconn:2,rconn,2,22#rconn:1,22,Conn5,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement3,Reference,16,16#rconn:1,rconn,1,21#rconn:1,21,Conn4,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement3,Reference,16,16#rconn:3,rconn,3,23#rconn:1,23,Conn6,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#lconn:3,lconn,3,48#rconn:1,48,Conn12,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#lconn:2,lconn,2,47#rconn:1,47,Conn11,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#lconn:1,lconn,1,46#rconn:1,46,Conn10,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#rconn:3,rconn,3,42#rconn:1,42,Conn3,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#rconn:1,rconn,1,40#rconn:1,40,Conn1,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#rconn:2,rconn,2,41#rconn:1,41,Conn2,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement3,Reference,36,36#rconn:3,rconn,3,45#rconn:1,45,Conn6,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement3,Reference,36,36#rconn:1,rconn,1,43#rconn:1,43,Conn4,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement3,Reference,36,36#rconn:2,rconn,2,44#rconn:1,44,Conn5,PMIOPort,,YES
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_471.xml,Real-Imag to Complex,RealImagToComplex,493,493#in:2,in,2,476#out:7,476,Bus Selector,BusSelector,<Stator voltage  vq (pu)>,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_471.xml,Real-Imag to Complex,RealImagToComplex,493,493#out:1,out,1,481#in:1,481,Goto1,Goto,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_471.xml,Real-Imag to Complex,RealImagToComplex,493,493#in:1,in,1,476#out:6,476,Bus Selector,BusSelector,<Stator voltage  vd (pu)>,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#lconn:3,lconn,3,53#lconn:3,53,Three-Phase V-I Measurement3,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#lconn:2,lconn,2,53#lconn:2,53,Three-Phase V-I Measurement3,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#lconn:1,lconn,1,53#lconn:1,53,Three-Phase V-I Measurement3,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#rconn:3,rconn,3,59#rconn:1,59,Conn3,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#rconn:1,rconn,1,57#rconn:1,57,Conn1,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#rconn:2,rconn,2,58#rconn:1,58,Conn2,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#lconn:3,lconn,3,52#lconn:3,52,Three-Phase V-I Measurement1,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#lconn:2,lconn,2,52#lconn:2,52,Three-Phase V-I Measurement1,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#lconn:1,lconn,1,52#lconn:1,52,Three-Phase V-I Measurement1,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#rconn:3,rconn,3,62#rconn:1,62,Conn6,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#rconn:1,rconn,1,60#rconn:1,60,Conn4,PMIOPort,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#rconn:2,rconn,2,61#rconn:1,61,Conn5,PMIOPort,,YES
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_558.xml,Real-Imag to Complex,RealImagToComplex,580,580#in:1,in,1,563#out:6,563,Bus Selector,BusSelector,<Stator voltage  vd (pu)>,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_558.xml,Real-Imag to Complex,RealImagToComplex,580,580#out:1,out,1,568#in:1,568,Goto1,Goto,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_558.xml,Real-Imag to Complex,RealImagToComplex,580,580#in:2,in,2,563#out:7,563,Bus Selector,BusSelector,<Stator voltage  vq (pu)>,NO
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:1,lconn,1,701#lconn:1,701,load4,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:1,lconn,1,31#rconn:1,31,Bus_6 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:2,lconn,2,31#rconn:2,31,Bus_6 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:3,lconn,3,701#lconn:3,701,load4,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:3,lconn,3,31#rconn:3,31,Bus_6 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#rconn:2,rconn,2,51#rconn:5,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#rconn:1,rconn,1,51#rconn:4,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#rconn:3,rconn,3,51#rconn:6,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#rconn:1,rconn,1,34#lconn:4,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#rconn:2,rconn,2,34#lconn:5,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#lconn:1,lconn,1,31#lconn:1,31,Bus_6 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#lconn:2,lconn,2,31#lconn:2,31,Bus_6 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#lconn:3,lconn,3,31#lconn:3,31,Bus_6 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#rconn:3,rconn,3,34#lconn:6,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#lconn:2,lconn,2,9#lconn:2,9,Bus_3 13.8 KV,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#lconn:3,lconn,3,9#lconn:3,9,Bus_3 13.8 KV,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#rconn:1,rconn,1,34#rconn:1,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#rconn:2,rconn,2,34#rconn:2,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#rconn:3,rconn,3,34#rconn:3,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#lconn:1,lconn,1,33#lconn:1,33,Bus_1 16.5 KV,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#lconn:3,lconn,3,33#lconn:3,33,Bus_1 16.5 KV,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#lconn:2,lconn,2,33#lconn:2,33,Bus_1 16.5 KV,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#rconn:1,rconn,1,51#lconn:1,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#rconn:2,rconn,2,51#lconn:2,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#rconn:3,rconn,3,51#lconn:3,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#lconn:2,lconn,2,4#rconn:2,4,Bus_2 18 KV,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#rconn:2,rconn,2,17#lconn:2,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#lconn:1,lconn,1,4#rconn:1,4,Bus_2 18 KV,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#lconn:3,lconn,3,4#rconn:3,4,Bus_2 18 KV,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#rconn:1,rconn,1,17#lconn:1,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#rconn:3,rconn,3,17#lconn:3,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#lconn:1,lconn,1,12#lconn:1,12,16.5 KV/230 KV 5.76 %Z,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#lconn:3,lconn,3,12#lconn:3,12,16.5 KV/230 KV 5.76 %Z,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#lconn:2,lconn,2,12#lconn:2,12,16.5 KV/230 KV 5.76 %Z,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#rconn:1,rconn,1,468#lconn:1,468,G1,SubSystem,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#rconn:2,rconn,2,468#lconn:2,468,G1,SubSystem,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#rconn:3,rconn,3,468#lconn:3,468,G1,SubSystem,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#lconn:2,lconn,2,879#rconn:2,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#rconn:2,rconn,2,13#lconn:2,13,18KV/230KV 6.25 %Z,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#rconn:1,rconn,1,13#lconn:1,13,18KV/230KV 6.25 %Z,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#rconn:3,rconn,3,13#lconn:3,13,18KV/230KV 6.25 %Z,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#lconn:3,lconn,3,879#rconn:3,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#lconn:1,lconn,1,879#rconn:1,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#lconn:1,lconn,1,101#lconn:1,101,Load Flow Bus8,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#lconn:2,lconn,2,11#lconn:2,11,13.8 KV/230 KV 5.86 %Z,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#lconn:3,lconn,3,11#lconn:3,11,13.8 KV/230 KV 5.86 %Z,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#rconn:1,rconn,1,555#lconn:1,555,G3,SubSystem,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#rconn:2,rconn,2,555#lconn:2,555,G3,SubSystem,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#rconn:3,rconn,3,555#lconn:3,555,G3,SubSystem,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#lconn:1,lconn,1,89#rconn:1,89,Line 5 - 7,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#lconn:2,lconn,2,89#rconn:2,89,Line 5 - 7,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#lconn:3,lconn,3,89#rconn:3,89,Line 5 - 7,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#rconn:2,rconn,2,189#lconn:2,189,load2,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#rconn:1,rconn,1,92#lconn:1,92,Line 4 - 6,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#rconn:2,rconn,2,92#lconn:2,92,Line 4 - 6,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#rconn:3,rconn,3,92#lconn:3,92,Line 4 - 6,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#lconn:1,lconn,1,90#lconn:1,90,Line 6 - 9,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#lconn:2,lconn,2,90#lconn:2,90,Line 6 - 9,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#lconn:3,lconn,3,90#lconn:3,90,Line 6 - 9,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#lconn:1,lconn,1,88#lconn:1,88,Line 8 - 9,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#lconn:2,lconn,2,88#lconn:2,88,Line 8 - 9,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#lconn:3,lconn,3,88#lconn:3,88,Line 8 - 9,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#rconn:1,rconn,1,87#rconn:1,87,Line 7- 8,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#rconn:2,rconn,2,87#rconn:2,87,Line 7- 8,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#rconn:3,rconn,3,87#rconn:3,87,Line 7- 8,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,C3,Reference,721,721#rconn:1,rconn,1,806#lconn:1,806,L1,Reference,,YES
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,IGBT/Diode1,Reference,799,799#lconn:1,lconn,1,806#rconn:1,806,L1,Reference,,YES
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,IGBT/Diode1,Reference,799,799#out:1,out,1,734#in:1,734,E1,Terminator,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,IGBT/Diode1,Reference,799,799#in:1,in,1,735#out:1,735,From,From,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Integrator,DiscreteIntegrator,881,881#in:1,in,1,815#out:1,815,PID Controller1,Reference,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Integrator,DiscreteIntegrator,881,881#out:1,out,1,784#in:1,784,Goto13,Goto,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Integrator,DiscreteIntegrator,881,881#out:1,out,1,719#in:2,719,Alpha-Beta-Zero to dq1,Reference,,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#lconn:1,lconn,1,849#lconn:1,849,Two-Level Converter,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#rconn:3,rconn,3,845#lconn:3,845,Three-Phase Series RLC Branch1,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#rconn:2,rconn,2,845#lconn:2,845,Three-Phase Series RLC Branch1,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#rconn:1,rconn,1,845#lconn:1,845,Three-Phase Series RLC Branch1,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#lconn:3,lconn,3,849#lconn:3,849,Two-Level Converter,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#lconn:2,lconn,2,849#lconn:2,849,Two-Level Converter,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#out:2,out,2,792#in:1,792,Goto5,Goto,,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#out:2,out,2,831#in:2,831,Scope1,Scope,,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#out:1,out,1,831#in:1,831,Scope1,Scope,,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#rconn:3,rconn,3,879#lconn:3,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#lconn:2,lconn,2,846#rconn:2,846,Three-Phase Series RLC Branch2,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#rconn:1,rconn,1,879#lconn:1,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#lconn:3,lconn,3,846#rconn:3,846,Three-Phase Series RLC Branch2,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#rconn:2,rconn,2,879#lconn:2,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#lconn:1,lconn,1,846#rconn:1,846,Three-Phase Series RLC Branch2,Reference,,YES
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:1,out,1,832#in:1,832,Scope2,Scope,,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:1,out,1,853#in:1,853,Vabc,Goto,,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:1,out,1,897#in:1,897,Vpcc1_log,ToWorkspace,,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:2,out,2,832#in:2,832,Scope2,Scope,,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:2,out,2,800#in:1,800,Ilabc,Goto,,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:2,out,2,898#in:1,898,Ipcc1_log,ToWorkspace,,NO
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,L1,Reference,806,806#lconn:1,lconn,1,721#rconn:1,721,C3,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,L1,Reference,806,806#lconn:1,lconn,1,824#rconn:1,824,PV Array1,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,L1,Reference,806,806#rconn:1,rconn,1,729#lconn:1,729,Diode1,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,L1,Reference,806,806#rconn:1,rconn,1,799#lconn:1,799,IGBT/Diode1,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#lconn:3,lconn,3,882#lconn:3,882,Three-Phase Breaker,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#lconn:3,lconn,3,189#lconn:3,189,load2,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#rconn:2,rconn,2,51#rconn:2,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#rconn:1,rconn,1,51#rconn:1,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#rconn:3,rconn,3,51#rconn:3,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#rconn:1,rconn,1,30#lconn:1,30,Bus_5 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#rconn:2,rconn,2,30#lconn:2,30,Bus_5 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#rconn:3,rconn,3,30#lconn:3,30,Bus_5 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#lconn:1,lconn,1,17#rconn:6,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#lconn:2,lconn,2,17#rconn:5,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#lconn:3,lconn,3,17#rconn:4,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#lconn:1,lconn,1,17#rconn:1,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#lconn:2,lconn,2,17#rconn:2,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#lconn:3,lconn,3,17#rconn:3,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#rconn:1,rconn,1,50#rconn:1,50,Bus_8 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#rconn:2,rconn,2,50#rconn:2,50,Bus_8 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#rconn:3,rconn,3,50#rconn:3,50,Bus_8 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#lconn:1,lconn,1,50#lconn:1,50,Bus_8 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#lconn:2,lconn,2,50#lconn:2,50,Bus_8 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#lconn:3,lconn,3,50#lconn:3,50,Bus_8 230 KV,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#rconn:2,rconn,2,34#lconn:2,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#rconn:1,rconn,1,34#lconn:1,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#rconn:3,rconn,3,34#lconn:3,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,PID Controller1,Reference,815,815#in:1,in,1,836#out:1,836,Sum1,Sum,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,PID Controller1,Reference,815,815#out:1,out,1,881#in:1,881,Integrator,DiscreteIntegrator,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,PID Controller2,Reference,816,816#out:1,out,1,788#in:1,788,Goto17,Goto,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,PID Controller2,Reference,816,816#out:1,out,1,834#in:1,834,Scope5,Scope,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,PID Controller2,Reference,816,816#out:1,out,1,838#in:1,838,Sum3,Sum,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,PID Controller2,Reference,816,816#in:1,in,1,837#out:1,837,Sum2,Sum,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,PID Controller3,Reference,817,817#in:1,in,1,838#out:1,838,Sum3,Sum,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,PID Controller3,Reference,817,817#out:1,out,1,839#in:1,839,Sum4,Sum,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,PID Controller5,Reference,818,818#out:1,out,1,843#in:1,843,Sum8,Sum,,NO
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,PID Controller5,Reference,818,818#in:1,in,1,842#out:1,842,Sum7,Sum,,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Scope1,Scope,831,831#in:2,in,2,802#out:2,802,Inverter Side V-I Measurement1,Reference,,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Scope1,Scope,831,831#in:1,in,1,802#out:1,802,Inverter Side V-I Measurement1,Reference,,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Scope2,Scope,832,832#in:1,in,1,803#out:1,803,Inverter Side V-I Measurement2,Reference,,NO
+finalmodel1,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Scope2,Scope,832,832#in:2,in,2,803#out:2,803,Inverter Side V-I Measurement2,Reference,,NO
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch1,Reference,845,845#lconn:3,lconn,3,802#rconn:3,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch1,Reference,845,845#lconn:2,lconn,2,802#rconn:2,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch1,Reference,845,845#lconn:1,lconn,1,802#rconn:1,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch2,Reference,846,846#rconn:2,rconn,2,803#lconn:2,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch2,Reference,846,846#rconn:3,rconn,3,803#lconn:3,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch2,Reference,846,846#rconn:1,rconn,1,803#lconn:1,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch3,Reference,847,847#rconn:1,rconn,1,847#rconn:3,847,Three-Phase Series RLC Branch3,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#rconn:2,rconn,2,4#lconn:2,4,Bus_2 18 KV,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#rconn:3,rconn,3,4#lconn:3,4,Bus_2 18 KV,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#rconn:1,rconn,1,4#lconn:1,4,Bus_2 18 KV,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#lconn:3,lconn,3,803#rconn:3,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#lconn:1,lconn,1,803#rconn:1,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel1,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#lconn:2,lconn,2,803#rconn:2,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Breaker,Reference,882,882#lconn:3,lconn,3,91#lconn:3,91,Line 4 - 5,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Breaker,Reference,882,882#rconn:1,rconn,1,886#lconn:1,886,Three-Phase Parallel RLC Load,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Breaker,Reference,882,882#rconn:2,rconn,2,886#lconn:2,886,Three-Phase Parallel RLC Load,Reference,,YES
+finalmodel1,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Breaker,Reference,882,882#rconn:3,rconn,3,886#lconn:3,886,Three-Phase Parallel RLC Load,Reference,,YES
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Two-Level Converter,Reference,849,849#lconn:1,lconn,1,802#lconn:1,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Two-Level Converter,Reference,849,849#lconn:3,lconn,3,802#lconn:3,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Two-Level Converter,Reference,849,849#lconn:2,lconn,2,802#lconn:2,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel1,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Two-Level Converter,Reference,849,849#in:1,in,1,747#out:1,747,From2,From,,NO
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_1158.xml,PID Controller1,Reference,1173,1173#out:1,out,1,1180#in:2,1180,Sum1,Sum,,NO
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_1158.xml,PID Controller1,Reference,1173,1173#in:1,in,1,1187#out:1,1187,Sum8,Sum,,NO
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_1158.xml,PID Controller4,Reference,1174,1174#in:1,in,1,1181#out:1,1181,Sum2,Sum,,NO
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_1158.xml,PID Controller4,Reference,1174,1174#out:1,out,1,1184#in:2,1184,Sum5,Sum,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#rconn:2,rconn,2,19#rconn:1,19,Conn2,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#rconn:1,rconn,1,18#rconn:1,18,Conn1,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#rconn:3,rconn,3,20#rconn:1,20,Conn3,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#lconn:1,lconn,1,24#rconn:1,24,Conn7,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#lconn:2,lconn,2,25#rconn:1,25,Conn8,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#lconn:3,lconn,3,26#rconn:1,26,Conn9,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement3,Reference,16,16#rconn:2,rconn,2,22#rconn:1,22,Conn5,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement3,Reference,16,16#rconn:1,rconn,1,21#rconn:1,21,Conn4,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement3,Reference,16,16#rconn:3,rconn,3,23#rconn:1,23,Conn6,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#lconn:3,lconn,3,48#rconn:1,48,Conn12,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#lconn:2,lconn,2,47#rconn:1,47,Conn11,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#lconn:1,lconn,1,46#rconn:1,46,Conn10,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#rconn:3,rconn,3,42#rconn:1,42,Conn3,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#rconn:1,rconn,1,40#rconn:1,40,Conn1,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#rconn:2,rconn,2,41#rconn:1,41,Conn2,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement3,Reference,36,36#rconn:3,rconn,3,45#rconn:1,45,Conn6,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement3,Reference,36,36#rconn:1,rconn,1,43#rconn:1,43,Conn4,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement3,Reference,36,36#rconn:2,rconn,2,44#rconn:1,44,Conn5,PMIOPort,,YES
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_471.xml,Real-Imag to Complex,RealImagToComplex,493,493#in:2,in,2,476#out:7,476,Bus Selector,BusSelector,<Stator voltage  vq (pu)>,NO
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_471.xml,Real-Imag to Complex,RealImagToComplex,493,493#out:1,out,1,481#in:1,481,Goto1,Goto,,NO
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_471.xml,Real-Imag to Complex,RealImagToComplex,493,493#in:1,in,1,476#out:6,476,Bus Selector,BusSelector,<Stator voltage  vd (pu)>,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#lconn:3,lconn,3,53#lconn:3,53,Three-Phase V-I Measurement3,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#lconn:2,lconn,2,53#lconn:2,53,Three-Phase V-I Measurement3,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#lconn:1,lconn,1,53#lconn:1,53,Three-Phase V-I Measurement3,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#rconn:3,rconn,3,59#rconn:1,59,Conn3,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#rconn:1,rconn,1,57#rconn:1,57,Conn1,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#rconn:2,rconn,2,58#rconn:1,58,Conn2,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#lconn:3,lconn,3,52#lconn:3,52,Three-Phase V-I Measurement1,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#lconn:2,lconn,2,52#lconn:2,52,Three-Phase V-I Measurement1,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#lconn:1,lconn,1,52#lconn:1,52,Three-Phase V-I Measurement1,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#rconn:3,rconn,3,62#rconn:1,62,Conn6,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#rconn:1,rconn,1,60#rconn:1,60,Conn4,PMIOPort,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#rconn:2,rconn,2,61#rconn:1,61,Conn5,PMIOPort,,YES
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_558.xml,Real-Imag to Complex,RealImagToComplex,580,580#in:1,in,1,563#out:6,563,Bus Selector,BusSelector,<Stator voltage  vd (pu)>,NO
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_558.xml,Real-Imag to Complex,RealImagToComplex,580,580#out:1,out,1,568#in:1,568,Goto1,Goto,,NO
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_558.xml,Real-Imag to Complex,RealImagToComplex,580,580#in:2,in,2,563#out:7,563,Bus Selector,BusSelector,<Stator voltage  vq (pu)>,NO
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:1,lconn,1,701#lconn:1,701,load4,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:1,lconn,1,31#rconn:1,31,Bus_6 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:2,lconn,2,31#rconn:2,31,Bus_6 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:3,lconn,3,701#lconn:3,701,load4,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:3,lconn,3,31#rconn:3,31,Bus_6 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#rconn:2,rconn,2,51#rconn:5,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#rconn:1,rconn,1,51#rconn:4,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#rconn:3,rconn,3,51#rconn:6,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#rconn:1,rconn,1,34#lconn:4,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#rconn:2,rconn,2,34#lconn:5,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#lconn:1,lconn,1,31#lconn:1,31,Bus_6 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#lconn:2,lconn,2,31#lconn:2,31,Bus_6 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#lconn:3,lconn,3,31#lconn:3,31,Bus_6 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#rconn:3,rconn,3,34#lconn:6,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#lconn:2,lconn,2,9#lconn:2,9,Bus_3 13.8 KV,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#lconn:3,lconn,3,9#lconn:3,9,Bus_3 13.8 KV,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#rconn:1,rconn,1,34#rconn:1,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#rconn:2,rconn,2,34#rconn:2,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#rconn:3,rconn,3,34#rconn:3,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#lconn:1,lconn,1,33#lconn:1,33,Bus_1 16.5 KV,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#lconn:3,lconn,3,33#lconn:3,33,Bus_1 16.5 KV,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#lconn:2,lconn,2,33#lconn:2,33,Bus_1 16.5 KV,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#rconn:1,rconn,1,51#lconn:1,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#rconn:2,rconn,2,51#lconn:2,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#rconn:3,rconn,3,51#lconn:3,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#lconn:2,lconn,2,4#rconn:2,4,Bus_2 18 KV,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#rconn:2,rconn,2,17#lconn:2,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#lconn:1,lconn,1,4#rconn:1,4,Bus_2 18 KV,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#lconn:3,lconn,3,4#rconn:3,4,Bus_2 18 KV,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#rconn:1,rconn,1,17#lconn:1,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#rconn:3,rconn,3,17#lconn:3,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#lconn:1,lconn,1,12#lconn:1,12,16.5 KV/230 KV 5.76 %Z,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#lconn:3,lconn,3,12#lconn:3,12,16.5 KV/230 KV 5.76 %Z,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#lconn:2,lconn,2,12#lconn:2,12,16.5 KV/230 KV 5.76 %Z,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#rconn:1,rconn,1,468#lconn:1,468,G1,SubSystem,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#rconn:2,rconn,2,468#lconn:2,468,G1,SubSystem,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#rconn:3,rconn,3,468#lconn:3,468,G1,SubSystem,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#lconn:2,lconn,2,879#rconn:2,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#rconn:2,rconn,2,13#lconn:2,13,18KV/230KV 6.25 %Z,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#rconn:1,rconn,1,13#lconn:1,13,18KV/230KV 6.25 %Z,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#rconn:3,rconn,3,13#lconn:3,13,18KV/230KV 6.25 %Z,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#lconn:3,lconn,3,879#rconn:3,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#lconn:1,lconn,1,879#rconn:1,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#lconn:1,lconn,1,101#lconn:1,101,Load Flow Bus8,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#lconn:2,lconn,2,11#lconn:2,11,13.8 KV/230 KV 5.86 %Z,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#lconn:3,lconn,3,11#lconn:3,11,13.8 KV/230 KV 5.86 %Z,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#rconn:1,rconn,1,555#lconn:1,555,G3,SubSystem,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#rconn:2,rconn,2,555#lconn:2,555,G3,SubSystem,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#rconn:3,rconn,3,555#lconn:3,555,G3,SubSystem,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#lconn:1,lconn,1,89#rconn:1,89,Line 5 - 7,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#lconn:2,lconn,2,89#rconn:2,89,Line 5 - 7,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#lconn:3,lconn,3,89#rconn:3,89,Line 5 - 7,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#rconn:2,rconn,2,189#lconn:2,189,load2,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#rconn:1,rconn,1,92#lconn:1,92,Line 4 - 6,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#rconn:2,rconn,2,92#lconn:2,92,Line 4 - 6,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#rconn:3,rconn,3,92#lconn:3,92,Line 4 - 6,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#lconn:1,lconn,1,90#lconn:1,90,Line 6 - 9,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#lconn:2,lconn,2,90#lconn:2,90,Line 6 - 9,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#lconn:3,lconn,3,90#lconn:3,90,Line 6 - 9,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#lconn:1,lconn,1,88#lconn:1,88,Line 8 - 9,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#lconn:2,lconn,2,88#lconn:2,88,Line 8 - 9,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#lconn:3,lconn,3,88#lconn:3,88,Line 8 - 9,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#rconn:1,rconn,1,87#rconn:1,87,Line 7- 8,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#rconn:2,rconn,2,87#rconn:2,87,Line 7- 8,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#rconn:3,rconn,3,87#rconn:3,87,Line 7- 8,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#rconn:3,rconn,3,845#lconn:3,845,Three-Phase Series RLC Branch1,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#rconn:2,rconn,2,845#lconn:2,845,Three-Phase Series RLC Branch1,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#rconn:1,rconn,1,845#lconn:1,845,Three-Phase Series RLC Branch1,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#out:2,out,2,792#in:1,792,Goto5,Goto,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#out:2,out,2,831#in:2,831,Scope1,Scope,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#out:1,out,1,831#in:1,831,Scope1,Scope,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#lconn:3,lconn,3,1306#lconn:3,1306,Universal Bridge,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#lconn:2,lconn,2,1306#lconn:2,1306,Universal Bridge,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#lconn:1,lconn,1,1306#lconn:1,1306,Universal Bridge,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#rconn:3,rconn,3,879#lconn:3,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#rconn:1,rconn,1,879#lconn:1,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#rconn:2,rconn,2,879#lconn:2,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:1,out,1,1085#in:1,1085,Goto1,Goto,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:1,out,1,832#in:1,832,Scope2,Scope,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:1,out,1,853#in:1,853,Vabc,Goto,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:2,out,2,832#in:2,832,Scope2,Scope,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:2,out,2,1086#in:1,1086,Goto2,Goto,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:2,out,2,800#in:1,800,Ilabc,Goto,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#lconn:1,lconn,1,1088#rconn:1,1088,PCC_VI_Meas,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#lconn:2,lconn,2,1088#rconn:2,1088,PCC_VI_Meas,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#lconn:3,lconn,3,1088#rconn:3,1088,PCC_VI_Meas,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#lconn:3,lconn,3,882#lconn:3,882,Three-Phase Breaker,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#lconn:3,lconn,3,189#lconn:3,189,load2,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#rconn:2,rconn,2,51#rconn:2,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#rconn:1,rconn,1,51#rconn:1,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#rconn:3,rconn,3,51#rconn:3,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#rconn:1,rconn,1,30#lconn:1,30,Bus_5 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#rconn:2,rconn,2,30#lconn:2,30,Bus_5 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#rconn:3,rconn,3,30#lconn:3,30,Bus_5 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#lconn:1,lconn,1,17#rconn:6,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#lconn:2,lconn,2,17#rconn:5,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#lconn:3,lconn,3,17#rconn:4,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#lconn:1,lconn,1,17#rconn:1,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#lconn:2,lconn,2,17#rconn:2,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#lconn:3,lconn,3,17#rconn:3,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#rconn:1,rconn,1,50#rconn:1,50,Bus_8 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#rconn:2,rconn,2,50#rconn:2,50,Bus_8 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#rconn:3,rconn,3,50#rconn:3,50,Bus_8 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#lconn:1,lconn,1,50#lconn:1,50,Bus_8 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#lconn:2,lconn,2,50#lconn:2,50,Bus_8 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#lconn:3,lconn,3,50#lconn:3,50,Bus_8 230 KV,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#rconn:2,rconn,2,34#lconn:2,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#rconn:1,rconn,1,34#lconn:1,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#rconn:3,rconn,3,34#lconn:3,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#lconn:1,lconn,1,846#rconn:1,846,Three-Phase Series RLC Branch2,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#rconn:1,rconn,1,803#lconn:1,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#lconn:2,lconn,2,846#rconn:2,846,Three-Phase Series RLC Branch2,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#rconn:2,rconn,2,803#lconn:2,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#lconn:3,lconn,3,846#rconn:3,846,Three-Phase Series RLC Branch2,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#rconn:3,rconn,3,803#lconn:3,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#out:1,out,1,1089#in:1,1089,Vpcc_ToWS,ToWorkspace,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#out:2,out,2,1090#in:1,1090,Ipcc_ToWS,ToWorkspace,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Scope1,Scope,831,831#in:2,in,2,802#out:2,802,Inverter Side V-I Measurement1,Reference,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Scope1,Scope,831,831#in:1,in,1,802#out:1,802,Inverter Side V-I Measurement1,Reference,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Scope2,Scope,832,832#in:1,in,1,803#out:1,803,Inverter Side V-I Measurement2,Reference,,NO
+finalmodel2,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Scope2,Scope,832,832#in:2,in,2,803#out:2,803,Inverter Side V-I Measurement2,Reference,,NO
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch1,Reference,845,845#lconn:3,lconn,3,802#rconn:3,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch1,Reference,845,845#lconn:2,lconn,2,802#rconn:2,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch1,Reference,845,845#lconn:1,lconn,1,802#rconn:1,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch2,Reference,846,846#rconn:1,rconn,1,1088#lconn:1,1088,PCC_VI_Meas,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch2,Reference,846,846#rconn:2,rconn,2,1088#lconn:2,1088,PCC_VI_Meas,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch2,Reference,846,846#rconn:3,rconn,3,1088#lconn:3,1088,PCC_VI_Meas,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch3,Reference,847,847#rconn:1,rconn,1,847#rconn:3,847,Three-Phase Series RLC Branch3,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#rconn:2,rconn,2,4#lconn:2,4,Bus_2 18 KV,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#rconn:3,rconn,3,4#lconn:3,4,Bus_2 18 KV,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#rconn:1,rconn,1,4#lconn:1,4,Bus_2 18 KV,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#lconn:3,lconn,3,803#rconn:3,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#lconn:1,lconn,1,803#rconn:1,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel2,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#lconn:2,lconn,2,803#rconn:2,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Breaker,Reference,882,882#lconn:3,lconn,3,91#lconn:3,91,Line 4 - 5,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Breaker,Reference,882,882#rconn:1,rconn,1,886#lconn:1,886,Three-Phase Parallel RLC Load,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Breaker,Reference,882,882#rconn:2,rconn,2,886#lconn:2,886,Three-Phase Parallel RLC Load,Reference,,YES
+finalmodel2,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Breaker,Reference,882,882#rconn:3,rconn,3,886#lconn:3,886,Three-Phase Parallel RLC Load,Reference,,YES
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Universal Bridge,Reference,1306,1306#rconn:2,rconn,2,1308#lconn:1,1308,Vdclink/2.,Reference,,YES
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Universal Bridge,Reference,1306,1306#lconn:3,lconn,3,802#lconn:3,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Universal Bridge,Reference,1306,1306#lconn:2,lconn,2,802#lconn:2,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Universal Bridge,Reference,1306,1306#lconn:1,lconn,1,802#lconn:1,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Universal Bridge,Reference,1306,1306#rconn:1,rconn,1,1307#rconn:1,1307,Vdclink/2,Reference,,YES
+finalmodel2,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Universal Bridge,Reference,1306,1306#in:1,in,1,1313#out:1,1313,LoopBreaker_Delay,UnitDelay,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#rconn:2,rconn,2,19#rconn:1,19,Conn2,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#rconn:1,rconn,1,18#rconn:1,18,Conn1,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#rconn:3,rconn,3,20#rconn:1,20,Conn3,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#lconn:1,lconn,1,24#rconn:1,24,Conn7,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#lconn:2,lconn,2,25#rconn:1,25,Conn8,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement1,Reference,8,8#lconn:3,lconn,3,26#rconn:1,26,Conn9,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement3,Reference,16,16#rconn:2,rconn,2,22#rconn:1,22,Conn5,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement3,Reference,16,16#rconn:1,rconn,1,21#rconn:1,21,Conn4,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_17.xml,Three-Phase V-I Measurement3,Reference,16,16#rconn:3,rconn,3,23#rconn:1,23,Conn6,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#lconn:3,lconn,3,48#rconn:1,48,Conn12,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#lconn:2,lconn,2,47#rconn:1,47,Conn11,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#lconn:1,lconn,1,46#rconn:1,46,Conn10,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#rconn:3,rconn,3,42#rconn:1,42,Conn3,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#rconn:1,rconn,1,40#rconn:1,40,Conn1,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement1,Reference,35,35#rconn:2,rconn,2,41#rconn:1,41,Conn2,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement3,Reference,36,36#rconn:3,rconn,3,45#rconn:1,45,Conn6,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement3,Reference,36,36#rconn:1,rconn,1,43#rconn:1,43,Conn4,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_34.xml,Three-Phase V-I Measurement3,Reference,36,36#rconn:2,rconn,2,44#rconn:1,44,Conn5,PMIOPort,,YES
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_471.xml,Real-Imag to Complex,RealImagToComplex,493,493#in:2,in,2,476#out:7,476,Bus Selector,BusSelector,<Stator voltage  vq (pu)>,NO
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_471.xml,Real-Imag to Complex,RealImagToComplex,493,493#out:1,out,1,481#in:1,481,Goto1,Goto,,NO
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_471.xml,Real-Imag to Complex,RealImagToComplex,493,493#in:1,in,1,476#out:6,476,Bus Selector,BusSelector,<Stator voltage  vd (pu)>,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#lconn:3,lconn,3,53#lconn:3,53,Three-Phase V-I Measurement3,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#lconn:2,lconn,2,53#lconn:2,53,Three-Phase V-I Measurement3,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#lconn:1,lconn,1,53#lconn:1,53,Three-Phase V-I Measurement3,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#rconn:3,rconn,3,59#rconn:1,59,Conn3,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#rconn:1,rconn,1,57#rconn:1,57,Conn1,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement1,Reference,52,52#rconn:2,rconn,2,58#rconn:1,58,Conn2,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#lconn:3,lconn,3,52#lconn:3,52,Three-Phase V-I Measurement1,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#lconn:2,lconn,2,52#lconn:2,52,Three-Phase V-I Measurement1,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#lconn:1,lconn,1,52#lconn:1,52,Three-Phase V-I Measurement1,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#rconn:3,rconn,3,62#rconn:1,62,Conn6,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#rconn:1,rconn,1,60#rconn:1,60,Conn4,PMIOPort,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_51.xml,Three-Phase V-I Measurement3,Reference,53,53#rconn:2,rconn,2,61#rconn:1,61,Conn5,PMIOPort,,YES
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_558.xml,Real-Imag to Complex,RealImagToComplex,580,580#in:1,in,1,563#out:6,563,Bus Selector,BusSelector,<Stator voltage  vd (pu)>,NO
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_558.xml,Real-Imag to Complex,RealImagToComplex,580,580#out:1,out,1,568#in:1,568,Goto1,Goto,,NO
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_558.xml,Real-Imag to Complex,RealImagToComplex,580,580#in:2,in,2,563#out:7,563,Bus Selector,BusSelector,<Stator voltage  vq (pu)>,NO
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_937.xml,PI Controller,Reference,1017,1017#in:1,in,1,1009#out:1,1009,Gain,Gain,DT,NO
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_937.xml,PI Controller,Reference,1017,1017#out:1,out,1,1028#in:1,1028,Switch,Switch,,NO
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:1,lconn,1,701#lconn:1,701,load4,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:1,lconn,1,31#rconn:1,31,Bus_6 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:2,lconn,2,31#rconn:2,31,Bus_6 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:3,lconn,3,701#lconn:3,701,load4,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#lconn:3,lconn,3,31#rconn:3,31,Bus_6 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#rconn:2,rconn,2,51#rconn:5,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#rconn:1,rconn,1,51#rconn:4,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 6,Reference,92,92#rconn:3,rconn,3,51#rconn:6,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#rconn:1,rconn,1,34#lconn:4,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#rconn:2,rconn,2,34#lconn:5,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#lconn:1,lconn,1,31#lconn:1,31,Bus_6 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#lconn:2,lconn,2,31#lconn:2,31,Bus_6 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#lconn:3,lconn,3,31#lconn:3,31,Bus_6 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 6 - 9,Reference,90,90#rconn:3,rconn,3,34#lconn:6,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#lconn:2,lconn,2,9#lconn:2,9,Bus_3 13.8 KV,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#lconn:3,lconn,3,9#lconn:3,9,Bus_3 13.8 KV,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#rconn:1,rconn,1,34#rconn:1,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#rconn:2,rconn,2,34#rconn:2,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,13.8 KV/230 KV 5.86 %Z,Reference,11,11#rconn:3,rconn,3,34#rconn:3,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#lconn:1,lconn,1,33#lconn:1,33,Bus_1 16.5 KV,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#lconn:3,lconn,3,33#lconn:3,33,Bus_1 16.5 KV,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#lconn:2,lconn,2,33#lconn:2,33,Bus_1 16.5 KV,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#rconn:1,rconn,1,51#lconn:1,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#rconn:2,rconn,2,51#lconn:2,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,16.5 KV/230 KV 5.76 %Z,Reference,12,12#rconn:3,rconn,3,51#lconn:3,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#lconn:2,lconn,2,4#rconn:2,4,Bus_2 18 KV,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#rconn:2,rconn,2,17#lconn:2,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#lconn:1,lconn,1,4#rconn:1,4,Bus_2 18 KV,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#lconn:3,lconn,3,4#rconn:3,4,Bus_2 18 KV,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#rconn:1,rconn,1,17#lconn:1,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,18KV/230KV 6.25 %Z,Reference,13,13#rconn:3,rconn,3,17#lconn:3,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#lconn:1,lconn,1,12#lconn:1,12,16.5 KV/230 KV 5.76 %Z,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#lconn:3,lconn,3,12#lconn:3,12,16.5 KV/230 KV 5.76 %Z,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#lconn:2,lconn,2,12#lconn:2,12,16.5 KV/230 KV 5.76 %Z,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#rconn:1,rconn,1,468#lconn:1,468,G1,SubSystem,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#rconn:2,rconn,2,468#lconn:2,468,G1,SubSystem,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_1 16.5 KV,Reference,33,33#rconn:3,rconn,3,468#lconn:3,468,G1,SubSystem,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#lconn:2,lconn,2,879#rconn:2,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#rconn:2,rconn,2,13#lconn:2,13,18KV/230KV 6.25 %Z,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#rconn:1,rconn,1,13#lconn:1,13,18KV/230KV 6.25 %Z,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#rconn:3,rconn,3,13#lconn:3,13,18KV/230KV 6.25 %Z,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#lconn:3,lconn,3,879#rconn:3,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_2 18 KV,Reference,4,4#lconn:1,lconn,1,879#rconn:1,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#lconn:1,lconn,1,101#lconn:1,101,Load Flow Bus8,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#lconn:2,lconn,2,11#lconn:2,11,13.8 KV/230 KV 5.86 %Z,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#lconn:3,lconn,3,11#lconn:3,11,13.8 KV/230 KV 5.86 %Z,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#rconn:1,rconn,1,555#lconn:1,555,G3,SubSystem,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#rconn:2,rconn,2,555#lconn:2,555,G3,SubSystem,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_3 13.8 KV,Reference,9,9#rconn:3,rconn,3,555#lconn:3,555,G3,SubSystem,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#lconn:1,lconn,1,89#rconn:1,89,Line 5 - 7,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#lconn:2,lconn,2,89#rconn:2,89,Line 5 - 7,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#lconn:3,lconn,3,89#rconn:3,89,Line 5 - 7,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_5 230 KV,Reference,30,30#rconn:2,rconn,2,189#lconn:2,189,load2,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#rconn:1,rconn,1,92#lconn:1,92,Line 4 - 6,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#rconn:2,rconn,2,92#lconn:2,92,Line 4 - 6,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#rconn:3,rconn,3,92#lconn:3,92,Line 4 - 6,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#lconn:1,lconn,1,90#lconn:1,90,Line 6 - 9,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#lconn:2,lconn,2,90#lconn:2,90,Line 6 - 9,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_6 230 KV,Reference,31,31#lconn:3,lconn,3,90#lconn:3,90,Line 6 - 9,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#lconn:1,lconn,1,88#lconn:1,88,Line 8 - 9,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#lconn:2,lconn,2,88#lconn:2,88,Line 8 - 9,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#lconn:3,lconn,3,88#lconn:3,88,Line 8 - 9,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#rconn:1,rconn,1,87#rconn:1,87,Line 7- 8,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#rconn:2,rconn,2,87#rconn:2,87,Line 7- 8,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Bus_8 230 KV,Reference,50,50#rconn:3,rconn,3,87#rconn:3,87,Line 7- 8,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#lconn:1,lconn,1,1074#lconn:1,1074,Universal Bridge,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#rconn:3,rconn,3,845#lconn:3,845,Three-Phase Series RLC Branch1,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#rconn:2,rconn,2,845#lconn:2,845,Three-Phase Series RLC Branch1,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#rconn:1,rconn,1,845#lconn:1,845,Three-Phase Series RLC Branch1,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#lconn:3,lconn,3,1074#lconn:3,1074,Universal Bridge,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#out:2,out,2,792#in:1,792,Goto5,Goto,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#out:2,out,2,831#in:2,831,Scope1,Scope,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#out:1,out,1,831#in:1,831,Scope1,Scope,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement1,Reference,802,802#lconn:2,lconn,2,1074#lconn:2,1074,Universal Bridge,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#rconn:3,rconn,3,879#lconn:3,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#rconn:1,rconn,1,879#lconn:1,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#rconn:2,rconn,2,879#lconn:2,879,Three-Phase Transformer (Two Windings),Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:1,out,1,832#in:1,832,Scope2,Scope,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:1,out,1,853#in:1,853,Vabc,Goto,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:1,out,1,1085#in:1,1085,Goto1,Goto,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:2,out,2,832#in:2,832,Scope2,Scope,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:2,out,2,1086#in:1,1086,Goto2,Goto,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#out:2,out,2,800#in:1,800,Ilabc,Goto,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#lconn:1,lconn,1,1088#rconn:1,1088,PCC_VI_Meas,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#lconn:2,lconn,2,1088#rconn:2,1088,PCC_VI_Meas,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Inverter Side V-I Measurement2,Reference,803,803#lconn:3,lconn,3,1088#rconn:3,1088,PCC_VI_Meas,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#lconn:3,lconn,3,882#lconn:3,882,Three-Phase Breaker,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#lconn:3,lconn,3,189#lconn:3,189,load2,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#rconn:2,rconn,2,51#rconn:2,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#rconn:1,rconn,1,51#rconn:1,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 4 - 5,Reference,91,91#rconn:3,rconn,3,51#rconn:3,51,Bus_4 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#rconn:1,rconn,1,30#lconn:1,30,Bus_5 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#rconn:2,rconn,2,30#lconn:2,30,Bus_5 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#rconn:3,rconn,3,30#lconn:3,30,Bus_5 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#lconn:1,lconn,1,17#rconn:6,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#lconn:2,lconn,2,17#rconn:5,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 5 - 7,Reference,89,89#lconn:3,lconn,3,17#rconn:4,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#lconn:1,lconn,1,17#rconn:1,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#lconn:2,lconn,2,17#rconn:2,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#lconn:3,lconn,3,17#rconn:3,17,Bus_7 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#rconn:1,rconn,1,50#rconn:1,50,Bus_8 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#rconn:2,rconn,2,50#rconn:2,50,Bus_8 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 7- 8,Reference,87,87#rconn:3,rconn,3,50#rconn:3,50,Bus_8 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#lconn:1,lconn,1,50#lconn:1,50,Bus_8 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#lconn:2,lconn,2,50#lconn:2,50,Bus_8 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#lconn:3,lconn,3,50#lconn:3,50,Bus_8 230 KV,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#rconn:2,rconn,2,34#lconn:2,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#rconn:1,rconn,1,34#lconn:1,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Line 8 - 9,Reference,88,88#rconn:3,rconn,3,34#lconn:3,34,Bus_9 230 KV,SubSystem,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#lconn:1,lconn,1,846#rconn:1,846,Three-Phase Series RLC Branch2,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#rconn:1,rconn,1,803#lconn:1,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#lconn:2,lconn,2,846#rconn:2,846,Three-Phase Series RLC Branch2,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#rconn:2,rconn,2,803#lconn:2,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#lconn:3,lconn,3,846#rconn:3,846,Three-Phase Series RLC Branch2,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#rconn:3,rconn,3,803#lconn:3,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#out:1,out,1,1089#in:1,1089,Vpcc_ToWS,ToWorkspace,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,PCC_VI_Meas,Reference,1088,1088#out:2,out,2,1090#in:1,1090,Ipcc_ToWS,ToWorkspace,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Scope1,Scope,831,831#in:2,in,2,802#out:2,802,Inverter Side V-I Measurement1,Reference,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Scope1,Scope,831,831#in:1,in,1,802#out:1,802,Inverter Side V-I Measurement1,Reference,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Scope2,Scope,832,832#in:1,in,1,803#out:1,803,Inverter Side V-I Measurement2,Reference,,NO
+finalmodel3,ELECTRICAL_MEASUREMENT,simulink/systems/system_root.xml,Scope2,Scope,832,832#in:2,in,2,803#out:2,803,Inverter Side V-I Measurement2,Reference,,NO
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch1,Reference,845,845#lconn:3,lconn,3,802#rconn:3,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch1,Reference,845,845#lconn:2,lconn,2,802#rconn:2,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch1,Reference,845,845#lconn:1,lconn,1,802#rconn:1,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch2,Reference,846,846#rconn:1,rconn,1,1088#lconn:1,1088,PCC_VI_Meas,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch2,Reference,846,846#rconn:2,rconn,2,1088#lconn:2,1088,PCC_VI_Meas,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch2,Reference,846,846#rconn:3,rconn,3,1088#lconn:3,1088,PCC_VI_Meas,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Series RLC Branch3,Reference,847,847#rconn:1,rconn,1,847#rconn:3,847,Three-Phase Series RLC Branch3,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#rconn:2,rconn,2,4#lconn:2,4,Bus_2 18 KV,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#rconn:3,rconn,3,4#lconn:3,4,Bus_2 18 KV,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#rconn:1,rconn,1,4#lconn:1,4,Bus_2 18 KV,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#lconn:3,lconn,3,803#rconn:3,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#lconn:1,lconn,1,803#rconn:1,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel3,TRANSFORMER,simulink/systems/system_root.xml,Three-Phase Transformer (Two Windings),Reference,879,879#lconn:2,lconn,2,803#rconn:2,803,Inverter Side V-I Measurement2,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Breaker,Reference,882,882#lconn:3,lconn,3,91#lconn:3,91,Line 4 - 5,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Breaker,Reference,882,882#rconn:1,rconn,1,886#lconn:1,886,Three-Phase Parallel RLC Load,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Breaker,Reference,882,882#rconn:2,rconn,2,886#lconn:2,886,Three-Phase Parallel RLC Load,Reference,,YES
+finalmodel3,FILTER_LINE_OR_BREAKER,simulink/systems/system_root.xml,Three-Phase Breaker,Reference,882,882#rconn:3,rconn,3,886#lconn:3,886,Three-Phase Parallel RLC Load,Reference,,YES
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Universal Bridge,Reference,1074,1074#lconn:1,lconn,1,802#lconn:1,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Universal Bridge,Reference,1074,1074#lconn:3,lconn,3,802#lconn:3,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Universal Bridge,Reference,1074,1074#rconn:1,rconn,1,1075#rconn:1,1075,Vdclink/2,Reference,,YES
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Universal Bridge,Reference,1074,1074#lconn:2,lconn,2,802#lconn:2,802,Inverter Side V-I Measurement1,Reference,,YES
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Universal Bridge,Reference,1074,1074#rconn:2,rconn,2,1076#lconn:1,1076,Vdclink/2.,Reference,,YES
+finalmodel3,POWER_ELECTRONIC_CONVERTER,simulink/systems/system_root.xml,Universal Bridge,Reference,1074,1074#in:1,in,1,1059#out:1,1059,Normalizer,Gain,,NO

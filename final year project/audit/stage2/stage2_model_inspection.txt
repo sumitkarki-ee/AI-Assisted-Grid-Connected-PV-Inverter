@@ -1,0 +1,189 @@
+
+================================================================================
+MODEL: WSCC01
+File: D:\Projects\final year project\models\WSCC01.slx
+================================================================================
+  Config: StopTime=110 SolverType=Variable-step Solver=ode23tb SimMode=normal FixedStep=auto
+  Total blocks: 244
+  G2/G3 candidate blocks:
+    WSCC01/G1 | SubSystem | G1
+    WSCC01/G1/G1 | SubSystem | G1
+    WSCC01/G1/M1: Turbine & Regulators/STG1 | SubSystem | STG1
+    WSCC01/G2 | SubSystem | G2
+    WSCC01/G2/G2 | SubSystem | G2
+    WSCC01/G2/M1: Turbine & Regulators/STG1 | SubSystem | STG1
+    WSCC01/G3 | SubSystem | G3
+    WSCC01/G3/G3 | SubSystem | G3
+    WSCC01/G3/M1: Turbine & Regulators/STG1 | SubSystem | STG1
+  To Workspace blocks (10):
+    WSCC01/G1/To Workspace           | Var=P_out          | Src=WSCC01/G1/Bus
+Selector [BusSelector] port 1
+    WSCC01/G1/To Workspace1          | Var=f_out          | Src=WSCC01/G1/Gain [Gain] port 1
+    WSCC01/Machine
+Signals/W1        | Var=Pa             | Src=WSCC01/Machine
+Signals/Mux2 [Mux] port 1
+    WSCC01/Machine
+Signals/W2        | Var=Pe             | Src=WSCC01/Machine
+Signals/Mux5 [Mux] port 1
+    WSCC01/Machine
+Signals/W3        | Var=DTH            | Src=WSCC01/Machine
+Signals/Mux1 [Mux] port 1
+    WSCC01/Machine
+Signals/W4        | Var=Vt             | Src=WSCC01/Machine
+Signals/Mux3 [Mux] port 1
+    WSCC01/Machine
+Signals/W5        | Var=PSS            | Src=WSCC01/Machine
+Signals/Mux4 [Mux] port 1
+    WSCC01/Machine
+Signals/W6        | Var=EFD            | Src=WSCC01/Machine
+Signals/Mux6 [Mux] port 1
+    WSCC01/Machine
+Signals/W7        | Var=t              | Src=WSCC01/Machine
+Signals/Clock [Clock] port 1
+    WSCC01/Machine
+Signals/W9        | Var=w              | Src=WSCC01/Machine
+Signals/Mux8 [Mux] port 1
+
+================================================================================
+MODEL: finalmodel1
+File: D:\Projects\final year project\models\finalmodel1.slx
+================================================================================
+  Config: StopTime=110 SolverType=Fixed-step Solver=FixedStepDiscrete SimMode=normal FixedStep=SampleTime
+  Total blocks: 354
+  G2/G3 candidate blocks:
+    finalmodel1/G1 | SubSystem | G1
+    finalmodel1/G1/G1 | SubSystem | G1
+    finalmodel1/G1/M1: Turbine & Regulators/STG1 | SubSystem | STG1
+    finalmodel1/G3 | SubSystem | G3
+    finalmodel1/G3/G3 | SubSystem | G3
+    finalmodel1/G3/M1: Turbine & Regulators/STG1 | SubSystem | STG1
+  To Workspace blocks (15):
+    finalmodel1/G1/M1: Turbine & Regulators/Pm1_G1_log | Var=Pm1_G1_log     | Src=finalmodel1/G1/M1: Turbine & Regulators/STG1 [SubSystem] port 4
+    finalmodel1/G3/M1: Turbine & Regulators/Pm3_log | Var=Pm3            | Src=finalmodel1/G3/M1: Turbine & Regulators/STG1 [SubSystem] port 4
+    finalmodel1/G3/To Workspace      | Var=P_out          | Src=finalmodel1/G3/Bus
+Selector [BusSelector] port 1
+    finalmodel1/G3/To Workspace1     | Var=f_out          | Src=finalmodel1/G3/Gain [Gain] port 1
+    finalmodel1/Ipcc1_log            | Var=Ipcc1_log      | Src=finalmodel1/Inverter Side
+V-I Measurement2 [SubSystem] port 2
+    finalmodel1/Machine
+Signals/W1   | Var=Pa             | Src=finalmodel1/Machine
+Signals/Mux2 [Mux] port 1
+    finalmodel1/Machine
+Signals/W2   | Var=Pe             | Src=finalmodel1/Machine
+Signals/Mux5 [Mux] port 1
+    finalmodel1/Machine
+Signals/W3   | Var=DTH            | Src=finalmodel1/Machine
+Signals/Mux1 [Mux] port 1
+    finalmodel1/Machine
+Signals/W4   | Var=Vt             | Src=finalmodel1/Machine
+Signals/Mux3 [Mux] port 1
+    finalmodel1/Machine
+Signals/W5   | Var=PSS            | Src=finalmodel1/Machine
+Signals/Mux4 [Mux] port 1
+    finalmodel1/Machine
+Signals/W6   | Var=EFD            | Src=finalmodel1/Machine
+Signals/Mux6 [Mux] port 1
+    finalmodel1/Machine
+Signals/W7   | Var=t              | Src=finalmodel1/Machine
+Signals/Clock [Clock] port 1
+    finalmodel1/Machine
+Signals/W9   | Var=w              | Src=finalmodel1/Machine
+Signals/Mux8 [Mux] port 1
+    finalmodel1/Vabc5_log            | Var=Vabc5_log      | Src=finalmodel1/Vabc5_From [From] port 1
+    finalmodel1/Vpcc1_log            | Var=Vpcc1_log      | Src=finalmodel1/Inverter Side
+V-I Measurement2 [SubSystem] port 1
+
+================================================================================
+MODEL: finalmodel2
+File: D:\Projects\final year project\models\finalmodel2.slx
+================================================================================
+  Config: StopTime=110.0 SolverType=Fixed-step Solver=ode4 SimMode=accelerator FixedStep=SampleTime
+  Total blocks: 394
+  G2/G3 candidate blocks:
+    finalmodel2/G1 | SubSystem | G1
+    finalmodel2/G1/G1 | SubSystem | G1
+    finalmodel2/G1/M1: Turbine & Regulators/STG1 | SubSystem | STG1
+    finalmodel2/G3 | SubSystem | G3
+    finalmodel2/G3/G3 | SubSystem | G3
+    finalmodel2/G3/M1: Turbine & Regulators/STG1 | SubSystem | STG1
+  To Workspace blocks (16):
+    finalmodel2/G1/M1: Turbine & Regulators/Pm1_G1_log | Var=Pm1_G1_log     | Src=finalmodel2/G1/M1: Turbine & Regulators/STG1 [SubSystem] port 4
+    finalmodel2/G3/M1: Turbine & Regulators/Pm3_log | Var=Pm3            | Src=finalmodel2/G3/M1: Turbine & Regulators/STG1 [SubSystem] port 4
+    finalmodel2/G3/To Workspace      | Var=P_out          | Src=finalmodel2/G3/Bus
+Selector [BusSelector] port 1
+    finalmodel2/G3/To Workspace1     | Var=f_out          | Src=finalmodel2/G3/Gain [Gain] port 1
+    finalmodel2/Ipcc_ToWS            | Var=Ipcc_log       | Src=finalmodel2/PCC_VI_Meas [SubSystem] port 2
+    finalmodel2/Machine
+Signals/W1   | Var=Pa             | Src=finalmodel2/Machine
+Signals/Mux2 [Mux] port 1
+    finalmodel2/Machine
+Signals/W2   | Var=Pe             | Src=finalmodel2/Machine
+Signals/Mux5 [Mux] port 1
+    finalmodel2/Machine
+Signals/W3   | Var=DTH            | Src=finalmodel2/Machine
+Signals/Mux1 [Mux] port 1
+    finalmodel2/Machine
+Signals/W4   | Var=Vt             | Src=finalmodel2/Machine
+Signals/Mux3 [Mux] port 1
+    finalmodel2/Machine
+Signals/W5   | Var=PSS            | Src=finalmodel2/Machine
+Signals/Mux4 [Mux] port 1
+    finalmodel2/Machine
+Signals/W6   | Var=EFD            | Src=finalmodel2/Machine
+Signals/Mux6 [Mux] port 1
+    finalmodel2/Machine
+Signals/W7   | Var=t              | Src=finalmodel2/Machine
+Signals/Clock [Clock] port 1
+    finalmodel2/Machine
+Signals/W9   | Var=w              | Src=finalmodel2/Machine
+Signals/Mux8 [Mux] port 1
+    finalmodel2/Vabc5_log            | Var=Vabc5_log      | Src=finalmodel2/Vabc5_From [From] port 1
+    finalmodel2/Vpcc_ToWS            | Var=Vpcc_log       | Src=finalmodel2/PCC_VI_Meas [SubSystem] port 1
+    finalmodel2/f_vsg_ToWS           | Var=f_vsg_log      | Src=finalmodel2/Gain9 [Gain] port 1
+
+================================================================================
+MODEL: finalmodel3
+File: D:\Projects\final year project\models\finalmodel3.slx
+================================================================================
+  Config: StopTime=110.0 SolverType=Fixed-step Solver=ode4 SimMode=accelerator FixedStep=SampleTime
+  Total blocks: 413
+  G2/G3 candidate blocks:
+    finalmodel3/G1 | SubSystem | G1
+    finalmodel3/G1/G1 | SubSystem | G1
+    finalmodel3/G1/M1: Turbine & Regulators/STG1 | SubSystem | STG1
+    finalmodel3/G3 | SubSystem | G3
+    finalmodel3/G3/G3 | SubSystem | G3
+    finalmodel3/G3/M1: Turbine & Regulators/STG1 | SubSystem | STG1
+  To Workspace blocks (15):
+    finalmodel3/G1/M1: Turbine & Regulators/Pm1_G1_log | Var=Pm1_G1_log     | Src=finalmodel3/G1/M1: Turbine & Regulators/STG1 [SubSystem] port 4
+    finalmodel3/G3/M1: Turbine & Regulators/Pm3_log | Var=Pm3            | Src=finalmodel3/G3/M1: Turbine & Regulators/STG1 [SubSystem] port 4
+    finalmodel3/G3/To Workspace      | Var=P_out          | Src=finalmodel3/G3/Bus
+Selector [BusSelector] port 1
+    finalmodel3/G3/To Workspace1     | Var=f_out          | Src=finalmodel3/G3/Gain [Gain] port 1
+    finalmodel3/Ipcc_ToWS            | Var=Ipcc_log       | Src=finalmodel3/PCC_VI_Meas [SubSystem] port 2
+    finalmodel3/Machine
+Signals/W1   | Var=Pa             | Src=finalmodel3/Machine
+Signals/Mux2 [Mux] port 1
+    finalmodel3/Machine
+Signals/W2   | Var=Pe             | Src=finalmodel3/Machine
+Signals/Mux5 [Mux] port 1
+    finalmodel3/Machine
+Signals/W3   | Var=DTH            | Src=finalmodel3/Machine
+Signals/Mux1 [Mux] port 1
+    finalmodel3/Machine
+Signals/W4   | Var=Vt             | Src=finalmodel3/Machine
+Signals/Mux3 [Mux] port 1
+    finalmodel3/Machine
+Signals/W5   | Var=PSS            | Src=finalmodel3/Machine
+Signals/Mux4 [Mux] port 1
+    finalmodel3/Machine
+Signals/W6   | Var=EFD            | Src=finalmodel3/Machine
+Signals/Mux6 [Mux] port 1
+    finalmodel3/Machine
+Signals/W7   | Var=t              | Src=finalmodel3/Machine
+Signals/Clock [Clock] port 1
+    finalmodel3/Machine
+Signals/W9   | Var=w              | Src=finalmodel3/Machine
+Signals/Mux8 [Mux] port 1
+    finalmodel3/Vabc5_log            | Var=Vabc5_log      | Src=finalmodel3/Vabc5_From [From] port 1
+    finalmodel3/Vpcc_ToWS            | Var=Vpcc_log       | Src=finalmodel3/PCC_VI_Meas [SubSystem] port 1

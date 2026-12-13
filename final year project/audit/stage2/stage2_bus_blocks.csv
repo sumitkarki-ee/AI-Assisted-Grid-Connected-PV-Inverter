@@ -1,0 +1,133 @@
+Model,BlockPath,BlockType,Name
+WSCC01,WSCC01/13.8 KV//230 KV
+5.86 %Z,SubSystem,13.8 KV/230 KV
+5.86 %Z
+WSCC01,WSCC01/16.5 KV//230 KV
+5.76 %Z     ,SubSystem,16.5 KV/230 KV
+5.76 %Z     
+WSCC01,WSCC01/Bus_1
+16.5 KV,SubSystem,Bus_1
+16.5 KV
+WSCC01,WSCC01/Bus_2
+18 KV,SubSystem,Bus_2
+18 KV
+WSCC01,WSCC01/Bus_3
+13.8 KV,SubSystem,Bus_3
+13.8 KV
+WSCC01,WSCC01/Bus_4
+230 KV,SubSystem,Bus_4
+230 KV
+WSCC01,WSCC01/Bus_5
+230 KV,SubSystem,Bus_5
+230 KV
+WSCC01,WSCC01/Bus_6
+230 KV,SubSystem,Bus_6
+230 KV
+WSCC01,WSCC01/Bus_7
+230 KV,SubSystem,Bus_7
+230 KV
+WSCC01,WSCC01/Bus_8
+230 KV,SubSystem,Bus_8
+230 KV
+WSCC01,WSCC01/Bus_9
+230 KV,SubSystem,Bus_9
+230 KV
+finalmodel1,finalmodel1/13.8 KV//230 KV
+5.86 %Z,SubSystem,13.8 KV/230 KV
+5.86 %Z
+finalmodel1,finalmodel1/16.5 KV//230 KV
+5.76 %Z     ,SubSystem,16.5 KV/230 KV
+5.76 %Z     
+finalmodel1,finalmodel1/Bus_1
+16.5 KV,SubSystem,Bus_1
+16.5 KV
+finalmodel1,finalmodel1/Bus_2
+18 KV,SubSystem,Bus_2
+18 KV
+finalmodel1,finalmodel1/Bus_3
+13.8 KV,SubSystem,Bus_3
+13.8 KV
+finalmodel1,finalmodel1/Bus_4
+230 KV,SubSystem,Bus_4
+230 KV
+finalmodel1,finalmodel1/Bus_5
+230 KV,SubSystem,Bus_5
+230 KV
+finalmodel1,finalmodel1/Bus_6
+230 KV,SubSystem,Bus_6
+230 KV
+finalmodel1,finalmodel1/Bus_7
+230 KV,SubSystem,Bus_7
+230 KV
+finalmodel1,finalmodel1/Bus_8
+230 KV,SubSystem,Bus_8
+230 KV
+finalmodel1,finalmodel1/Bus_9
+230 KV,SubSystem,Bus_9
+230 KV
+finalmodel2,finalmodel2/13.8 KV//230 KV
+5.86 %Z,SubSystem,13.8 KV/230 KV
+5.86 %Z
+finalmodel2,finalmodel2/16.5 KV//230 KV
+5.76 %Z     ,SubSystem,16.5 KV/230 KV
+5.76 %Z     
+finalmodel2,finalmodel2/Bus_1
+16.5 KV,SubSystem,Bus_1
+16.5 KV
+finalmodel2,finalmodel2/Bus_2
+18 KV,SubSystem,Bus_2
+18 KV
+finalmodel2,finalmodel2/Bus_3
+13.8 KV,SubSystem,Bus_3
+13.8 KV
+finalmodel2,finalmodel2/Bus_4
+230 KV,SubSystem,Bus_4
+230 KV
+finalmodel2,finalmodel2/Bus_5
+230 KV,SubSystem,Bus_5
+230 KV
+finalmodel2,finalmodel2/Bus_6
+230 KV,SubSystem,Bus_6
+230 KV
+finalmodel2,finalmodel2/Bus_7
+230 KV,SubSystem,Bus_7
+230 KV
+finalmodel2,finalmodel2/Bus_8
+230 KV,SubSystem,Bus_8
+230 KV
+finalmodel2,finalmodel2/Bus_9
+230 KV,SubSystem,Bus_9
+230 KV
+finalmodel3,finalmodel3/13.8 KV//230 KV
+5.86 %Z,SubSystem,13.8 KV/230 KV
+5.86 %Z
+finalmodel3,finalmodel3/16.5 KV//230 KV
+5.76 %Z     ,SubSystem,16.5 KV/230 KV
+5.76 %Z     
+finalmodel3,finalmodel3/Bus_1
+16.5 KV,SubSystem,Bus_1
+16.5 KV
+finalmodel3,finalmodel3/Bus_2
+18 KV,SubSystem,Bus_2
+18 KV
+finalmodel3,finalmodel3/Bus_3
+13.8 KV,SubSystem,Bus_3
+13.8 KV
+finalmodel3,finalmodel3/Bus_4
+230 KV,SubSystem,Bus_4
+230 KV
+finalmodel3,finalmodel3/Bus_5
+230 KV,SubSystem,Bus_5
+230 KV
+finalmodel3,finalmodel3/Bus_6
+230 KV,SubSystem,Bus_6
+230 KV
+finalmodel3,finalmodel3/Bus_7
+230 KV,SubSystem,Bus_7
+230 KV
+finalmodel3,finalmodel3/Bus_8
+230 KV,SubSystem,Bus_8
+230 KV
+finalmodel3,finalmodel3/Bus_9
+230 KV,SubSystem,Bus_9
+230 KV

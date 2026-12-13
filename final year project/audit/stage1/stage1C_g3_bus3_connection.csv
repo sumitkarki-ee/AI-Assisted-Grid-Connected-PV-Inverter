@@ -1,0 +1,13 @@
+Model,G3ParentSubsystemSID,Bus3MeasurementSID,SourceEndpoint,DestinationEndpoint,SignalName
+WSCC01,555,9,555#lconn:1,9#rconn:1,
+WSCC01,555,9,555#lconn:2,9#rconn:2,
+WSCC01,555,9,555#lconn:3,9#rconn:3,
+finalmodel1,555,9,555#lconn:1,9#rconn:1,
+finalmodel1,555,9,555#lconn:2,9#rconn:2,
+finalmodel1,555,9,555#lconn:3,9#rconn:3,
+finalmodel2,555,9,555#lconn:1,9#rconn:1,
+finalmodel2,555,9,555#lconn:2,9#rconn:2,
+finalmodel2,555,9,555#lconn:3,9#rconn:3,
+finalmodel3,555,9,555#lconn:1,9#rconn:1,
+finalmodel3,555,9,555#lconn:2,9#rconn:2,
+finalmodel3,555,9,555#lconn:3,9#rconn:3,

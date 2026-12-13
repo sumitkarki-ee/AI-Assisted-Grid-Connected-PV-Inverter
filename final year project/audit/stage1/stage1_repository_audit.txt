@@ -1,0 +1,78 @@
+IEEE STAGE 1 - READ-ONLY REPOSITORY AUDIT
+Generated: 2026-12-10 22:14:31
+Repository: D:\Projects\final year project
+MATLAB: 24.2.0.2806996 (R2024b) Update 3
+
+A. REQUIRED FILES
+models/WSCC01.slx                                          | FOUND   | 298862 bytes
+models/finalmodel1.slx                                     | FOUND   | 1906329 bytes
+models/finalmodel2.slx                                     | FOUND   | 548246 bytes
+models/finalmodel3.slx                                     | FOUND   | 554844 bytes
+results/reviewer_fixed_all_scenarios.csv                   | FOUND   | 3592 bytes
+results/decoupled_H_D_sensitivity.csv                      | FOUND   | 4918 bytes
+scripts/fix_all_reviewer_issues.m                          | FOUND   | 47739 bytes
+paper_orchestra_output/paper.tex                           | FOUND   | 9657 bytes
+paper_orchestra_output/references.bib                      | FOUND   | 0 bytes
+tests/BenchmarkVerificationTest.m                          | FOUND   | 1501 bytes
+
+B. SCENARIO DATASET
+Rows: 16 | Columns: 16
+Required KPI columns: PASS
+Scenario/model rows: 16 | unique combinations: 16
+Rows per scenario:
+  S1_LoadStep_30MW             4
+  S2_LoadShed_45MW             4
+  S3_WeakGrid_30MW             4
+  S4_HighRES_100MVA            4
+S1 vs S4 Model-0 numerical identity: YES
+ts_f_s values equal to 25 s: 4
+ts_P_s values equal to 25 s: 9
+Damping_zeta values exactly 1.0: 6
+Stable rows: 14 | Unstable rows: 2
+
+C. SENSITIVITY DATASET
+Rows: 32 | Columns: 13
+RoCoF range: 0.128841 to 6.37916 Hz/s
+Points with |RoCoF| > 1 Hz/s: 2
+Maximum frequency deviation in sweep: 11.3237 Hz
+100 MVA VSG H=12 s, D=80 pu point: found (1 row(s)).
+  RoCoF=6.37916 Hz/s | Delta-f=11.3237 Hz
+
+D. SYNCHRONVERTER PARAMETER ARITHMETIC
+Assumed common basis: Sbase=11 MVA, f0=60 Hz, H=5 s, Dpu=80 pu
+J from J=2*H*Sbase/wn^2: 773.981264 kg*m^2
+Dp from Dp=Dpu*Sbase/wn^2: 6191.850111 N*m*s
+README reported J: 154.810000 kg*m^2
+J ratio (reported/calculated): 0.200018
+
+E. STATIC MATLAB SOURCE SCAN
+FREQUENCY CHANNEL ORDER: candidate list places f_out before explicit PCC candidates; verify the physical source of f_out before using the KPI results.
+references.bib size: 0 bytes
+
+F. FLAGS FOR ENGINEERING REVIEW
+[REVIEW] S4_BASELINE_COPIED | S4 Model-0 row exactly matches S1 for selected KPIs; inspect scenario assembly.
+[REVIEW] SETTLING_AT_25S_ts_f_s | 4 values equal to the 25 s observation horizon; may be right-censored.
+[REVIEW] SETTLING_AT_25S_ts_P_s | 9 values equal to the 25 s observation horizon; may be right-censored.
+[REVIEW] ZETA_EQUALS_ONE | 6 values exactly 1.0; verify estimator, fit quality, and whether these are defaults or genuine estimates.
+[REVIEW] SENSITIVITY_ROCOF_OUTLIERS | 2 sweep points exceed 1 Hz/s; check operating point, stability and measurement channel.
+[FAIL] SYNCHRONVERTER_J_MISMATCH | README J=154.8100 but common-basis calculation gives 773.9813.
+[REVIEW] ABSOLUTE_PATH | IEEE_STAGE1D_DEEP_TOPOLOGY_AUDIT.m contains an absolute Windows path; replace with rootDir-relative paths.
+[REVIEW] ABSOLUTE_PATH | run_optionB_parallel.m contains an absolute Windows path; replace with rootDir-relative paths.
+[REVIEW] ABSOLUTE_PATH | scripts\diag_wscc01.m contains an absolute Windows path; replace with rootDir-relative paths.
+[REVIEW] ABSOLUTE_PATH | scripts\fast_finish_sweeps_and_s4.m contains an absolute Windows path; replace with rootDir-relative paths.
+[REVIEW] ABSOLUTE_PATH | scripts\fix_all_reviewer_issues.m contains an absolute Windows path; replace with rootDir-relative paths.
+[REVIEW] ABSOLUTE_PATH | scripts\fix_and_calibrate_all.m contains an absolute Windows path; replace with rootDir-relative paths.
+[REVIEW] ABSOLUTE_PATH | scripts\generate_s3_fig_and_readme.m contains an absolute Windows path; replace with rootDir-relative paths.
+[REVIEW] ABSOLUTE_PATH | scripts\repair_sweeps_and_readme.m contains an absolute Windows path; replace with rootDir-relative paths.
+[REVIEW] ABSOLUTE_PATH | scripts\run_synchronverter_kpi.m contains an absolute Windows path; replace with rootDir-relative paths.
+[REVIEW] ABSOLUTE_PATH | scripts\save_permanent_model_logging.m contains an absolute Windows path; replace with rootDir-relative paths.
+[REVIEW] ABSOLUTE_PATH | scripts\update_readme_docs.m contains an absolute Windows path; replace with rootDir-relative paths.
+[REVIEW] ABSOLUTE_PATH | scripts\wscc9_kpi_pipeline.m contains an absolute Windows path; replace with rootDir-relative paths.
+[FAIL] FREQUENCY_SOURCE_PRIORITY | Main driver prioritizes f_out ahead of w_pcc/f_pcc candidates; inspect exact source and units.
+[FAIL] EMPTY_BIB_FILE | paper_orchestra_output/references.bib is empty.
+
+IMPORTANT LIMITATIONS
+- This is a static repository/data audit, not a Simulink simulation.
+- It does not prove that a signal is PCC frequency; check the physical measurement point.
+- It does not prove transient stability, controller correctness, SCR, or IEEE 519 compliance.
+- Do not submit the current KPI table until the flagged issues are resolved and raw simulations are regenerated.

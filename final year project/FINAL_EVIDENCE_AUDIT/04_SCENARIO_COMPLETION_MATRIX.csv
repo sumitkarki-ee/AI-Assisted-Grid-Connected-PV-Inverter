@@ -1,0 +1,17 @@
+﻿scenario,model,initial_operating_point,load_step,step_time_s,stop_time_s,solver,step_size_s,measurement_sampling,completion,comparability,status
+S1_LoadStep_30MW,Model 0 (All-SG),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable
+S1_LoadStep_30MW,Model 1 (GFL PV),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable
+S1_LoadStep_30MW,Model 2 (RoCoF-VSG),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable
+S1_LoadStep_30MW,Model 3 (Synchronverter),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable
+S2_LoadShed_45MW,Model 0 (All-SG),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable
+S2_LoadShed_45MW,Model 1 (GFL PV),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable
+S2_LoadShed_45MW,Model 2 (RoCoF-VSG),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable
+S2_LoadShed_45MW,Model 3 (Synchronverter),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable
+S3_WeakGrid_30MW,Model 0 (All-SG),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable
+S3_WeakGrid_30MW,Model 1 (GFL PV),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Unstable
+S3_WeakGrid_30MW,Model 2 (RoCoF-VSG),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable
+S3_WeakGrid_30MW,Model 3 (Synchronverter),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable
+S4_HighRES_100MVA,Model 0 (All-SG),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable
+S4_HighRES_100MVA,Model 1 (GFL PV),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Unstable
+S4_HighRES_100MVA,Model 2 (RoCoF-VSG),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable
+S4_HighRES_100MVA,Model 3 (Synchronverter),Not independently established,As stated in CSV/scenario,50.0,110.0,ode4 claimed,50 us claimed,Not established,CSV ROW PRESENT,NOT VERIFIED,Stable

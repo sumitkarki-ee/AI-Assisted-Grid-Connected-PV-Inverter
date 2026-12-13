@@ -1,0 +1,6 @@
+﻿topic,primary_finding,second_agent_finding,resolution_status
+PCC frequency,Not established,"f_out/Gain is G1/G3 local, not proven PCC",Resolved: agree - unresolved evidence
+Settling time,Not independently recomputable,25 s values are right-censored,Resolved: agree
+THD,Raw FFT and PCC provenance missing,FFT windows/ranges differ and phasor zeroes are placeholders,Resolved: agree
+TDD,Not established,I_L/short-circuit data absent,Resolved: agree
+MAT-backed KPIs,No raw trajectories,MAT/CSV discrepancies found,Resolved: agree

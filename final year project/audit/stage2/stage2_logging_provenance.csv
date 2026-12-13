@@ -1,0 +1,101 @@
+Model,Variable,SourceBlock,SourcePort,SourceName
+WSCC01,P_out,WSCC01/G1/Bus
+Selector,1,Bus
+Selector
+WSCC01,f_out,WSCC01/G1/Gain,1,Gain
+WSCC01,Pa,WSCC01/Machine
+Signals/Mux2,1,Mux2
+WSCC01,Pe,WSCC01/Machine
+Signals/Mux5,1,Mux5
+WSCC01,DTH,WSCC01/Machine
+Signals/Mux1,1,Mux1
+WSCC01,Vt,WSCC01/Machine
+Signals/Mux3,1,Mux3
+WSCC01,PSS,WSCC01/Machine
+Signals/Mux4,1,Mux4
+WSCC01,EFD,WSCC01/Machine
+Signals/Mux6,1,Mux6
+WSCC01,t,WSCC01/Machine
+Signals/Clock,1,Clock
+WSCC01,w,WSCC01/Machine
+Signals/Mux8,1,Mux8
+finalmodel1,Pm1_G1_log,finalmodel1/G1/M1: Turbine & Regulators/STG1,4,STG1
+finalmodel1,Pm3,finalmodel1/G3/M1: Turbine & Regulators/STG1,4,STG1
+finalmodel1,P_out,finalmodel1/G3/Bus
+Selector,1,Bus
+Selector
+finalmodel1,f_out,finalmodel1/G3/Gain,1,Gain
+finalmodel1,Ipcc1_log,finalmodel1/Inverter Side
+V-I Measurement2,2,Inverter Side
+V-I Measurement2
+finalmodel1,Pa,finalmodel1/Machine
+Signals/Mux2,1,Mux2
+finalmodel1,Pe,finalmodel1/Machine
+Signals/Mux5,1,Mux5
+finalmodel1,DTH,finalmodel1/Machine
+Signals/Mux1,1,Mux1
+finalmodel1,Vt,finalmodel1/Machine
+Signals/Mux3,1,Mux3
+finalmodel1,PSS,finalmodel1/Machine
+Signals/Mux4,1,Mux4
+finalmodel1,EFD,finalmodel1/Machine
+Signals/Mux6,1,Mux6
+finalmodel1,t,finalmodel1/Machine
+Signals/Clock,1,Clock
+finalmodel1,w,finalmodel1/Machine
+Signals/Mux8,1,Mux8
+finalmodel1,Vabc5_log,finalmodel1/Vabc5_From,1,Vabc5_From
+finalmodel1,Vpcc1_log,finalmodel1/Inverter Side
+V-I Measurement2,1,Inverter Side
+V-I Measurement2
+finalmodel2,Pm1_G1_log,finalmodel2/G1/M1: Turbine & Regulators/STG1,4,STG1
+finalmodel2,Pm3,finalmodel2/G3/M1: Turbine & Regulators/STG1,4,STG1
+finalmodel2,P_out,finalmodel2/G3/Bus
+Selector,1,Bus
+Selector
+finalmodel2,f_out,finalmodel2/G3/Gain,1,Gain
+finalmodel2,Ipcc_log,finalmodel2/PCC_VI_Meas,2,PCC_VI_Meas
+finalmodel2,Pa,finalmodel2/Machine
+Signals/Mux2,1,Mux2
+finalmodel2,Pe,finalmodel2/Machine
+Signals/Mux5,1,Mux5
+finalmodel2,DTH,finalmodel2/Machine
+Signals/Mux1,1,Mux1
+finalmodel2,Vt,finalmodel2/Machine
+Signals/Mux3,1,Mux3
+finalmodel2,PSS,finalmodel2/Machine
+Signals/Mux4,1,Mux4
+finalmodel2,EFD,finalmodel2/Machine
+Signals/Mux6,1,Mux6
+finalmodel2,t,finalmodel2/Machine
+Signals/Clock,1,Clock
+finalmodel2,w,finalmodel2/Machine
+Signals/Mux8,1,Mux8
+finalmodel2,Vabc5_log,finalmodel2/Vabc5_From,1,Vabc5_From
+finalmodel2,Vpcc_log,finalmodel2/PCC_VI_Meas,1,PCC_VI_Meas
+finalmodel2,f_vsg_log,finalmodel2/Gain9,1,Gain9
+finalmodel3,Pm1_G1_log,finalmodel3/G1/M1: Turbine & Regulators/STG1,4,STG1
+finalmodel3,Pm3,finalmodel3/G3/M1: Turbine & Regulators/STG1,4,STG1
+finalmodel3,P_out,finalmodel3/G3/Bus
+Selector,1,Bus
+Selector
+finalmodel3,f_out,finalmodel3/G3/Gain,1,Gain
+finalmodel3,Ipcc_log,finalmodel3/PCC_VI_Meas,2,PCC_VI_Meas
+finalmodel3,Pa,finalmodel3/Machine
+Signals/Mux2,1,Mux2
+finalmodel3,Pe,finalmodel3/Machine
+Signals/Mux5,1,Mux5
+finalmodel3,DTH,finalmodel3/Machine
+Signals/Mux1,1,Mux1
+finalmodel3,Vt,finalmodel3/Machine
+Signals/Mux3,1,Mux3
+finalmodel3,PSS,finalmodel3/Machine
+Signals/Mux4,1,Mux4
+finalmodel3,EFD,finalmodel3/Machine
+Signals/Mux6,1,Mux6
+finalmodel3,t,finalmodel3/Machine
+Signals/Clock,1,Clock
+finalmodel3,w,finalmodel3/Machine
+Signals/Mux8,1,Mux8
+finalmodel3,Vabc5_log,finalmodel3/Vabc5_From,1,Vabc5_From
+finalmodel3,Vpcc_log,finalmodel3/PCC_VI_Meas,1,PCC_VI_Meas

@@ -1,0 +1,34 @@
+IEEE STAGE 1B - READ-ONLY SLX STATIC INSPECTION
+Generated: 2026-12-10 22:15:18
+Repository: D:\Projects\final year project
+Method: unzip SLX packages and inspect XML; no Simulink model is loaded.
+ 
+MODEL: WSCC01
+  XML files found: 27
+  Blocks inventoried: 243
+  Signal/name candidates: 118
+  Line records inventoried: 236
+ 
+MODEL: finalmodel1
+  XML files found: 33
+  Blocks inventoried: 456
+  Signal/name candidates: 243
+  Line records inventoried: 405
+ 
+MODEL: finalmodel2
+  XML files found: 28
+  Blocks inventoried: 398
+  Signal/name candidates: 202
+  Line records inventoried: 373
+ 
+MODEL: finalmodel3
+  XML files found: 29
+  Blocks inventoried: 417
+  Signal/name candidates: 213
+  Line records inventoried: 388
+ 
+INTERPRETATION NOTES
+1. Search stage1B_slx_signal_candidates.csv for f_out, w_pcc, f_pcc, wm, PLL, voltage measurement and To Workspace blocks.
+2. Use the Source/Destination SIDs in stage1B_slx_line_inventory.csv to trace candidate signals upstream and downstream.
+3. Subsystem boundaries may require following Inport/Outport SIDs between XML system files; do not infer a PCC measurement from a name alone.
+4. This inspection does not execute model callbacks and cannot prove simulation correctness or physical measurement location.

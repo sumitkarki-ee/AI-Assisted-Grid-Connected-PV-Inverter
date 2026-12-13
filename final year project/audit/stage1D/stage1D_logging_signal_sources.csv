@@ -1,0 +1,60 @@
+Model,XmlFile,WorkspaceVariable,WorkspaceBlockName,WorkspaceBlockSID,SourceEndpoint,SourceSID,SourcePortClass,SourcePortNumber,SourceBlockName,SourceBlockType,DestinationEndpoint,DestinationPortClass,DestinationPortNumber,SignalName
+WSCC01,simulink/systems/system_343.xml,Pa,W1,448,437#out:1,437,out,1,Mux2,Mux,448#in:1,in,1,Pa
+WSCC01,simulink/systems/system_343.xml,Pe,W2,449,440#out:1,440,out,1,Mux5,Mux,449#in:1,in,1,Pe
+WSCC01,simulink/systems/system_343.xml,DTH,W3,450,436#out:1,436,out,1,Mux1,Mux,450#in:1,in,1,d_theta_vs_M3
+WSCC01,simulink/systems/system_343.xml,Vt,W4,451,438#out:1,438,out,1,Mux3,Mux,451#in:1,in,1,Vt
+WSCC01,simulink/systems/system_343.xml,PSS,W5,452,439#out:1,439,out,1,Mux4,Mux,452#in:1,in,1,pss
+WSCC01,simulink/systems/system_343.xml,EFD,W6,453,441#out:1,441,out,1,Mux6,Mux,453#in:1,in,1,
+WSCC01,simulink/systems/system_343.xml,t,W7,454,408#out:1,408,out,1,Clock,Clock,454#in:1,in,1,
+WSCC01,simulink/systems/system_343.xml,w,W9,612,383#out:1,383,out,1,Mux8,Mux,612#in:1,in,1,w
+WSCC01,simulink/systems/system_468.xml,P_out,To Workspace,708,713#out:1,713,out,1,Bus Selector,BusSelector,708#in:1,in,1,<Output active power   Peo (pu)>
+WSCC01,simulink/systems/system_468.xml,f_out,To Workspace1,717,716#out:1,716,out,1,Gain,Gain,717#in:1,in,1,
+finalmodel1,simulink/systems/system_343.xml,Pa,W1,448,437#out:1,437,out,1,Mux2,Mux,448#in:1,in,1,Pa
+finalmodel1,simulink/systems/system_343.xml,Pe,W2,449,440#out:1,440,out,1,Mux5,Mux,449#in:1,in,1,Pe
+finalmodel1,simulink/systems/system_343.xml,DTH,W3,450,436#out:1,436,out,1,Mux1,Mux,450#in:1,in,1,d_theta_vs_M3
+finalmodel1,simulink/systems/system_343.xml,Vt,W4,451,438#out:1,438,out,1,Mux3,Mux,451#in:1,in,1,Vt
+finalmodel1,simulink/systems/system_343.xml,PSS,W5,452,439#out:1,439,out,1,Mux4,Mux,452#in:1,in,1,pss
+finalmodel1,simulink/systems/system_343.xml,EFD,W6,453,441#out:1,441,out,1,Mux6,Mux,453#in:1,in,1,
+finalmodel1,simulink/systems/system_343.xml,t,W7,454,408#out:1,408,out,1,Clock,Clock,454#in:1,in,1,
+finalmodel1,simulink/systems/system_343.xml,w,W9,612,383#out:1,383,out,1,Mux8,Mux,612#in:1,in,1,w
+finalmodel1,simulink/systems/system_471.xml,Pm1_G1_log,Pm1_G1_log,894,494#out:4,494,out,4,STG1,Reference,894#in:1,in,1,
+finalmodel1,simulink/systems/system_555.xml,P_out,To Workspace,708,713#out:1,713,out,1,Bus Selector,BusSelector,708#in:1,in,1,<Electrical power  Pe (pu)>
+finalmodel1,simulink/systems/system_555.xml,f_out,To Workspace1,885,884#out:1,884,out,1,Gain,Gain,885#in:1,in,1,
+finalmodel1,simulink/systems/system_558.xml,Pm3,Pm3_log,892,581#out:4,581,out,4,STG1,Reference,892#in:1,in,1,Pm_G3_mechanical
+finalmodel1,simulink/systems/system_835.xml,tuvar,FromWs,835:2,,,,,NO DIRECT SOURCE FOUND,,,,,
+finalmodel1,simulink/systems/system_root.xml,Ipcc1_log,Ipcc1_log,898,803#out:2,803,out,2,Inverter Side V-I Measurement2,Reference,898#in:1,in,1,
+finalmodel1,simulink/systems/system_root.xml,Vabc5_log,Vabc5_log,896,895#out:1,895,out,1,Vabc5_From,From,896#in:1,in,1,
+finalmodel1,simulink/systems/system_root.xml,Vpcc1_log,Vpcc1_log,897,803#out:1,803,out,1,Inverter Side V-I Measurement2,Reference,897#in:1,in,1,
+finalmodel2,simulink/systems/system_343.xml,Pa,W1,448,437#out:1,437,out,1,Mux2,Mux,448#in:1,in,1,Pa
+finalmodel2,simulink/systems/system_343.xml,Pe,W2,449,440#out:1,440,out,1,Mux5,Mux,449#in:1,in,1,Pe
+finalmodel2,simulink/systems/system_343.xml,DTH,W3,450,436#out:1,436,out,1,Mux1,Mux,450#in:1,in,1,d_theta_vs_M3
+finalmodel2,simulink/systems/system_343.xml,Vt,W4,451,438#out:1,438,out,1,Mux3,Mux,451#in:1,in,1,Vt
+finalmodel2,simulink/systems/system_343.xml,PSS,W5,452,439#out:1,439,out,1,Mux4,Mux,452#in:1,in,1,pss
+finalmodel2,simulink/systems/system_343.xml,EFD,W6,453,441#out:1,441,out,1,Mux6,Mux,453#in:1,in,1,
+finalmodel2,simulink/systems/system_343.xml,t,W7,454,408#out:1,408,out,1,Clock,Clock,454#in:1,in,1,
+finalmodel2,simulink/systems/system_343.xml,w,W9,612,383#out:1,383,out,1,Mux8,Mux,612#in:1,in,1,w
+finalmodel2,simulink/systems/system_471.xml,Pm1_G1_log,Pm1_G1_log,894,494#out:4,494,out,4,STG1,Reference,894#in:1,in,1,
+finalmodel2,simulink/systems/system_555.xml,P_out,To Workspace,708,713#out:1,713,out,1,Bus Selector,BusSelector,708#in:1,in,1,<Electrical power  Pe (pu)>
+finalmodel2,simulink/systems/system_555.xml,f_out,To Workspace1,885,884#out:1,884,out,1,Gain,Gain,885#in:1,in,1,
+finalmodel2,simulink/systems/system_558.xml,Pm3,Pm3_log,892,581#out:4,581,out,4,STG1,Reference,892#in:1,in,1,Pm_G3_mechanical
+finalmodel2,simulink/systems/system_835.xml,tuvar,FromWs,835:2,,,,,NO DIRECT SOURCE FOUND,,,,,
+finalmodel2,simulink/systems/system_root.xml,Ipcc_log,Ipcc_ToWS,1090,1088#out:2,1088,out,2,PCC_VI_Meas,Reference,1090#in:1,in,1,
+finalmodel2,simulink/systems/system_root.xml,Vabc5_log,Vabc5_log,896,895#out:1,895,out,1,Vabc5_From,From,896#in:1,in,1,
+finalmodel2,simulink/systems/system_root.xml,Vpcc_log,Vpcc_ToWS,1089,1088#out:1,1088,out,1,PCC_VI_Meas,Reference,1089#in:1,in,1,
+finalmodel2,simulink/systems/system_root.xml,f_vsg_log,f_vsg_ToWS,1314,1274#out:1,1274,out,1,Gain9,Gain,1314#in:1,in,1,
+finalmodel3,simulink/systems/system_343.xml,Pa,W1,448,437#out:1,437,out,1,Mux2,Mux,448#in:1,in,1,Pa
+finalmodel3,simulink/systems/system_343.xml,Pe,W2,449,440#out:1,440,out,1,Mux5,Mux,449#in:1,in,1,Pe
+finalmodel3,simulink/systems/system_343.xml,DTH,W3,450,436#out:1,436,out,1,Mux1,Mux,450#in:1,in,1,d_theta_vs_M3
+finalmodel3,simulink/systems/system_343.xml,Vt,W4,451,438#out:1,438,out,1,Mux3,Mux,451#in:1,in,1,Vt
+finalmodel3,simulink/systems/system_343.xml,PSS,W5,452,439#out:1,439,out,1,Mux4,Mux,452#in:1,in,1,pss
+finalmodel3,simulink/systems/system_343.xml,EFD,W6,453,441#out:1,441,out,1,Mux6,Mux,453#in:1,in,1,
+finalmodel3,simulink/systems/system_343.xml,t,W7,454,408#out:1,408,out,1,Clock,Clock,454#in:1,in,1,
+finalmodel3,simulink/systems/system_343.xml,w,W9,612,383#out:1,383,out,1,Mux8,Mux,612#in:1,in,1,w
+finalmodel3,simulink/systems/system_471.xml,Pm1_G1_log,Pm1_G1_log,894,494#out:4,494,out,4,STG1,Reference,894#in:1,in,1,
+finalmodel3,simulink/systems/system_555.xml,P_out,To Workspace,708,713#out:1,713,out,1,Bus Selector,BusSelector,708#in:1,in,1,<Electrical power  Pe (pu)>
+finalmodel3,simulink/systems/system_555.xml,f_out,To Workspace1,885,884#out:1,884,out,1,Gain,Gain,885#in:1,in,1,
+finalmodel3,simulink/systems/system_558.xml,Pm3,Pm3_log,892,581#out:4,581,out,4,STG1,Reference,892#in:1,in,1,Pm_G3_mechanical
+finalmodel3,simulink/systems/system_835.xml,tuvar,FromWs,835:2,,,,,NO DIRECT SOURCE FOUND,,,,,
+finalmodel3,simulink/systems/system_root.xml,Ipcc_log,Ipcc_ToWS,1090,1088#out:2,1088,out,2,PCC_VI_Meas,Reference,1090#in:1,in,1,
+finalmodel3,simulink/systems/system_root.xml,Vabc5_log,Vabc5_log,896,895#out:1,895,out,1,Vabc5_From,From,896#in:1,in,1,
+finalmodel3,simulink/systems/system_root.xml,Vpcc_log,Vpcc_ToWS,1089,1088#out:1,1088,out,1,PCC_VI_Meas,Reference,1089#in:1,in,1,

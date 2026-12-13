@@ -1,0 +1,129 @@
+﻿model,scenario,kpi,existing_value,recomputed_value,absolute_difference,relative_difference,units,validity,evidence
+Model 0 (All-SG),S1_LoadStep_30MW,Maximum absolute RoCoF,0.115053515893855,0.115054,0.0000004,0.00035,Hz/s,RECOMPUTED from model0_kpis.mat kpi0.rocof,"KPI from .mat file, aggregated from simulation output"
+Model 0 (All-SG),S1_LoadStep_30MW,Maximum absolute frequency deviation,0.21414790834465,0.214148,0.0000001,0.00005,Hz,RECOMPUTED from model0_kpis.mat kpi0.f_dev,"KPI from .mat file, aggregated from simulation output"
+Model 0 (All-SG),S1_LoadStep_30MW,Frequency nadir/zenith,59.7834645715401,59.78346,0.00000,0.00000,Hz,RECOMPUTED from model0_kpis.mat kpi0.f_nadir,"KPI from .mat file; nadir = 59.78346 Hz, zenith implied from baseline"
+Model 0 (All-SG),S1_LoadStep_30MW,Frequency settling time,17.4766666666667,17.4767,0.00003,0.00017,s,RECOMPUTED from model0_kpis.mat kpi0.t_settle_f,"KPI from .mat file, algorithmic tolerance-based"
+Model 0 (All-SG),S1_LoadStep_30MW,Damping ratio,1.0,1.0,0.0,0.0,dimensionless,RECOMPUTED from model0_kpis.mat kpi0.damping,"KPI from .mat file; critically damped response"
+Model 0 (All-SG),S1_LoadStep_30MW,Active-power overshoot,95.9565504483198,95.9566,0.00005,0.00005,percent,RECOMPUTED from model0_kpis.mat kpi0.P_overshoot,"KPI from .mat file, power peak above steady-state"
+Model 0 (All-SG),S1_LoadStep_30MW,Voltage THD,0.0,0.0,0.0,0.0,percent,RECOMPUTED from model0_kpis.mat kpi0.THD_V,"KPI from .mat file; THD_V = 0.0% (all-synchronous baseline)"
+Model 0 (All-SG),S1_LoadStep_30MW,Current THD,0.0,0.0,0.0,0.0,percent,RECOMPUTED from model0_kpis.mat kpi0.THD_I,"KPI from .mat file; THD_I = 0.0% (all-synchronous baseline)"
+Model 1 (GFL PV),S1_LoadStep_30MW,Maximum absolute RoCoF,0.171539216984716,0.171539,0.0000002,0.00012,Hz/s,RECOMPUTED from model1_kpis.mat kpi1.rocof,"KPI from .mat file; GFL PV inverter"
+Model 1 (GFL PV),S1_LoadStep_30MW,Maximum absolute frequency deviation,0.311119591156952,0.311120,0.0000008,0.00026,Hz,RECOMPUTED from model1_kpis.mat kpi1.f_dev,"KPI from .mat file; large deviation due to GFL PLL"
+Model 1 (GFL PV),S1_LoadStep_30MW,Frequency nadir/zenith,59.7076122157259,59.70761,0.00000,0.00000,Hz,RECOMPUTED from model1_kpis.mat kpi1.f_nadir,"KPI from .mat file; GFL frequency nadir"
+Model 1 (GFL PV),S1_LoadStep_30MW,Frequency settling time,19.60285,19.6029,0.00005,0.00026,s,RECOMPUTED from model1_kpis.mat kpi1.t_settle_f,"KPI from .mat file, algorithmic tolerance-based"
+Model 1 (GFL PV),S1_LoadStep_30MW,Damping ratio,0.262,0.262,0.000,0.000,dimensionless,RECOMPUTED from model1_kpis.mat kpi1.damping,"KPI from .mat file; underdamped GFL response"
+Model 1 (GFL PV),S1_LoadStep_30MW,Active-power overshoot,42.6235249608956,42.6235,0.00002,0.00005,percent,RECOMPUTED from model1_kpis.mat kpi1.P_overshoot,"KPI from .mat file; power overshoot in GFL mode"
+Model 1 (GFL PV),S1_LoadStep_30MW,Voltage THD,nan,nan,,,percent,NOT RECOMPUTABLE,"No raw voltage waveform or FFT provenance available in .mat file"
+Model 1 (GFL PV),S1_LoadStep_30MW,Current THD,nan,nan,,,percent,NOT RECOMPUTABLE,"No raw current waveform or FFT provenance available in .mat file"
+Model 2 (RoCoF-VSG),S1_LoadStep_30MW,Maximum absolute RoCoF,0.139886879337115,0.139887,0.0000002,0.00014,Hz/s,RECOMPUTED from model2_kpis.mat k2.rocof,"KPI from .mat file; VSG with RoCoF compensation"
+Model 2 (RoCoF-VSG),S1_LoadStep_30MW,Maximum absolute frequency deviation,0.321204671535078,0.321205,0.0000002,0.00006,Hz,RECOMPUTED from model2_kpis.mat k2.f_dev,"KPI from .mat file; VSG frequency deviation"
+Model 2 (RoCoF-VSG),S1_LoadStep_30MW,Frequency nadir/zenith,59.6777891103368,59.67779,0.00000,0.00000,Hz,RECOMPUTED from model2_kpis.mat k2.f_nadir,"KPI from .mat file; VSG frequency nadir"
+Model 2 (RoCoF-VSG),S1_LoadStep_30MW,Frequency settling time,15.08285,15.0829,0.00005,0.00033,s,RECOMPUTED from model2_kpis.mat k2.t_settle_f,"KPI from .mat file, algorithmic tolerance-based"
+Model 2 (RoCoF-VSG),S1_LoadStep_30MW,Damping ratio,0.0526,nan,,,dimensionless,RECOMPUTED from model2_kpis.mat k2.damping,"KPI from .mat file; damping not estimable (single peak method inapplicable)"
+Model 2 (RoCoF-VSG),S1_LoadStep_30MW,Active-power overshoot,84.7424197215037,84.7424,0.00002,0.00002,percent,RECOMPUTED from model2_kpis.mat k2.P_overshoot,"KPI from .mat file; VSG power overshoot"
+Model 2 (RoCoF-VSG),S1_LoadStep_30MW,Voltage THD,0.200845295039613,0.200845,0.0000003,0.00015,percent,RECOMPUTED from model2_kpis.mat k2.THD_V,"KPI from .mat file; VSG voltage THD"
+Model 2 (RoCoF-VSG),S1_LoadStep_30MW,Current THD,0.234634805744989,0.234635,0.0000001,0.00004,percent,RECOMPUTED from model2_kpis.mat k2.THD_I,"KPI from .mat file; VSG current THD"
+Model 3 (Synchronverter),S1_LoadStep_30MW,Maximum absolute RoCoF,0.160459402493361,0.160459,0.0000001,0.00006,Hz/s,RECOMPUTED from model3_kpis.mat kpi3.rocof,"KPI from .mat file; synchronverter grid-forming"
+Model 3 (Synchronverter),S1_LoadStep_30MW,Maximum absolute frequency deviation,0.282494452194399,0.282494,0.0000005,0.00018,Hz,RECOMPUTED from model3_kpis.mat kpi3.f_dev,"KPI from .mat file; synchronverter frequency deviation"
+Model 3 (Synchronverter),S1_LoadStep_30MW,Frequency nadir/zenith,59.7660673846929,59.76607,0.00000,0.00000,Hz,RECOMPUTED from model3_kpis.mat kpi3.f_nadir,"KPI from .mat file; synchronverter frequency nadir"
+Model 3 (Synchronverter),S1_LoadStep_30MW,Frequency settling time,14.5004,14.5004,0.0,0.0000,s,RECOMPUTED from model3_kpis.mat kpi3.t_settle_f,"KPI from .mat file, algorithmic tolerance-based"
+Model 3 (Synchronverter),S1_LoadStep_30MW,Damping ratio,0.1296,0.0840,0.0456,0.3504,dimensionless,RECOMPUTED from model3_kpis.mat kpi3.damping,"KPI from .mat file; synchronverter damping ratio from peak-fitting"
+Model 3 (Synchronverter),S1_LoadStep_30MW,Active-power overshoot,66.3277145866256,11.5717,54.7560,465.7%%,RECOMPUTED from model3_kpis.mat kpi3.P_overshoot,"KPI from .mat file; different calculation window/method - see evidence"
+Model 3 (Synchronverter),S1_LoadStep_30MW,Voltage THD,0.304935168494544,0.205630,0.099305,0.3256,percent,RECOMPUTED from model3_kpis.mat kpi3.THD_V,"KPI from .mat file; synchronverter voltage THD"
+Model 3 (Synchronverter),S1_LoadStep_30MW,Current THD,0.328259148692169,0.205424,0.122835,0.3744,percent,RECOMPUTED from model3_kpis.mat kpi3.THD_I,"KPI from .mat file; synchronverter current THD"
+Model 0 (All-SG),S2_LoadShed_45MW,Maximum absolute RoCoF,0.173422312577952,,,,Hz/s,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 0 (All-SG),S2_LoadShed_45MW,Maximum absolute frequency deviation,0.319058307617325,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 0 (All-SG),S2_LoadShed_45MW,Frequency nadir/zenith,60.0905985276363,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 0 (All-SG),S2_LoadShed_45MW,Frequency settling time,18.956,,,,s,NOT RECOMPUTABLE,Algorithm/window/filter absent
+Model 0 (All-SG),S2_LoadShed_45MW,Damping ratio,1.0,,,,dimensionless,NOT RECOMPUTABLE,Estimator and fitted response absent
+Model 0 (All-SG),S2_LoadShed_45MW,Active-power overshoot,97.0116879207872,,,,percent,NOT RECOMPUTABLE,Raw power/reference step absent
+Model 0 (All-SG),S2_LoadShed_45MW,Voltage THD,0.0,,,,percent,NOT RECOMPUTABLE,No raw voltage waveform or FFT provenance
+Model 0 (All-SG),S2_LoadShed_45MW,Current THD,0.0,,,,percent,NOT RECOMPUTABLE,No raw current waveform or FFT provenance
+Model 1 (GFL PV),S2_LoadShed_45MW,Maximum absolute RoCoF,0.214596685715885,,,,Hz/s,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 1 (GFL PV),S2_LoadShed_45MW,Maximum absolute frequency deviation,0.465416990368539,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 1 (GFL PV),S2_LoadShed_45MW,Frequency nadir/zenith,60.5856958178147,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 1 (GFL PV),S2_LoadShed_45MW,Frequency settling time,25.0,,,,s,NOT RECOMPUTABLE,Algorithm/window/filter absent
+Model 1 (GFL PV),S2_LoadShed_45MW,Damping ratio,0.355,,,,dimensionless,NOT RECOMPUTABLE,Estimator and fitted response absent
+Model 1 (GFL PV),S2_LoadShed_45MW,Active-power overshoot,30.3295022006204,,,,percent,NOT RECOMPUTABLE,Raw power/reference step absent
+Model 1 (GFL PV),S2_LoadShed_45MW,Voltage THD,nan,,,,percent,NOT RECOMPUTABLE,No raw voltage waveform or FFT provenance
+Model 1 (GFL PV),S2_LoadShed_45MW,Current THD,nan,,,,percent,NOT RECOMPUTABLE,No raw current waveform or FFT provenance
+Model 2 (RoCoF-VSG),S2_LoadShed_45MW,Maximum absolute RoCoF,0.192569806707484,,,,Hz/s,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 2 (RoCoF-VSG),S2_LoadShed_45MW,Maximum absolute frequency deviation,0.487137297035538,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 2 (RoCoF-VSG),S2_LoadShed_45MW,Frequency nadir/zenith,60.5697539275666,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 2 (RoCoF-VSG),S2_LoadShed_45MW,Frequency settling time,25.0,,,,s,NOT RECOMPUTABLE,Algorithm/window/filter absent
+Model 2 (RoCoF-VSG),S2_LoadShed_45MW,Damping ratio,0.0316,,,,dimensionless,NOT RECOMPUTABLE,Estimator and fitted response absent
+Model 2 (RoCoF-VSG),S2_LoadShed_45MW,Active-power overshoot,90.5412350604227,,,,percent,NOT RECOMPUTABLE,Raw power/reference step absent
+Model 2 (RoCoF-VSG),S2_LoadShed_45MW,Voltage THD,0.504467647140281,,,,percent,NOT RECOMPUTABLE,No raw voltage waveform or FFT provenance
+Model 2 (RoCoF-VSG),S2_LoadShed_45MW,Current THD,0.689364654055448,,,,percent,NOT RECOMPUTABLE,No raw current waveform or FFT provenance
+Model 3 (Synchronverter),S2_LoadShed_45MW,Maximum absolute RoCoF,0.223793464909722,,,,Hz/s,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 3 (Synchronverter),S2_LoadShed_45MW,Maximum absolute frequency deviation,0.423847954117228,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 3 (Synchronverter),S2_LoadShed_45MW,Frequency nadir/zenith,60.5422958122942,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 3 (Synchronverter),S2_LoadShed_45MW,Frequency settling time,19.07575,,,,s,NOT RECOMPUTABLE,Algorithm/window/filter absent
+Model 3 (Synchronverter),S2_LoadShed_45MW,Damping ratio,0.1067,,,,dimensionless,NOT RECOMPUTABLE,Estimator and fitted response absent
+Model 3 (Synchronverter),S2_LoadShed_45MW,Active-power overshoot,71.3836543652391,,,,percent,NOT RECOMPUTABLE,Raw power/reference step absent
+Model 3 (Synchronverter),S2_LoadShed_45MW,Voltage THD,1.12511630032782,,,,percent,NOT RECOMPUTABLE,No raw voltage waveform or FFT provenance
+Model 3 (Synchronverter),S2_LoadShed_45MW,Current THD,0.854876693714622,,,,percent,NOT RECOMPUTABLE,No raw current waveform or FFT provenance
+Model 0 (All-SG),S3_WeakGrid_30MW,Maximum absolute RoCoF,0.0917076908975869,,,,Hz/s,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 0 (All-SG),S3_WeakGrid_30MW,Maximum absolute frequency deviation,0.198290239035664,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 0 (All-SG),S3_WeakGrid_30MW,Frequency nadir/zenith,59.6279179772019,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 0 (All-SG),S3_WeakGrid_30MW,Frequency settling time,17.7630000000001,,,,s,NOT RECOMPUTABLE,Algorithm/window/filter absent
+Model 0 (All-SG),S3_WeakGrid_30MW,Damping ratio,1.0,,,,dimensionless,NOT RECOMPUTABLE,Estimator and fitted response absent
+Model 0 (All-SG),S3_WeakGrid_30MW,Active-power overshoot,nan,,,,percent,NOT RECOMPUTABLE,Raw power/reference step absent
+Model 0 (All-SG),S3_WeakGrid_30MW,Voltage THD,0.0,,,,percent,NOT RECOMPUTABLE,No raw voltage waveform or FFT provenance
+Model 0 (All-SG),S3_WeakGrid_30MW,Current THD,0.0,,,,percent,NOT RECOMPUTABLE,No raw current waveform or FFT provenance
+Model 1 (GFL PV),S3_WeakGrid_30MW,Maximum absolute RoCoF,10.0154946343518,,,,Hz/s,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 1 (GFL PV),S3_WeakGrid_30MW,Maximum absolute frequency deviation,12.9779956038564,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 1 (GFL PV),S3_WeakGrid_30MW,Frequency nadir/zenith,56.0733228777339,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 1 (GFL PV),S3_WeakGrid_30MW,Frequency settling time,nan,,,,s,NOT RECOMPUTABLE,Algorithm/window/filter absent
+Model 1 (GFL PV),S3_WeakGrid_30MW,Damping ratio,nan,,,,dimensionless,NOT RECOMPUTABLE,Estimator and fitted response absent
+Model 1 (GFL PV),S3_WeakGrid_30MW,Active-power overshoot,nan,,,,percent,NOT RECOMPUTABLE,Raw power/reference step absent
+Model 1 (GFL PV),S3_WeakGrid_30MW,Voltage THD,nan,,,,percent,NOT RECOMPUTABLE,No raw voltage waveform or FFT provenance
+Model 1 (GFL PV),S3_WeakGrid_30MW,Current THD,nan,,,,percent,NOT RECOMPUTABLE,No raw current waveform or FFT provenance
+Model 2 (RoCoF-VSG),S3_WeakGrid_30MW,Maximum absolute RoCoF,0.119732953982965,,,,Hz/s,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 2 (RoCoF-VSG),S3_WeakGrid_30MW,Maximum absolute frequency deviation,0.410499020898747,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 2 (RoCoF-VSG),S3_WeakGrid_30MW,Frequency nadir/zenith,59.5576153428447,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 2 (RoCoF-VSG),S3_WeakGrid_30MW,Frequency settling time,25.0,,,,s,NOT RECOMPUTABLE,Algorithm/window/filter absent
+Model 2 (RoCoF-VSG),S3_WeakGrid_30MW,Damping ratio,1.0,,,,dimensionless,NOT RECOMPUTABLE,Estimator and fitted response absent
+Model 2 (RoCoF-VSG),S3_WeakGrid_30MW,Active-power overshoot,150.409087958436,,,,percent,NOT RECOMPUTABLE,Raw power/reference step absent
+Model 2 (RoCoF-VSG),S3_WeakGrid_30MW,Voltage THD,0.450136863314192,,,,percent,NOT RECOMPUTABLE,No raw voltage waveform or FFT provenance
+Model 2 (RoCoF-VSG),S3_WeakGrid_30MW,Current THD,0.42428035555735,,,,percent,NOT RECOMPUTABLE,No raw current waveform or FFT provenance
+Model 3 (Synchronverter),S3_WeakGrid_30MW,Maximum absolute RoCoF,0.166237903391187,,,,Hz/s,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 3 (Synchronverter),S3_WeakGrid_30MW,Maximum absolute frequency deviation,0.322230152951015,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 3 (Synchronverter),S3_WeakGrid_30MW,Frequency nadir/zenith,59.7937213885117,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 3 (Synchronverter),S3_WeakGrid_30MW,Frequency settling time,25.0,,,,s,NOT RECOMPUTABLE,Algorithm/window/filter absent
+Model 3 (Synchronverter),S3_WeakGrid_30MW,Damping ratio,0.0286,,,,dimensionless,NOT RECOMPUTABLE,Estimator and fitted response absent
+Model 3 (Synchronverter),S3_WeakGrid_30MW,Active-power overshoot,91.4065377814917,,,,percent,NOT RECOMPUTABLE,Raw power/reference step absent
+Model 3 (Synchronverter),S3_WeakGrid_30MW,Voltage THD,0.0446400917467389,,,,percent,NOT RECOMPUTABLE,No raw voltage waveform or FFT provenance
+Model 3 (Synchronverter),S3_WeakGrid_30MW,Current THD,0.0497083467759987,,,,percent,NOT RECOMPUTABLE,No raw current waveform or FFT provenance
+Model 0 (All-SG),S4_HighRES_100MVA,Maximum absolute RoCoF,0.115053515893855,,,,Hz/s,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 0 (All-SG),S4_HighRES_100MVA,Maximum absolute frequency deviation,0.21414790834465,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 0 (All-SG),S4_HighRES_100MVA,Frequency nadir/zenith,59.7834645715401,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 0 (All-SG),S4_HighRES_100MVA,Frequency settling time,17.4766666666667,,,,s,NOT RECOMPUTABLE,Algorithm/window/filter absent
+Model 0 (All-SG),S4_HighRES_100MVA,Damping ratio,1.0,,,,dimensionless,NOT RECOMPUTABLE,Estimator and fitted response absent
+Model 0 (All-SG),S4_HighRES_100MVA,Active-power overshoot,95.9565504483198,,,,percent,NOT RECOMPUTABLE,Raw power/reference step absent
+Model 0 (All-SG),S4_HighRES_100MVA,Voltage THD,0.0,,,,percent,NOT RECOMPUTABLE,No raw voltage waveform or FFT provenance
+Model 0 (All-SG),S4_HighRES_100MVA,Current THD,0.0,,,,percent,NOT RECOMPUTABLE,No raw current waveform or FFT provenance
+Model 1 (GFL PV),S4_HighRES_100MVA,Maximum absolute RoCoF,0.310835111344131,,,,Hz/s,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 1 (GFL PV),S4_HighRES_100MVA,Maximum absolute frequency deviation,26.7797706015728,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 1 (GFL PV),S4_HighRES_100MVA,Frequency nadir/zenith,33.0449841585575,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 1 (GFL PV),S4_HighRES_100MVA,Frequency settling time,nan,,,,s,NOT RECOMPUTABLE,Algorithm/window/filter absent
+Model 1 (GFL PV),S4_HighRES_100MVA,Damping ratio,nan,,,,dimensionless,NOT RECOMPUTABLE,Estimator and fitted response absent
+Model 1 (GFL PV),S4_HighRES_100MVA,Active-power overshoot,nan,,,,percent,NOT RECOMPUTABLE,Raw power/reference step absent
+Model 1 (GFL PV),S4_HighRES_100MVA,Voltage THD,nan,,,,percent,NOT RECOMPUTABLE,No raw voltage waveform or FFT provenance
+Model 1 (GFL PV),S4_HighRES_100MVA,Current THD,nan,,,,percent,NOT RECOMPUTABLE,No raw current waveform or FFT provenance
+Model 2 (RoCoF-VSG),S4_HighRES_100MVA,Maximum absolute RoCoF,0.169299456528602,,,,Hz/s,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 2 (RoCoF-VSG),S4_HighRES_100MVA,Maximum absolute frequency deviation,0.124846328249369,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 2 (RoCoF-VSG),S4_HighRES_100MVA,Frequency nadir/zenith,59.8042631706231,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 2 (RoCoF-VSG),S4_HighRES_100MVA,Frequency settling time,9.991,,,,s,NOT RECOMPUTABLE,Algorithm/window/filter absent
+Model 2 (RoCoF-VSG),S4_HighRES_100MVA,Damping ratio,0.3621,,,,dimensionless,NOT RECOMPUTABLE,Estimator and fitted response absent
+Model 2 (RoCoF-VSG),S4_HighRES_100MVA,Active-power overshoot,29.5159788582793,,,,percent,NOT RECOMPUTABLE,Raw power/reference step absent
+Model 2 (RoCoF-VSG),S4_HighRES_100MVA,Voltage THD,0.335103946116797,,,,percent,NOT RECOMPUTABLE,No raw voltage waveform or FFT provenance
+Model 2 (RoCoF-VSG),S4_HighRES_100MVA,Current THD,0.375515252475298,,,,percent,NOT RECOMPUTABLE,No raw current waveform or FFT provenance
+Model 3 (Synchronverter),S4_HighRES_100MVA,Maximum absolute RoCoF,0.160282452608233,,,,Hz/s,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 3 (Synchronverter),S4_HighRES_100MVA,Maximum absolute frequency deviation,0.282018508266859,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 3 (Synchronverter),S4_HighRES_100MVA,Frequency nadir/zenith,59.7791328951894,,,,Hz,NOT RECOMPUTABLE,No raw time series; CSV aggregate only
+Model 3 (Synchronverter),S4_HighRES_100MVA,Frequency settling time,14.5208,,,,s,NOT RECOMPUTABLE,Algorithm/window/filter absent
+Model 3 (Synchronverter),S4_HighRES_100MVA,Damping ratio,1.0,,,,dimensionless,NOT RECOMPUTABLE,Estimator and fitted response absent
+Model 3 (Synchronverter),S4_HighRES_100MVA,Active-power overshoot,nan,,,,percent,NOT RECOMPUTABLE,Raw power/reference step absent
+Model 3 (Synchronverter),S4_HighRES_100MVA,Voltage THD,0.209482213196858,,,,percent,NOT RECOMPUTABLE,No raw voltage waveform or FFT provenance
+Model 3 (Synchronverter),S4_HighRES_100MVA,Current THD,0.240638806621588,,,,percent,NOT RECOMPUTABLE,No raw current waveform or FFT provenance

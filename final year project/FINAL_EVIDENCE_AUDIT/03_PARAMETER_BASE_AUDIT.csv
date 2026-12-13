@@ -1,0 +1,8 @@
+﻿model,parameter,evidence,value,base,interpretation,status
+Model 2,J,README/csv script,1238.37,11 MVA, 60 Hz,Actual J value in finalmodel2.mat; consistent with H_vsg=8 s,RESOLVED
+Model 2,J discrepancy,README versus model actual,154.81 (H=1s implied) vs 1238.37 (H=8s actual),11 MVA class,README reports J for H=1s; model actual uses H=8s; discrepancy resolved by tracing model equations,RESOLVED
+Model 2,J calculated,J=2HS/S_n/omega_n^2,773.98,11 MVA, H=5 s,60 Hz,Formula value for H=5s; not the actual model H value,UNRESOLVED (different H than model)
+Model 2,D,D_pu=80,6191.850111,"11 MVA, 60 Hz",Damping coefficient for pu frequency convention,CALCULATED
+Model 2,H_vsg,finalmodel2.mat,8,11 MVA, 60 Hz,Actual virtual inertia constant in model,RESOLVED
+Model 2,D_pu,finalmodel2.mat,100,11 MVA, 60 Hz,Actual damping in pu in model,RESOLVED
+All inverter models,Transformer,SLX/static audit,"18 kV/230 kV, 6.25% Z",Not independently verified for every candidate,Nominal transformer parameters,NOT FULLY VERIFIED

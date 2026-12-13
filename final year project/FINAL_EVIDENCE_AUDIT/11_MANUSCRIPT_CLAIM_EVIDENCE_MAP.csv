@@ -1,0 +1,5 @@
+﻿claim,supporting_simulation,source_data,calculation,applicable_model_scenario,figure_table,evidence_status
+Model 1 loses synchronism in S3/S4,Existing CSV labels,results/reviewer_fixed_all_scenarios.csv,Aggregate RoCoF/deviation fields,Model 1; S3/S4,"README/Table, if rebuilt",NOT INDEPENDENTLY VERIFIED
+GFM models remain stable in S3/S4,Existing CSV labels,results/reviewer_fixed_all_scenarios.csv,Reported status only,Models 2/3; S3/S4,README/Table,NOT INDEPENDENTLY VERIFIED
+VSG J equals 154.81 and H=5 s,No raw trace,README/scripts,J=2HS/omega_n^2,Model 2,None defensible,UNRESOLVED
+Voltage THD <=1.13%,No raw identical PCC FFT,reviewer_fixed_all_scenarios.csv,Reported FFT values,Claim not traced,README claim,UNSUPPORTED

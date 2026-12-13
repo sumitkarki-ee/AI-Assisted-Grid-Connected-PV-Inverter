@@ -1,0 +1,13 @@
+Model,TargetClass,TargetSID,XmlFile,SrcSID,SrcBlockName,SrcBlockType,SrcPortClass,SrcPortNumber,DstSID,DstBlockName,DstBlockType,DstPortClass,DstPortNumber,SignalName,EdgeKind,IsElectricalConnection
+WSCC01,G3_PARENT_SUBSYSTEM,555,simulink/systems/system_root.xml,555,G3,SubSystem,lconn,1,9,Bus_3 13.8 KV,Reference,rconn,1,,Line,YES
+WSCC01,G3_PARENT_SUBSYSTEM,555,simulink/systems/system_root.xml,555,G3,SubSystem,lconn,2,9,Bus_3 13.8 KV,Reference,rconn,2,,Line,YES
+WSCC01,G3_PARENT_SUBSYSTEM,555,simulink/systems/system_root.xml,555,G3,SubSystem,lconn,3,9,Bus_3 13.8 KV,Reference,rconn,3,,Line,YES
+finalmodel1,G3_PARENT_SUBSYSTEM,555,simulink/systems/system_root.xml,555,G3,SubSystem,lconn,1,9,Bus_3 13.8 KV,Reference,rconn,1,,Line,YES
+finalmodel1,G3_PARENT_SUBSYSTEM,555,simulink/systems/system_root.xml,555,G3,SubSystem,lconn,2,9,Bus_3 13.8 KV,Reference,rconn,2,,Line,YES
+finalmodel1,G3_PARENT_SUBSYSTEM,555,simulink/systems/system_root.xml,555,G3,SubSystem,lconn,3,9,Bus_3 13.8 KV,Reference,rconn,3,,Line,YES
+finalmodel2,G3_PARENT_SUBSYSTEM,555,simulink/systems/system_root.xml,555,G3,SubSystem,lconn,1,9,Bus_3 13.8 KV,Reference,rconn,1,,Line,YES
+finalmodel2,G3_PARENT_SUBSYSTEM,555,simulink/systems/system_root.xml,555,G3,SubSystem,lconn,2,9,Bus_3 13.8 KV,Reference,rconn,2,,Line,YES
+finalmodel2,G3_PARENT_SUBSYSTEM,555,simulink/systems/system_root.xml,555,G3,SubSystem,lconn,3,9,Bus_3 13.8 KV,Reference,rconn,3,,Line,YES
+finalmodel3,G3_PARENT_SUBSYSTEM,555,simulink/systems/system_root.xml,555,G3,SubSystem,lconn,1,9,Bus_3 13.8 KV,Reference,rconn,1,,Line,YES
+finalmodel3,G3_PARENT_SUBSYSTEM,555,simulink/systems/system_root.xml,555,G3,SubSystem,lconn,2,9,Bus_3 13.8 KV,Reference,rconn,2,,Line,YES
+finalmodel3,G3_PARENT_SUBSYSTEM,555,simulink/systems/system_root.xml,555,G3,SubSystem,lconn,3,9,Bus_3 13.8 KV,Reference,rconn,3,,Line,YES
