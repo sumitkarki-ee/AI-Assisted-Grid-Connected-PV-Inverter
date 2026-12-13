@@ -39,12 +39,12 @@ A reproducible MATLAB/Simulink and Python machine-learning benchmark for **5-cla
 ## Visual Results
 
 ### 1. Simulink Circuit & Control Architecture
-
-**Real Circuit Topology **
+### Real  Circuit Topology
+  Real Circuit Topology **
 
 ![Real Circuit Topology](05_Results/waveforms/Simulink_Real_Circuit_v2.png)
 
-**Model A Control & Fault Architecture **
+### Model A Control & Fault Architecture
 
 ![Model A Architecture](05_Results/waveforms/Simulink_ModelA_Architecture_v2.png)
 
