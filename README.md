@@ -1,4 +1,4 @@
-# AI-Assisted Three-Phase Grid-Connected PV Inverter: Fault & Disturbance Diagnosis
+﻿# AI-Assisted Three-Phase Grid-Connected PV Inverter: Fault & Disturbance Diagnosis
 
 ![System Rating](https://img.shields.io/badge/PV_Rating-12_kWp-0A66C2?style=flat-square)
 ![DC Link](https://img.shields.io/badge/DC_Link-700_V-1F6FEB?style=flat-square)
@@ -47,13 +47,19 @@ A reproducible MATLAB/Simulink and Python machine-learning benchmark for **5-cla
 
 **Model A Control & Fault Architecture (`Simulink_ModelA_Architecture_v2.png`)**
 
-![Model A Architecture](05_Results/waveforms/Simulink_ModelA_Architecture_v2.png)
+![Model A Architecture](05_Results/waveforms/02_MATLAB_Simulink/PV_Inverter_Circuit_LinkedIn_HD.png)
 
 ### 2. Time-Domain Electrical Fault & Disturbance Signatures
 
 ![12 kWp Three-Phase PV Inverter 5-Class Waveforms](02_MATLAB_Simulink/clean_figures/fault_signatures_combined.png)
 
-The left column displays macro DC-link voltage ($V_{\text{dc}}$, left axis) and active power ($P_{\text{ac}}$, right axis) from $0.30\text{ s}$ to $1.30\text{ s}$ with dashed markers at fault inception ($t = 0.50\text{ s}$) and fault clearance ($t = 1.10\text{ s}$). The right column displays zoomed Phase-A grid current ($I_{\text{grid,a}}$) from $0.44\text{ s}$ to $0.58\text{ s}$ highlighting fault inception at $t = 0.50\text{ s}$ across Classes 0-4.
+    r"The left column displays macro DC-link voltage ($V_{\text{dc}}$, left axis) "
+    r"and active power ($P_{\text{ac}}$, right axis) from $0.00\text{ s}$ to $2.10\text{ s}$ "
+    r"with dashed markers at fault inception ($t = 0.50\text{ s}$) and fault clearance "
+    r"($t = 1.10\text{ s}$). The middle column displays zoomed Phase-A grid current "
+    r"($I_{\text{g,a}}$) from $0.38\text{ s}$ to $0.68\text{ s}$ highlighting fault inception "
+    r"at $t = 0.50\text{ s}$, and the right column displays mid-fault Phase-A grid "
+    r"current ($I_{\text{g,a}}$) from $0.62\text{ s}$ to $0.86\text{ s}$ across Classes 0-4."
 
 ### 3. Experimental Results & Machine Learning Classifier Benchmark
 
