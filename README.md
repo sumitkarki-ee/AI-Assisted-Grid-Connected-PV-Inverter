@@ -40,7 +40,6 @@ A reproducible MATLAB/Simulink and Python machine-learning benchmark for **5-cla
 
 ### 1. Simulink Circuit & Control Architecture
 ### Real  Circuit Topology
-  Real Circuit Topology **
 
 ![Real Circuit Topology](05_Results/waveforms/Simulink_Real_Circuit_v2.png)
 
